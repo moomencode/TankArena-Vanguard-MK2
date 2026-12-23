@@ -1,0 +1,61 @@
+{
+ "glb": "D:\\TANK_ARENA_\\TankArena\\assets\\enemies\\chassis\\chassis_03_heavy\\rev02\\Vanguard_Heavy_Chassis_Revision_02.glb",
+ "glb_bytes": 6055472,
+ "triangles": 46632,
+ "gltf_bounds_min": [
+  -2.15,
+  0.0325,
+  -2.8165
+ ],
+ "gltf_bounds_max": [
+  2.15,
+  2.056,
+  2.7465
+ ],
+ "gltf_bounds_size": [
+  4.3,
+  2.0235,
+  5.5629
+ ],
+ "hull_static": {
+  "verts": 18356,
+  "polys": 9174,
+  "materials": [
+   "C03_Hull_Paint",
+   "C03_Dark_Metal",
+   "C03_Armor_Paint",
+   "C03_Armor_Light_Paint",
+   "C03_Machined_Steel",
+   "C03_Lamp_Lens",
+   "C03_Identification_Paint",
+   "C03_Edge_Wear",
+   "C03_Seal_Black",
+   "C03_Roadwheel_Rubber",
+   "C03_Track_Steel"
+  ]
+ },
+ "left_running_gear": {
+  "verts": 49032,
+  "polys": 16344,
+  "materials": [
+   "C03_Dark_Metal",
+   "C03_Track_Steel",
+   "C03_Machined_Steel",
+   "C03_Edge_Wear",
+   "C03_Roadwheel_Rubber"
+  ]
+ },
+ "right_running_gear": {
+  "verts": 49032,
+  "polys": 16344,
+  "materials": [
+   "C03_Dark_Metal",
+   "C03_Track_Steel",
+   "C03_Machined_Steel",
+   "C03_Edge_Wear",
+   "C03_Roadwheel_Rubber"
+  ]
+ },
+ "detail_parts_created": 307,
+ "material_count": 11
+}

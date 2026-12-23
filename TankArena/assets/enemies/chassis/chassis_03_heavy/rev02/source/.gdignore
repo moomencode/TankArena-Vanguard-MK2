@@ -1,0 +1,4 @@
+# Phase 9: source-only folder. Godot must not try to import the .blend source
+# (it needs a Blender path, which is unset in headless Linux runs and aborted the
+# resource import). The runtime asset is ../Vanguard_Heavy_Chassis_Revision_02.glb.
+# This file excludes only this source folder from the editor scan; nothing is deleted.

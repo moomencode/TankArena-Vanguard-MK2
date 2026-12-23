@@ -1,0 +1,2786 @@
+{
+  "collection": "Vanguard MK.II — Chassis Collection V1.0",
+  "phase": "Phase 3 — Ten modular main chassis variants",
+  "units": "meters (glTF 2.0, Y-up, +Z forward, +X right)",
+  "source": {
+    "repository": "https://github.com/moomencode/TankArena-Vanguard-MK2",
+    "archive": "vanguard-mkii-model-refinement.zip",
+    "archiveSha256": "f3527bbb535e0270dc9bc8079cb16fd94ef3683c1bf7ec8c954bcd8864a4753b",
+    "project": "Vanguard_MK2_Revision_02/",
+    "revision01Used": false,
+    "revision02Modified": false
+  },
+  "masterGlb": {
+    "path": "Chassis_Collection_Master.glb",
+    "bytes": 20947948,
+    "sha256": "a3b8ef13fbaec3c46e4c9cc1ebefc5ff173366de51c819350f475e32a30d34cd",
+    "chassisNodes": [
+      "Chassis_01_Light",
+      "Chassis_02_Medium",
+      "Chassis_03_Heavy",
+      "Chassis_04_Assault",
+      "Chassis_05_Defender",
+      "Chassis_06_Mobile",
+      "Chassis_07_Artillery_Style",
+      "Chassis_08_Amphibious",
+      "Chassis_09_Stealth",
+      "Chassis_10_Support"
+    ]
+  },
+  "platform": {
+    "trackSystem": {
+      "trackCenterX": 1.77,
+      "wheelCenterX": 1.44,
+      "shoesPerSide": 38,
+      "trackCenterY": 0.84,
+      "trackCenterZ": 1.7,
+      "trackRadius": 0.69
+    },
+    "wheels": {
+      "roadWheelZ": [
+        -0.84,
+        0,
+        0.84
+      ],
+      "roadWheelRadius": 0.49,
+      "sprocketRadius": 0.56,
+      "idlerRadius": 0.6
+    },
+    "hullTopY": 1.86
+  },
+  "turretMountInterface": {
+    "node": "TURRET_MOUNT_INTERFACE",
+    "anchorNode": "TURRET_MOUNT_ANCHOR",
+    "anchorPosition": [
+      0,
+      1.94,
+      0
+    ],
+    "standard": "VMK2-TMI-1",
+    "forward": "+Z",
+    "ringOuterRadius": 1.02,
+    "ringInnerRadius": 0.86,
+    "pedestalRadius": 1.12,
+    "boltCount": 16,
+    "keepOutZoneA": {
+      "radius": 1.15,
+      "aboveY": 1.875,
+      "meaning": "nothing but the interface above the deck"
+    },
+    "keepOutZoneB": {
+      "radius": 1.6,
+      "aboveY": 2,
+      "meaning": "reserved turret sweep volume"
+    },
+    "geometryFingerprint": "1c1ca50d9b83e5",
+    "identicalInAllTen": true,
+    "attachedModules": []
+  },
+  "collectionValidation": {
+    "pass": true,
+    "checks": [
+      {
+        "name": "Exactly ten distinct chassis variants",
+        "pass": true,
+        "detail": "10 chassis nodes, 10 unique names"
+      },
+      {
+        "name": "Identical TURRET_MOUNT_INTERFACE geometry in all ten",
+        "pass": true,
+        "detail": "mount geometry fingerprint: 1c1ca50d9b83e5 (1 unique)"
+      },
+      {
+        "name": "Identical running gear (tracks, wheels, suspension) in all ten",
+        "pass": true,
+        "detail": "running-gear fingerprint count: 1"
+      },
+      {
+        "name": "All variants have visibly distinct hull silhouettes",
+        "pass": true,
+        "detail": "closest pair C04/C08: side+plan silhouette distance = 0.968 (min side 0.434, min plan 0.523)"
+      },
+      {
+        "name": "All variants have distinct primary paint colors",
+        "pass": true,
+        "detail": "10 unique hull colors"
+      },
+      {
+        "name": "Each GLB re-opens with GLTFLoader and keeps hierarchy, 76 shoes, triangle count, bounds and mount fingerprint",
+        "pass": true,
+        "detail": "10/10 reloaded OK"
+      },
+      {
+        "name": "Master GLB contains all ten separated chassis",
+        "pass": true,
+        "detail": "OK — GLTFLoader parsed, 10 Chassis_XX nodes, 10 TURRET_MOUNT_INTERFACE nodes, 364,556 triangles"
+      },
+      {
+        "name": "Front, side, rear and three-quarter preview images exist for every chassis",
+        "pass": true,
+        "detail": "40/40 preview PNGs present"
+      }
+    ]
+  },
+  "chassis": [
+    {
+      "id": 1,
+      "node": "Chassis_01_Light",
+      "folder": "Chassis_01_Light",
+      "name": "Light Chassis",
+      "role": "Scout / light hull",
+      "summary": "Compact, low-profile hull with a short nose, clean armor surfaces and slim fenders.",
+      "colorScheme": "Light military green with dark metallic details",
+      "finish": "Satin paint (rough 0.72), dark-metal trim",
+      "distinguishingFeatures": [
+        "Lowest deck line in the family (front/rear decks drop to 1.1–1.34 m)",
+        "Slim 0.05 m fenders, no skirts",
+        "Single bolt-on glacis appliqué",
+        "Minimal armor bulk, small rear louvre pack",
+        "Dark metallic fender guard rails"
+      ],
+      "materials": {
+        "C01_Hull_Paint": {
+          "baseColor": "#6f8452",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.72
+        },
+        "C01_Armor_Paint": {
+          "baseColor": "#7f9660",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.67
+        },
+        "C01_Armor_Light_Paint": {
+          "baseColor": "#8fa56f",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.7
+        },
+        "C01_Accent_Paint": {
+          "baseColor": "#4a5a3a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.77
+        },
+        "C01_Identification_Paint": {
+          "baseColor": "#c9c7b0",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C01_Dark_Metal": {
+          "baseColor": "#22282a",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C01_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C01_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C01_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C01_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C01_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C01_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C01_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 36324,
+        "hullTriangles": 1604,
+        "runningGearTriangles": 32688,
+        "nodes": 176,
+        "meshes": 148,
+        "materialCount": 11
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          1.921,
+          5.04
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.52
+        ],
+        "max": [
+          2.067,
+          1.94,
+          2.52
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.15,
+          1.305,
+          4.933
+        ],
+        "min": [
+          -1.575,
+          0.58,
+          -2.496
+        ],
+        "max": [
+          1.575,
+          1.885,
+          2.436
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.38,
+          "yb": 0.8,
+          "yt": 1.34,
+          "xb": 0.95,
+          "xs": 1.1,
+          "xt": 0.98
+        },
+        {
+          "z": -2,
+          "yb": 0.72,
+          "yt": 1.6,
+          "xb": 1.04,
+          "xs": 1.22,
+          "xt": 1.12
+        },
+        {
+          "z": -1.25,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.25,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.92,
+          "yb": 0.7,
+          "yt": 1.5,
+          "xb": 1.04,
+          "xs": 1.22,
+          "xt": 1.06
+        },
+        {
+          "z": 2.32,
+          "yb": 0.78,
+          "yt": 1.1,
+          "xb": 0.92,
+          "xs": 1.02,
+          "xt": 0.86
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_01_light/Chassis_01_Light.glb",
+          "bytes": 2096632,
+          "sha256": "027a04b9c84fea5984bf03982e14d1937f42b0fda9b84ed70fed7a930bf74f99"
+        },
+        "gltf": "chassis_01_light/Chassis_01_Light.gltf",
+        "params": "chassis_01_light/Chassis_01_Light.params.json",
+        "previews": [
+          "chassis_01_light/preview/Chassis_01_Light_front.png",
+          "chassis_01_light/preview/Chassis_01_Light_side.png",
+          "chassis_01_light/preview/Chassis_01_Light_rear.png",
+          "chassis_01_light/preview/Chassis_01_Light_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 36324 triangles (orig 36324), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "35 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "node": "Chassis_02_Medium",
+      "folder": "Chassis_02_Medium",
+      "name": "Medium Chassis",
+      "role": "Baseline / general purpose hull",
+      "summary": "Balanced conventional Vanguard geometry: moderate glacis slope, belted side armor and refined service panels.",
+      "colorScheme": "Classic olive-drab military finish",
+      "finish": "Matte olive-drab paint (rough 0.78)",
+      "distinguishingFeatures": [
+        "Rev02-like side profile (glacis 1.56→2.12 m)",
+        "Two-layer glacis appliqué",
+        "Five-panel belted side armor per side",
+        "Fender armor tiles and rear stowage boxes",
+        "Six-louvre engine deck"
+      ],
+      "materials": {
+        "C02_Hull_Paint": {
+          "baseColor": "#4f5636",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.78
+        },
+        "C02_Armor_Paint": {
+          "baseColor": "#5c6340",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.73
+        },
+        "C02_Armor_Light_Paint": {
+          "baseColor": "#6b7048",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.76
+        },
+        "C02_Accent_Paint": {
+          "baseColor": "#7a7452",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.83
+        },
+        "C02_Identification_Paint": {
+          "baseColor": "#8a5a3a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C02_Dark_Metal": {
+          "baseColor": "#252c27",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C02_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C02_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C02_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C02_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C02_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C02_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C02_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 36596,
+        "hullTriangles": 1876,
+        "runningGearTriangles": 32688,
+        "nodes": 183,
+        "meshes": 154,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          2.071,
+          5.216
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.6
+        ],
+        "max": [
+          2.067,
+          2.09,
+          2.616
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.34,
+          1.51,
+          5.216
+        ],
+        "min": [
+          -1.67,
+          0.58,
+          -2.6
+        ],
+        "max": [
+          1.67,
+          2.09,
+          2.616
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.52,
+          "yb": 0.76,
+          "yt": 1.34,
+          "xb": 0.98,
+          "xs": 1.12,
+          "xt": 1.04
+        },
+        {
+          "z": -2.24,
+          "yb": 0.7,
+          "yt": 1.76,
+          "xb": 1.05,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": -1.92,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 1.56,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 2.12,
+          "yb": 0.7,
+          "yt": 1.45,
+          "xb": 1.02,
+          "xs": 1.16,
+          "xt": 1.04
+        },
+        {
+          "z": 2.46,
+          "yb": 0.76,
+          "yt": 0.98,
+          "xb": 0.92,
+          "xs": 1,
+          "xt": 0.88
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_02_medium/Chassis_02_Medium.glb",
+          "bytes": 2127960,
+          "sha256": "cf0b739e708b16e580d9cd1a8e3dbfdb60da7508ba7c23e6952eec591d363b8e"
+        },
+        "gltf": "chassis_02_medium/Chassis_02_Medium.gltf",
+        "params": "chassis_02_medium/Chassis_02_Medium.params.json",
+        "previews": [
+          "chassis_02_medium/preview/Chassis_02_Medium_front.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_side.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_rear.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 36596 triangles (orig 36596), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "55 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "node": "Chassis_03_Heavy",
+      "folder": "Chassis_03_Heavy",
+      "name": "Heavy Chassis",
+      "role": "Heavy armor hull",
+      "summary": "Tall, thick-looking frontal armor with large angular plates, deep side skirts and reinforced rear geometry.",
+      "colorScheme": "Dark olive and military green",
+      "finish": "Dense matte paint (rough 0.82), slightly higher metallic wear",
+      "distinguishingFeatures": [
+        "Tall 0.42 m vertical nose plate + three stacked 0.10–0.12 m glacis plates",
+        "Wide fender shelf (x ±2.12 m) with six deep skirt panels per side",
+        "Armored engine cover and thick rear plate",
+        "Heavy stepped nose geometry"
+      ],
+      "materials": {
+        "C03_Hull_Paint": {
+          "baseColor": "#3b4426",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.82
+        },
+        "C03_Armor_Paint": {
+          "baseColor": "#4a5a32",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.77
+        },
+        "C03_Armor_Light_Paint": {
+          "baseColor": "#58693a",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.8
+        },
+        "C03_Accent_Paint": {
+          "baseColor": "#2e3524",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.87
+        },
+        "C03_Identification_Paint": {
+          "baseColor": "#6b4f35",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C03_Dark_Metal": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C03_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C03_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C03_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C03_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C03_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C03_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C03_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 36996,
+        "hullTriangles": 2276,
+        "runningGearTriangles": 32688,
+        "nodes": 179,
+        "meshes": 151,
+        "materialCount": 11
+      },
+      "boundsMeters": {
+        "size": [
+          4.3,
+          1.926,
+          5.563
+        ],
+        "min": [
+          -2.15,
+          0.019,
+          -2.816
+        ],
+        "max": [
+          2.15,
+          1.945,
+          2.746
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          4.3,
+          1.365,
+          5.563
+        ],
+        "min": [
+          -2.15,
+          0.58,
+          -2.816
+        ],
+        "max": [
+          2.15,
+          1.945,
+          2.746
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.52,
+          "yb": 0.78,
+          "yt": 1.42,
+          "xb": 1,
+          "xs": 1.14,
+          "xt": 1.06
+        },
+        {
+          "z": -2.2,
+          "yb": 0.7,
+          "yt": 1.8,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": -1.8,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 1.4,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 2,
+          "yb": 0.7,
+          "yt": 1.62,
+          "xb": 1.04,
+          "xs": 1.22,
+          "xt": 1.12
+        },
+        {
+          "z": 2.3,
+          "yb": 0.72,
+          "yt": 1.4,
+          "xb": 0.98,
+          "xs": 1.12,
+          "xt": 1
+        },
+        {
+          "z": 2.5,
+          "yb": 0.8,
+          "yt": 1.22,
+          "xb": 0.92,
+          "xs": 1.04,
+          "xt": 0.9
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_03_heavy/Chassis_03_Heavy.glb",
+          "bytes": 2163504,
+          "sha256": "d4a15a99065692968c21aa206c002752645bb45d7634acfceda68be08d1fc1a9"
+        },
+        "gltf": "chassis_03_heavy/Chassis_03_Heavy.gltf",
+        "params": "chassis_03_heavy/Chassis_03_Heavy.params.json",
+        "previews": [
+          "chassis_03_heavy/preview/Chassis_03_Heavy_front.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_side.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_rear.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 36996 triangles (orig 36996), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "59 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "node": "Chassis_04_Assault",
+      "folder": "Chassis_04_Assault",
+      "name": "Assault Chassis",
+      "role": "Aggressive forward-leaning hull",
+      "summary": "Dagger-shaped prow in plan view, strong angular glacis with layered front plates and wedge sponsons.",
+      "colorScheme": "Dark gray with restrained orange identification accents",
+      "finish": "Semi-matte gray paint (rough 0.74), orange ID paint",
+      "distinguishingFeatures": [
+        "Pointed prow (hull plan tapers from ±1.22 m to ±0.5 m)",
+        "Three layered front plates",
+        "Forward-swept wedge sponsons with second armor tier",
+        "Orange roof ID bars and sponson edge strips",
+        "Bolted industrial detailing"
+      ],
+      "materials": {
+        "C04_Hull_Paint": {
+          "baseColor": "#3b3f44",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.74
+        },
+        "C04_Armor_Paint": {
+          "baseColor": "#4a4f55",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.69
+        },
+        "C04_Armor_Light_Paint": {
+          "baseColor": "#5a6068",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.72
+        },
+        "C04_Accent_Paint": {
+          "baseColor": "#2d3136",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.79
+        },
+        "C04_Identification_Paint": {
+          "baseColor": "#d9731a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C04_Dark_Metal": {
+          "baseColor": "#1d2124",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C04_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C04_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C04_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C04_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C04_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C04_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C04_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 36208,
+        "hullTriangles": 1488,
+        "runningGearTriangles": 32688,
+        "nodes": 183,
+        "meshes": 154,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          1.921,
+          5.231
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.575
+        ],
+        "max": [
+          2.067,
+          1.94,
+          2.656
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.64,
+          1.351,
+          5.231
+        ],
+        "min": [
+          -1.82,
+          0.58,
+          -2.575
+        ],
+        "max": [
+          1.82,
+          1.931,
+          2.656
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.45,
+          "yb": 0.78,
+          "yt": 1.38,
+          "xb": 0.98,
+          "xs": 1.1,
+          "xt": 1
+        },
+        {
+          "z": -2.05,
+          "yb": 0.7,
+          "yt": 1.74,
+          "xb": 1.05,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": -1.4,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.3,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.9,
+          "yb": 0.7,
+          "yt": 1.58,
+          "xb": 1,
+          "xs": 1.22,
+          "xt": 1
+        },
+        {
+          "z": 2.3,
+          "yb": 0.74,
+          "yt": 1.18,
+          "xb": 0.7,
+          "xs": 0.86,
+          "xt": 0.62
+        },
+        {
+          "z": 2.52,
+          "yb": 0.82,
+          "yt": 0.98,
+          "xb": 0.42,
+          "xs": 0.5,
+          "xt": 0.36
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_04_assault/Chassis_04_Assault.glb",
+          "bytes": 2090804,
+          "sha256": "6313a0c359c02a5f17beaa48eac42982523d37865f2bf7fa3dca04ccaabc18e1"
+        },
+        "gltf": "chassis_04_assault/Chassis_04_Assault.gltf",
+        "params": "chassis_04_assault/Chassis_04_Assault.params.json",
+        "previews": [
+          "chassis_04_assault/preview/Chassis_04_Assault_front.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_side.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_rear.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 36208 triangles (orig 36208), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "40 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "node": "Chassis_05_Defender",
+      "folder": "Chassis_05_Defender",
+      "name": "Defender Chassis",
+      "role": "Protective layered-side hull",
+      "summary": "Broad protective side panels, two-layer skirts with slat cage and structured panel grid.",
+      "colorScheme": "Olive green with darker protective sections",
+      "finish": "Matte olive (rough 0.8) with dark-green protective plates",
+      "distinguishingFeatures": [
+        "Wide fender shelf to x ±2.10 m",
+        "Layered skirts (two plates deep) with staggered joints",
+        "Slat-cage rail along each shelf edge",
+        "Double-layer flat glacis",
+        "Dark protective belt and rear screen plate"
+      ],
+      "materials": {
+        "C05_Hull_Paint": {
+          "baseColor": "#5a6540",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.8
+        },
+        "C05_Armor_Paint": {
+          "baseColor": "#48522f",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.75
+        },
+        "C05_Armor_Light_Paint": {
+          "baseColor": "#6a7549",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.78
+        },
+        "C05_Accent_Paint": {
+          "baseColor": "#2f3626",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.85
+        },
+        "C05_Identification_Paint": {
+          "baseColor": "#8c7a4a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C05_Dark_Metal": {
+          "baseColor": "#222a24",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C05_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C05_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C05_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C05_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C05_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C05_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C05_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 37492,
+        "hullTriangles": 2772,
+        "runningGearTriangles": 32688,
+        "nodes": 179,
+        "meshes": 151,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.32,
+          2.001,
+          5.266
+        ],
+        "min": [
+          -2.16,
+          0.019,
+          -2.65
+        ],
+        "max": [
+          2.16,
+          2.02,
+          2.616
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          4.32,
+          1.44,
+          5.266
+        ],
+        "min": [
+          -2.16,
+          0.58,
+          -2.65
+        ],
+        "max": [
+          2.16,
+          2.02,
+          2.616
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.5,
+          "yb": 0.78,
+          "yt": 1.4,
+          "xb": 0.98,
+          "xs": 1.12,
+          "xt": 1.04
+        },
+        {
+          "z": -2.15,
+          "yb": 0.7,
+          "yt": 1.78,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.17
+        },
+        {
+          "z": -1.7,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 1.6,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 2.15,
+          "yb": 0.7,
+          "yt": 1.5,
+          "xb": 1.04,
+          "xs": 1.18,
+          "xt": 1.08
+        },
+        {
+          "z": 2.48,
+          "yb": 0.78,
+          "yt": 1.05,
+          "xb": 0.95,
+          "xs": 1.02,
+          "xt": 0.9
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_05_defender/Chassis_05_Defender.glb",
+          "bytes": 2211468,
+          "sha256": "adacf3accc05d67dc68c5687e8249da9a08c575df701a219d9f8e36f28ca7f5c"
+        },
+        "gltf": "chassis_05_defender/Chassis_05_Defender.gltf",
+        "params": "chassis_05_defender/Chassis_05_Defender.params.json",
+        "previews": [
+          "chassis_05_defender/preview/Chassis_05_Defender_front.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_side.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_rear.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 37492 triangles (orig 37492), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "87 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "node": "Chassis_06_Mobile",
+      "folder": "Chassis_06_Mobile",
+      "name": "Mobile Chassis",
+      "role": "Fast streamlined hull",
+      "summary": "Low, smooth, narrowed silhouette with seven-station flowing transitions and a sporty graphite finish.",
+      "colorScheme": "Dark green and graphite",
+      "finish": "Satin dark-green paint (rough 0.62), graphite panels",
+      "distinguishingFeatures": [
+        "Seven-station curved top line with the lowest front/rear in the family (0.98–1.22 m)",
+        "Narrow fender strakes (±1.5 m)",
+        "Graphite spine and side blades",
+        "Front splitter and rear lip",
+        "No bulky stowage"
+      ],
+      "materials": {
+        "C06_Hull_Paint": {
+          "baseColor": "#2f4a38",
+          "metallicFactor": 0.2,
+          "roughnessFactor": 0.62
+        },
+        "C06_Armor_Paint": {
+          "baseColor": "#3a3d40",
+          "metallicFactor": 0.21,
+          "roughnessFactor": 0.57
+        },
+        "C06_Armor_Light_Paint": {
+          "baseColor": "#4a4e52",
+          "metallicFactor": 0.18,
+          "roughnessFactor": 0.6
+        },
+        "C06_Accent_Paint": {
+          "baseColor": "#2a2c2f",
+          "metallicFactor": 0.16,
+          "roughnessFactor": 0.67
+        },
+        "C06_Identification_Paint": {
+          "baseColor": "#8da07a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C06_Dark_Metal": {
+          "baseColor": "#1b1f21",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C06_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C06_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C06_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C06_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C06_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C06_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C06_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 35900,
+        "hullTriangles": 1180,
+        "runningGearTriangles": 32688,
+        "nodes": 177,
+        "meshes": 149,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          1.921,
+          5.16
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.59
+        ],
+        "max": [
+          2.067,
+          1.94,
+          2.57
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.06,
+          1.303,
+          5.16
+        ],
+        "min": [
+          -1.53,
+          0.58,
+          -2.59
+        ],
+        "max": [
+          1.53,
+          1.883,
+          2.57
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.4,
+          "yb": 0.82,
+          "yt": 1.22,
+          "xb": 0.92,
+          "xs": 1.04,
+          "xt": 0.92
+        },
+        {
+          "z": -2.05,
+          "yb": 0.74,
+          "yt": 1.46,
+          "xb": 1,
+          "xs": 1.16,
+          "xt": 1.04
+        },
+        {
+          "z": -1.55,
+          "yb": 0.68,
+          "yt": 1.72,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.12
+        },
+        {
+          "z": -1.15,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.15
+        },
+        {
+          "z": 1.15,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.15
+        },
+        {
+          "z": 1.55,
+          "yb": 0.68,
+          "yt": 1.7,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.08
+        },
+        {
+          "z": 1.95,
+          "yb": 0.7,
+          "yt": 1.42,
+          "xb": 1,
+          "xs": 1.2,
+          "xt": 0.96
+        },
+        {
+          "z": 2.25,
+          "yb": 0.74,
+          "yt": 1.14,
+          "xb": 0.88,
+          "xs": 0.98,
+          "xt": 0.8
+        },
+        {
+          "z": 2.44,
+          "yb": 0.8,
+          "yt": 0.98,
+          "xb": 0.78,
+          "xs": 0.86,
+          "xt": 0.7
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_06_mobile/Chassis_06_Mobile.glb",
+          "bytes": 2057040,
+          "sha256": "9558c98c8c21b96ffad8406c19f0aaa1a0164696cb1a16e05c74ef84f84c9355"
+        },
+        "gltf": "chassis_06_mobile/Chassis_06_Mobile.gltf",
+        "params": "chassis_06_mobile/Chassis_06_Mobile.params.json",
+        "previews": [
+          "chassis_06_mobile/preview/Chassis_06_Mobile_front.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_side.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_rear.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 35900 triangles (orig 35900), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "27 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "node": "Chassis_07_Artillery_Style",
+      "folder": "Chassis_07_Artillery_Style",
+      "name": "Artillery-Style Chassis",
+      "role": "Appearance concept: reinforced central hull / spacious rear",
+      "summary": "Reinforced central hull with a raised, spacious rear superstructure and strong industrial panel construction. No weapons.",
+      "colorScheme": "Military tan and dark olive",
+      "finish": "Tan paint (rough 0.8) with dark-olive structural panels",
+      "distinguishingFeatures": [
+        "Raised rear superstructure (to y 2.16 m) with its own louvre deck",
+        "Reinforcement apron around the mount (outside the interface keep-out)",
+        "Ribbed wide sponsons with tan crates",
+        "Dark-olive structural frame members",
+        "Appearance only – no cannon, launcher or spades"
+      ],
+      "materials": {
+        "C07_Hull_Paint": {
+          "baseColor": "#a8956a",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.8
+        },
+        "C07_Armor_Paint": {
+          "baseColor": "#3f4630",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.75
+        },
+        "C07_Armor_Light_Paint": {
+          "baseColor": "#b9a87c",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.78
+        },
+        "C07_Accent_Paint": {
+          "baseColor": "#4a5236",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.85
+        },
+        "C07_Identification_Paint": {
+          "baseColor": "#7a5a32",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C07_Dark_Metal": {
+          "baseColor": "#242822",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C07_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C07_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C07_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C07_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C07_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C07_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C07_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 36796,
+        "hullTriangles": 2076,
+        "runningGearTriangles": 32688,
+        "nodes": 186,
+        "meshes": 156,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          2.181,
+          5.186
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.65
+        ],
+        "max": [
+          2.067,
+          2.2,
+          2.536
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          4.02,
+          1.62,
+          5.186
+        ],
+        "min": [
+          -2.01,
+          0.58,
+          -2.65
+        ],
+        "max": [
+          2.01,
+          2.2,
+          2.536
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.5,
+          "yb": 0.8,
+          "yt": 1.6,
+          "xb": 1,
+          "xs": 1.14,
+          "xt": 1.06
+        },
+        {
+          "z": -2.3,
+          "yb": 0.72,
+          "yt": 1.86,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": -1.2,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.3,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.95,
+          "yb": 0.7,
+          "yt": 1.58,
+          "xb": 1.04,
+          "xs": 1.22,
+          "xt": 1.06
+        },
+        {
+          "z": 2.4,
+          "yb": 0.78,
+          "yt": 1.12,
+          "xb": 0.94,
+          "xs": 1.04,
+          "xt": 0.9
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_07_artillery_style/Chassis_07_Artillery_Style.glb",
+          "bytes": 2148660,
+          "sha256": "5e18ac6d7dd3814dd3975dac8c06b4c0eeaa0648abd552174cfee8b9f3e75ead"
+        },
+        "gltf": "chassis_07_artillery_style/Chassis_07_Artillery_Style.gltf",
+        "params": "chassis_07_artillery_style/Chassis_07_Artillery_Style.params.json",
+        "previews": [
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_front.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_side.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_rear.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 36796 triangles (orig 36796), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "61 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "node": "Chassis_08_Amphibious",
+      "folder": "Chassis_08_Amphibious",
+      "name": "Amphibious-Inspired Chassis",
+      "role": "Appearance concept: smooth enclosed hull (no flotation function)",
+      "summary": "Smooth enclosed surfaces, long boat-like bow in plan, rounded side fairings and no exposed grilles. Visual design only.",
+      "colorScheme": "Blue-gray and military green",
+      "finish": "Smooth satin blue-gray paint (rough 0.55, metal 0.2), green fairings",
+      "distinguishingFeatures": [
+        "Long pointed 'boat' bow with eight-station taper",
+        "Continuous rounded side fairings (no gaps)",
+        "Flush lamp lenses, no exposed grilles or tow rings",
+        "Splash-vane trim plate at the bow (decorative)",
+        "Visual design only – no flotation systems"
+      ],
+      "materials": {
+        "C08_Hull_Paint": {
+          "baseColor": "#5d7285",
+          "metallicFactor": 0.2,
+          "roughnessFactor": 0.55
+        },
+        "C08_Armor_Paint": {
+          "baseColor": "#6b8196",
+          "metallicFactor": 0.21,
+          "roughnessFactor": 0.5
+        },
+        "C08_Armor_Light_Paint": {
+          "baseColor": "#7c93a6",
+          "metallicFactor": 0.18,
+          "roughnessFactor": 0.53
+        },
+        "C08_Accent_Paint": {
+          "baseColor": "#55633f",
+          "metallicFactor": 0.16,
+          "roughnessFactor": 0.6
+        },
+        "C08_Identification_Paint": {
+          "baseColor": "#c9d3d8",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C08_Dark_Metal": {
+          "baseColor": "#202a30",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C08_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C08_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C08_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C08_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C08_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C08_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C08_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 35492,
+        "hullTriangles": 772,
+        "runningGearTriangles": 32688,
+        "nodes": 174,
+        "meshes": 146,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          1.921,
+          5.148
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.555
+        ],
+        "max": [
+          2.067,
+          1.94,
+          2.593
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.32,
+          1.328,
+          5.148
+        ],
+        "min": [
+          -1.66,
+          0.58,
+          -2.555
+        ],
+        "max": [
+          1.66,
+          1.908,
+          2.593
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.46,
+          "yb": 0.82,
+          "yt": 1.28,
+          "xb": 0.92,
+          "xs": 1.04,
+          "xt": 0.94
+        },
+        {
+          "z": -2.1,
+          "yb": 0.72,
+          "yt": 1.64,
+          "xb": 1.02,
+          "xs": 1.18,
+          "xt": 1.08
+        },
+        {
+          "z": -1.35,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.3,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.16
+        },
+        {
+          "z": 1.75,
+          "yb": 0.68,
+          "yt": 1.72,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.06
+        },
+        {
+          "z": 2.05,
+          "yb": 0.7,
+          "yt": 1.5,
+          "xb": 0.98,
+          "xs": 1.2,
+          "xt": 0.9
+        },
+        {
+          "z": 2.3,
+          "yb": 0.74,
+          "yt": 1.26,
+          "xb": 0.8,
+          "xs": 0.92,
+          "xt": 0.66
+        },
+        {
+          "z": 2.5,
+          "yb": 0.82,
+          "yt": 1.1,
+          "xb": 0.5,
+          "xs": 0.56,
+          "xt": 0.38
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_08_amphibious/Chassis_08_Amphibious.glb",
+          "bytes": 2015380,
+          "sha256": "ac3cd87f31a6ce5fb75923dcbd1ddab771a9b4bbda5ead75d1945897c1f5d56b"
+        },
+        "gltf": "chassis_08_amphibious/Chassis_08_Amphibious.gltf",
+        "params": "chassis_08_amphibious/Chassis_08_Amphibious.params.json",
+        "previews": [
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_front.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_side.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_rear.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 35492 triangles (orig 35492), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "19 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "node": "Chassis_09_Stealth",
+      "folder": "Chassis_09_Stealth",
+      "name": "Stealth Chassis",
+      "role": "Low-profile faceted hull",
+      "summary": "Low angular silhouette built from flat facets with sharp transitions, minimal protrusions and a matte charcoal finish.",
+      "colorScheme": "Matte charcoal and dark military gray",
+      "finish": "Ultra-matte charcoal (rough 0.95, metal 0.08), no bright trim",
+      "distinguishingFeatures": [
+        "Steep faceted upper hull sides (edge break at y 1.32 m)",
+        "Needle-nose plan taper to ±0.28 m",
+        "Flush facet plates, no bolts, tow rings or grilles",
+        "Hexagonal thin sponsons",
+        "Slit lamps"
+      ],
+      "materials": {
+        "C09_Hull_Paint": {
+          "baseColor": "#2b2d30",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.95
+        },
+        "C09_Armor_Paint": {
+          "baseColor": "#34363a",
+          "metallicFactor": 0.09,
+          "roughnessFactor": 0.9
+        },
+        "C09_Armor_Light_Paint": {
+          "baseColor": "#3e4146",
+          "metallicFactor": 0.06,
+          "roughnessFactor": 0.93
+        },
+        "C09_Accent_Paint": {
+          "baseColor": "#4a4d50",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 1
+        },
+        "C09_Identification_Paint": {
+          "baseColor": "#5a5d60",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C09_Dark_Metal": {
+          "baseColor": "#17191b",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C09_Track_Steel": {
+          "baseColor": "#2b2f30",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C09_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C09_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C09_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C09_Optic_Glass": {
+          "baseColor": "#0f1415",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C09_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C09_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 35392,
+        "hullTriangles": 672,
+        "runningGearTriangles": 32688,
+        "nodes": 177,
+        "meshes": 148,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.135,
+          1.921,
+          5.04
+        ],
+        "min": [
+          -2.067,
+          0.019,
+          -2.52
+        ],
+        "max": [
+          2.067,
+          1.94,
+          2.52
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          3.116,
+          1.314,
+          4.957
+        ],
+        "min": [
+          -1.558,
+          0.58,
+          -2.473
+        ],
+        "max": [
+          1.558,
+          1.894,
+          2.485
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.45,
+          "yb": 0.84,
+          "yt": 1.2,
+          "xb": 0.86,
+          "xs": 0.98,
+          "xt": 0.8,
+          "ys2": 1
+        },
+        {
+          "z": -2.15,
+          "yb": 0.74,
+          "yt": 1.52,
+          "xb": 0.98,
+          "xs": 1.16,
+          "xt": 0.95,
+          "ys2": 1.2
+        },
+        {
+          "z": -1.15,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.15,
+          "ys2": 1.32
+        },
+        {
+          "z": 1.15,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.15,
+          "ys2": 1.32
+        },
+        {
+          "z": 1.75,
+          "yb": 0.68,
+          "yt": 1.56,
+          "xb": 1.02,
+          "xs": 1.2,
+          "xt": 0.9,
+          "ys2": 1.2
+        },
+        {
+          "z": 2.2,
+          "yb": 0.74,
+          "yt": 1.1,
+          "xb": 0.7,
+          "xs": 0.84,
+          "xt": 0.52,
+          "ys2": 0.9
+        },
+        {
+          "z": 2.45,
+          "yb": 0.84,
+          "yt": 0.95,
+          "xb": 0.34,
+          "xs": 0.4,
+          "xt": 0.28,
+          "ys2": 0.9
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_09_stealth/Chassis_09_Stealth.glb",
+          "bytes": 2007744,
+          "sha256": "44af48c363602ce358566db7a5cd99ad0875344ac6694c351569253db83917ec"
+        },
+        "gltf": "chassis_09_stealth/Chassis_09_Stealth.gltf",
+        "params": "chassis_09_stealth/Chassis_09_Stealth.params.json",
+        "previews": [
+          "chassis_09_stealth/preview/Chassis_09_Stealth_front.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_side.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_rear.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 35392 triangles (orig 35392), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "20 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "node": "Chassis_10_Support",
+      "folder": "Chassis_10_Support",
+      "name": "Support Chassis",
+      "role": "Utility / logistics hull",
+      "summary": "Practical exterior with integrated storage lockers on the fenders, a rear cargo deck with crates and lockers, a front guard frame and reinforced utility sections.",
+      "colorScheme": "Olive green and desert tan",
+      "finish": "Matte olive (rough 0.8) with tan stowage (rough 0.86)",
+      "distinguishingFeatures": [
+        "Three lockers per side on wide fenders (lids, handles, latches)",
+        "Rear cargo deck with three crates, rails and a rear locker pair",
+        "Front guard frame (stanchions + bar)",
+        "Reinforced belt and rear utility plate",
+        "No weapons"
+      ],
+      "materials": {
+        "C10_Hull_Paint": {
+          "baseColor": "#5d6540",
+          "metallicFactor": 0.12,
+          "roughnessFactor": 0.8
+        },
+        "C10_Armor_Paint": {
+          "baseColor": "#4c5535",
+          "metallicFactor": 0.13,
+          "roughnessFactor": 0.75
+        },
+        "C10_Armor_Light_Paint": {
+          "baseColor": "#6c7548",
+          "metallicFactor": 0.1,
+          "roughnessFactor": 0.78
+        },
+        "C10_Accent_Paint": {
+          "baseColor": "#b0976a",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.85
+        },
+        "C10_Identification_Paint": {
+          "baseColor": "#c2ab7e",
+          "metallicFactor": 0.08,
+          "roughnessFactor": 0.7
+        },
+        "C10_Dark_Metal": {
+          "baseColor": "#23291f",
+          "metallicFactor": 0.68,
+          "roughnessFactor": 0.7
+        },
+        "C10_Track_Steel": {
+          "baseColor": "#343a39",
+          "metallicFactor": 0.74,
+          "roughnessFactor": 0.77
+        },
+        "C10_Roadwheel_Rubber": {
+          "baseColor": "#1f2522",
+          "metallicFactor": 0.025,
+          "roughnessFactor": 0.92
+        },
+        "C10_Machined_Steel": {
+          "baseColor": "#858980",
+          "metallicFactor": 0.76,
+          "roughnessFactor": 0.53
+        },
+        "C10_Edge_Wear": {
+          "baseColor": "#929487",
+          "metallicFactor": 0.42,
+          "roughnessFactor": 0.68
+        },
+        "C10_Optic_Glass": {
+          "baseColor": "#172320",
+          "metallicFactor": 0.24,
+          "roughnessFactor": 0.2
+        },
+        "C10_Lamp_Lens": {
+          "baseColor": "#c6b58a",
+          "metallicFactor": 0.04,
+          "roughnessFactor": 0.36
+        },
+        "C10_Seal_Black": {
+          "baseColor": "#111715",
+          "metallicFactor": 0.35,
+          "roughnessFactor": 0.72
+        }
+      },
+      "metrics": {
+        "triangles": 37360,
+        "hullTriangles": 2640,
+        "runningGearTriangles": 32688,
+        "nodes": 186,
+        "meshes": 155,
+        "materialCount": 12
+      },
+      "boundsMeters": {
+        "size": [
+          4.16,
+          2.196,
+          5.49
+        ],
+        "min": [
+          -2.08,
+          0.019,
+          -2.85
+        ],
+        "max": [
+          2.08,
+          2.215,
+          2.64
+        ]
+      },
+      "hullBoundsMeters": {
+        "size": [
+          4.16,
+          1.635,
+          5.49
+        ],
+        "min": [
+          -2.08,
+          0.58,
+          -2.85
+        ],
+        "max": [
+          2.08,
+          2.215,
+          2.64
+        ]
+      },
+      "fingerprints": {
+        "turretMountInterface": "1c1ca50d9b83e5",
+        "runningGear": "1ab7a1772ed25e-1a68aa5509421c"
+      },
+      "hullStations": [
+        {
+          "z": -2.5,
+          "yb": 0.78,
+          "yt": 1.5,
+          "xb": 1,
+          "xs": 1.14,
+          "xt": 1.06
+        },
+        {
+          "z": -2.2,
+          "yb": 0.7,
+          "yt": 1.82,
+          "xb": 1.06,
+          "xs": 1.22,
+          "xt": 1.17
+        },
+        {
+          "z": -1.85,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 1.45,
+          "yb": 0.68,
+          "yt": 1.86,
+          "xb": 1.08,
+          "xs": 1.22,
+          "xt": 1.18
+        },
+        {
+          "z": 2.05,
+          "yb": 0.7,
+          "yt": 1.52,
+          "xb": 1.04,
+          "xs": 1.18,
+          "xt": 1.06
+        },
+        {
+          "z": 2.44,
+          "yb": 0.76,
+          "yt": 1.04,
+          "xb": 0.94,
+          "xs": 1.04,
+          "xt": 0.9
+        }
+      ],
+      "files": {
+        "glb": {
+          "path": "chassis_10_support/Chassis_10_Support.glb",
+          "bytes": 2202312,
+          "sha256": "b78685e0c3869286e49633b1855037646dbf679a799d0bd15c33d2fc013aadcf"
+        },
+        "gltf": "chassis_10_support/Chassis_10_Support.gltf",
+        "params": "chassis_10_support/Chassis_10_Support.params.json",
+        "previews": [
+          "chassis_10_support/preview/Chassis_10_Support_front.png",
+          "chassis_10_support/preview/Chassis_10_Support_side.png",
+          "chassis_10_support/preview/Chassis_10_Support_rear.png",
+          "chassis_10_support/preview/Chassis_10_Support_three-quarter.png"
+        ],
+        "reload": {
+          "ok": true,
+          "detail": "GLTFLoader parsed; 76 shoe nodes, 37360 triangles (orig 37360), interface fingerprint matches, missing nodes: none"
+        }
+      },
+      "validation": {
+        "pass": true,
+        "checks": [
+          {
+            "name": "Mount keep-out zone A (ring deck, r<1.15 m)",
+            "pass": true,
+            "detail": "0 hull vertices above y=1.875 inside r<1.15"
+          },
+          {
+            "name": "Mount keep-out zone B (turret sweep, r<1.60 m, y>2.0)",
+            "pass": true,
+            "detail": "0 hull vertices inside the turret sweep volume"
+          },
+          {
+            "name": "Hull clear of road-wheel / suspension envelope",
+            "pass": true,
+            "detail": "0 vertices inside |x|≥1.25, y<1.56"
+          },
+          {
+            "name": "Hull clear of track-shoe envelope",
+            "pass": true,
+            "detail": "0 vertices inside 1.45≤|x|<2.06, y<1.72"
+          },
+          {
+            "name": "Overall width within platform limit (±2.16 m)",
+            "pass": true,
+            "detail": "0 vertices beyond ±2.16 m"
+          },
+          {
+            "name": "Mesh data finite (no NaN)",
+            "pass": true,
+            "detail": "0 invalid vertices"
+          },
+          {
+            "name": "TURRET_MOUNT_INTERFACE present, empty, anchored at (0,1.94,0)",
+            "pass": true,
+            "detail": "anchor world = (0.000, 1.940, 0.000), no attachments"
+          },
+          {
+            "name": "Left/right track systems mirrored & aligned",
+            "pass": true,
+            "detail": "L x[-2.067, -1.210]  R x[1.210, 2.067], z[-2.52, 2.52], 38+38 shoes"
+          },
+          {
+            "name": "No turret / weapon nodes attached",
+            "pass": true,
+            "detail": "node-name scan + keep-out volumes clean"
+          },
+          {
+            "name": "No floating / disconnected hull parts (AABB proxy)",
+            "pass": true,
+            "detail": "82 hull parts, 0 not connected to the hull shell"
+          },
+          {
+            "name": "No degenerate hull triangles",
+            "pass": true,
+            "detail": "0 zero-area triangles"
+          }
+        ]
+      }
+    }
+  ]
+}

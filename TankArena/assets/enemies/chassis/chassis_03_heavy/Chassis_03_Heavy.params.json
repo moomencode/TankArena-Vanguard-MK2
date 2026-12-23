@@ -1,0 +1,141 @@
+{
+  "id": 3,
+  "name": "Heavy Chassis",
+  "node": "Chassis_03_Heavy",
+  "stations": [
+    {
+      "z": -2.52,
+      "yb": 0.78,
+      "yt": 1.42,
+      "xb": 1,
+      "xs": 1.14,
+      "xt": 1.06
+    },
+    {
+      "z": -2.2,
+      "yb": 0.7,
+      "yt": 1.8,
+      "xb": 1.06,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": -1.8,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 1.4,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 2,
+      "yb": 0.7,
+      "yt": 1.62,
+      "xb": 1.04,
+      "xs": 1.22,
+      "xt": 1.12
+    },
+    {
+      "z": 2.3,
+      "yb": 0.72,
+      "yt": 1.4,
+      "xb": 0.98,
+      "xs": 1.12,
+      "xt": 1
+    },
+    {
+      "z": 2.5,
+      "yb": 0.8,
+      "yt": 1.22,
+      "xb": 0.92,
+      "xs": 1.04,
+      "xt": 0.9
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#3b4426",
+      "m": 0.12,
+      "r": 0.82
+    },
+    "armor": {
+      "c": "#4a5a32",
+      "m": 0.13,
+      "r": 0.7699999999999999
+    },
+    "armorLight": {
+      "c": "#58693a",
+      "m": 0.09999999999999999,
+      "r": 0.7999999999999999
+    },
+    "accent": {
+      "c": "#2e3524",
+      "m": 0.07999999999999999,
+      "r": 0.87
+    },
+    "mark": {
+      "c": "#6b4f35",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#1f2522",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Tall 0.42 m vertical nose plate + three stacked 0.10–0.12 m glacis plates",
+    "Wide fender shelf (x ±2.12 m) with six deep skirt panels per side",
+    "Armored engine cover and thick rear plate",
+    "Heavy stepped nose geometry"
+  ],
+  "colorScheme": "Dark olive and military green",
+  "finish": "Dense matte paint (rough 0.82), slightly higher metallic wear",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

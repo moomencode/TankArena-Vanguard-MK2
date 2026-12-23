@@ -1,0 +1,44 @@
+{
+ "id": 1,
+ "name_ar": "الوادي الأخضر",
+ "name_en": "Green Valley",
+ "biome": "forest",
+ "objective": "waves",
+ "reward": 60,
+ "enemy_hp_mult": 1.0,
+ "enemy_damage_mult": 1.0,
+ "tutorial": [
+  "hint_move",
+  "hint_aim",
+  "hint_fire",
+  "hint_crates",
+  "hint_clear"
+ ],
+ "grid": [
+  "########################",
+  "#................WW....#",
+  "#.....T..........WWSSC.#",
+  "#..CC.....T......WWSSB.#",
+  "#.........CC.R.B.WW.~..#",
+  "#T........R......WW.~..#",
+  "#.........e......WW.~T.#",
+  "#~P~~~~~~~~~~~~~~KK~~~~#",
+  "#................WW....#",
+  "#............B...WW....#",
+  "#.......DDDD.....WW..SS#",
+  "#.R.....RDDB....TWW..SS#",
+  "#...B.......e.TT.WWC.R.#",
+  "#................WW....#",
+  "########################"
+ ],
+ "waves": [
+  {
+   "enemies": [
+    {
+     "type": "normal",
+     "count": 2
+    }
+   ]
+  }
+ ]
+}

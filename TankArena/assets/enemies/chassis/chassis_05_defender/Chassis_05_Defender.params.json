@@ -1,0 +1,134 @@
+{
+  "id": 5,
+  "name": "Defender Chassis",
+  "node": "Chassis_05_Defender",
+  "stations": [
+    {
+      "z": -2.5,
+      "yb": 0.78,
+      "yt": 1.4,
+      "xb": 0.98,
+      "xs": 1.12,
+      "xt": 1.04
+    },
+    {
+      "z": -2.15,
+      "yb": 0.7,
+      "yt": 1.78,
+      "xb": 1.06,
+      "xs": 1.22,
+      "xt": 1.17
+    },
+    {
+      "z": -1.7,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 1.6,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 2.15,
+      "yb": 0.7,
+      "yt": 1.5,
+      "xb": 1.04,
+      "xs": 1.18,
+      "xt": 1.08
+    },
+    {
+      "z": 2.48,
+      "yb": 0.78,
+      "yt": 1.05,
+      "xb": 0.95,
+      "xs": 1.02,
+      "xt": 0.9
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#5a6540",
+      "m": 0.12,
+      "r": 0.8
+    },
+    "armor": {
+      "c": "#48522f",
+      "m": 0.13,
+      "r": 0.75
+    },
+    "armorLight": {
+      "c": "#6a7549",
+      "m": 0.09999999999999999,
+      "r": 0.78
+    },
+    "accent": {
+      "c": "#2f3626",
+      "m": 0.07999999999999999,
+      "r": 0.8500000000000001
+    },
+    "mark": {
+      "c": "#8c7a4a",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#222a24",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Wide fender shelf to x ±2.10 m",
+    "Layered skirts (two plates deep) with staggered joints",
+    "Slat-cage rail along each shelf edge",
+    "Double-layer flat glacis",
+    "Dark protective belt and rear screen plate"
+  ],
+  "colorScheme": "Olive green with darker protective sections",
+  "finish": "Matte olive (rough 0.8) with dark-green protective plates",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Texture2D" path="res://asset_library/textures/04_MILITARY_PROPS/Barrels/Barrel_Explosive_Red_001.png" id="1_tex"]
+[ext_resource type="Script" path="res://asset_library/scripts/library_destructible.gd" id="2_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(247.2, 418)
+
+[node name="Barrel_Explosive_Red_001" type="StaticBody2D"]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("2_script")
+library_kind = "barrel"
+library_texture = ExtResource("1_tex")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+position = Vector2(-180, -255.5)
+texture_filter = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 33.5)
+shape = SubResource("RectangleShape2D_1")

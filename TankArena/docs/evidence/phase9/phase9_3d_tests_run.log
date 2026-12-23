@@ -1,0 +1,101 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS  script loads and compiles: tank_catalog_3d.gd
+PASS  script loads and compiles: turret_mount_3d.gd
+PASS  script loads and compiles: tank_chassis_controller_3d.gd
+PASS  script loads and compiles: turret_controller_3d.gd
+PASS  script loads and compiles: tank_orbit_camera_3d.gd
+PASS  script loads and compiles: direction_debug_overlay_3d.gd
+PASS  script loads and compiles: prototype_projectile_3d.gd
+PASS  script loads and compiles: phase9_3d_tank_test.gd
+PASS  chassis GLB present and imported: chassis_01_light
+PASS  chassis GLB present and imported: chassis_02_medium
+PASS  chassis GLB present and imported: chassis_03_heavy
+PASS  chassis GLB present and imported: chassis_03_heavy_rev02
+PASS  chassis GLB present and imported: chassis_04_assault
+PASS  chassis GLB present and imported: chassis_05_defender
+PASS  chassis GLB present and imported: chassis_06_mobile
+PASS  chassis GLB present and imported: chassis_07_artillery_style
+PASS  chassis GLB present and imported: chassis_08_amphibious
+PASS  chassis GLB present and imported: chassis_09_stealth
+PASS  chassis GLB present and imported: chassis_10_support
+PASS  turret GLB present and imported: turret_01
+PASS  turret GLB present and imported: turret_02
+PASS  turret GLB present and imported: turret_03
+PASS  turret GLB present and imported: turret_04
+PASS  turret GLB present and imported: turret_05
+PASS  turret GLB present and imported: turret_06
+PASS  turret GLB present and imported: turret_07
+PASS  turret GLB present and imported: turret_08
+PASS  turret GLB present and imported: turret_09
+PASS  turret GLB present and imported: turret_10
+PASS  turret GLB present and imported: temp_enemy
+PASS  prototype scene present
+PASS  player tank GLB present
+PASS  catalog: every turret has a unit weapon_forward
+PASS  catalog: every turret has a muzzle point away from origin
+PASS  catalog: 11 turret entries (10 production + temporary)
+PASS  catalog: 11 chassis entries (10 + Heavy Rev02)
+PASS  chassis contains TURRET_MOUNT_ANCHOR
+PASS  anchor local position = (0, 1.94, 0) +/- 5 mm  [(0.0, 1.94, 0.0)]
+PASS  anchor has identity rotation
+PASS  chassis model hull forward is +Z (basis.z == (0,0,1))
+PASS  turret_01 has Azimuth_Pivot and Weapon_Elevation_Pivot nodes
+PASS  Azimuth_Pivot rest rotation is identity (translation only)
+PASS  Azimuth_Pivot local position = (0, 0.16, 0)  [(0.0, 0.16, 0.0)]
+PASS  Weapon_Elevation_Pivot rest rotation is identity
+PASS  turret base (Mount_Base) meshes found
+PASS  turret base half-extent X and Z within 0.01 m of catalog radius 0.862  [x=0.8620 z=0.8620]
+PASS  turret_01 configures without error
+PASS  mount attached under TURRET_MOUNT_ANCHOR
+PASS  turret base origin coincides with anchor (world) +/- 5 mm
+PASS  turret base sits on plane y = 1.94 m
+PASS  production weapon correction is 180 deg (-Z -> +Z)  [-3.1416 rad]
+PASS  bore at rest points along hull forward (+Z), horizontal error < 0.5 deg  [heading=-0.000]
+PASS  muzzle at hull frame (0, 1.94+0.521, +1.71) within 5 mm  [(-0.0, 2.461, 1.71)]
+PASS  muzzle z equals geometric weapon tip z (AABB) within 0.02 m  [geom=1.7100 muzzle=1.7100]
+PASS  temporary turret needs no yaw correction
+PASS  temporary turret bore aligns with hull +Z
+PASS  temporary turret: elevation +10 raises bore by 10 deg (+/- 0.5)  [delta=10.000]
+PASS  compute_correction_yaw(-Z -> +Z) = PI
+PASS  compute_correction_yaw(+X -> +Z) = -PI/2
+PASS  compute_correction_yaw(+Z -> +Z) = 0
+PASS  azimuth +90 deg: bore swings to hull +X (heading 90 +/- 0.5)  [heading=90.000]
+PASS  azimuth +90 deg: elevation unchanged (0)
+PASS  azimuth changes do not move the chassis
+PASS  full 360 deg azimuth sweep: bore heading tracks azimuth (max err < 0.5 deg)  [max=0.0000]
+PASS  azimuth returns to hull forward after 360 deg
+PASS  elevation +10 deg raises bore by 10 deg (+/- 0.5 deg over rest pitch)  [pitch=10.047 rest=0.047]
+PASS  elevation keeps the trunnion (elevation pivot) fixed in world
+PASS  elevation does not change azimuth
+PASS  elevation -5 deg lowers bore by 5 deg  [pitch=-4.953]
+PASS  elevation clamps at max (20 deg)  [20.000]
+PASS  elevation clamps at min (-8 deg)  [-8.000]
+PASS  chassis still unchanged after articulation
+PASS  turret_05 azimuth -45 deg tracks (heading err < 0.5)  [heading=-45.000]
+PASS  prototype builds the tank without error
+PASS  prototype has a chassis body and a configured mount
+PASS  W drive moves chassis along +Z (6 m/s x 0.5 s = 3 m, +/- 0.5)  [moved=3.000]
+PASS  turret azimuth preserved during hull drive (45 deg)
+PASS  D turn rotates hull yaw by 75 deg/s x 0.5 s (+/- 0.5 deg)  [dyaw=37.500]
+PASS  turret azimuth preserved during hull turn (still 45 deg)
+PASS  world bore direction follows hull yaw (changed)
+PASS  hull-frame azimuth still 45 deg after hull turn  [heading=45.000]
+PASS  placeholder projectile spawns from muzzle
+PASS  placeholder projectile direction equals bore direction
+PASS  prototype scene loads as PackedScene
+PASS  prototype root script attached
+PASS  prototype has Camera3D
+PASS  prototype camera is current
+PASS  prototype has DirectionalLight3D
+PASS  prototype has WorldEnvironment
+PASS  prototype has ground StaticBody3D with collision
+PASS  prototype has HUD label
+PASS  prototype mount is attached to chassis anchor
+PASS  prototype turret key is turret_01
+PASS  input action tank_forward registered
+PASS  input action turret_left registered
+PASS  input action cannon_up registered
+PASS  project.godot main scene still res://scenes/main/Main.tscn
+PHASE9 3D TESTS PASSED: 97  FAILED: 0
+EXIT=0

@@ -1,0 +1,1560 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://experiments/map01_open_grassland/scripts/map01_root.gd" id="1_3qcpj"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/ground/map01_ground.png" id="2_h2xl2"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/water/pond_water.png" id="3_4iik4"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_top_left.png" id="4_p7n1d"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_pine_278.png" id="5_u5t5y"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_pine_pond.png" id="6_1xikg"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_tc_690.png" id="7_5xup4"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_pine_700.png" id="8_2nok5"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_tc_side_pine.png" id="9_pnb4v"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_top_1035.png" id="10_ptqww"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_autumn_1095.png" id="11_gjglc"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_arch_left_pine.png" id="12_xg8h5"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_arch_right.png" id="13_2pm0p"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_tr_1350.png" id="14_uqldq"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_rm_1360.png" id="15_ycvr0"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_right_1605.png" id="16_vyyqy"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_pine_edge_1640.png" id="17_0jxrl"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_rightedge_small.png" id="18_gcgkf"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_cl_632.png" id="19_etje6"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_center_492.png" id="20_i343a"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_ml_autumn.png" id="21_yulw4"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_ml_pine.png" id="22_3ifg0"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_left_low.png" id="23_4fn3u"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bl_pine_edge.png" id="24_bii51"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bl_leafy.png" id="25_lius4"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bl_small.png" id="26_cro3n"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_center_pine.png" id="27_c13bs"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bcl_leafy.png" id="28_2833v"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bcl_pine_big.png" id="29_15acw"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bcl_pine_small.png" id="30_3p6pa"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bottom_pine.png" id="31_qv2dg"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bottom_green.png" id="32_weyuc"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_bottom_autumn.png" id="33_071yk"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_autumn.png" id="34_oj5lg"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_green.png" id="35_pp6ad"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_smallpine.png" id="36_mvc34"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_arch_small.png" id="37_s3xty"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_bigpine.png" id="38_mwjvt"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/trees/tree_br_bigleafy.png" id="39_4f5of"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_tl_cliff.png" id="40_y2fu7"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_pond_top.png" id="41_fmxpi"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_nw_ruin.png" id="42_o3xqe"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_top_570.png" id="43_775mc"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_top_635.png" id="44_nmejj"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_tc_pile.png" id="45_bsvx0"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rock_tc_small.png" id="46_4grf3"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_rm_small.png" id="47_ixctm"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_rm_boulder.png" id="48_8lix5"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_central.png" id="49_bqbxt"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rock_center_small.png" id="50_u0lh7"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_bl_cliff.png" id="51_s58vf"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_bcl_pile.png" id="52_yi7os"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rock_bc_small.png" id="53_iljnh"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_bottom_mid.png" id="54_lslxl"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_br_cliff.png" id="55_t2bxa"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_tr_cliff_a.png" id="56_avo5h"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/rocks/rocks_tr_cliff_b.png" id="57_yw54x"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_w1_450.png" id="58_affqe"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_arch_w2.png" id="59_ky410"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_tr_w3.png" id="60_oi8r0"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_rm_w4.png" id="61_oo57k"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_rc_w5.png" id="62_u23ce"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_ml_w6.png" id="63_n76ck"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_pillar_c.png" id="64_r6iis"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/walls/wall_arch_br_w8.png" id="65_u0r6m"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crate_tl_group.png" id="66_md1xw"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crate_nw_ruin.png" id="67_vr805"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_nw_blue.png" id="68_o2eue"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crates_cl_group.png" id="69_ntnt6"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_center_red.png" id="70_2naq8"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_center_blue.png" id="71_6lec3"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crate_tr_wall.png" id="72_f7rqo"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_tr_wall_red.png" id="73_rphoe"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_rm_red.png" id="74_pmq61"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crate_rm.png" id="75_8bwxk"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_ml_red.png" id="76_ca0gf"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_ml_blue.png" id="77_3nsmf"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_bc_red.png" id="78_k3mvk"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/barrel_bc_blue.png" id="79_yfv2v"]
+[ext_resource type="Texture2D" path="res://experiments/map01_open_grassland/assets/props/crates_bottom_group.png" id="80_wlxns"]
+[ext_resource type="Script" path="res://experiments/map01_open_grassland/scripts/collision_debug_overlay.gd" id="81_tl8ls"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dqeh0"]
+radius = 15.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qq48i"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_k588o"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_476fy"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_htewc"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_p6pvb"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3ubl8"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d8xnf"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a50dx"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_axcb7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xot7a"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cjqe3"]
+radius = 8.8
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_3vydq"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_obm1m"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_i6bic"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4y651"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rih6g"]
+radius = 11.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y15gx"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c4jvq"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qmvjk"]
+radius = 8.8
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xjx0u"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_sl4jh"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ooayv"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5xdr1"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xfxq7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aya3y"]
+radius = 15.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vg8lb"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_y3gnu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7lhjw"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uuym3"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_visr3"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7dbig"]
+radius = 9.4
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jxput"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_u5pdu"]
+radius = 8.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vu2tn"]
+radius = 8.8
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tg344"]
+radius = 8.2
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5c6bd"]
+size = Vector2(48, 1037)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8orgt"]
+size = Vector2(48, 1037)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p3i4m"]
+size = Vector2(1768, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n24qd"]
+size = Vector2(1768, 48)
+
+[node name="Map01OpenGrassland" type="Node2D" unique_id=1439353158]
+script = ExtResource("1_3qcpj")
+
+[node name="Ground" type="Node2D" parent="." unique_id=1523267902 groups=["map01_ground"]]
+
+[node name="GroundLayer" type="Sprite2D" parent="Ground" unique_id=893581981]
+texture_filter = 1
+texture = ExtResource("2_h2xl2")
+centered = false
+
+[node name="Roads" type="Node2D" parent="." unique_id=651134485 groups=["map01_roads"]]
+metadata/paths = [{
+"half_width": 36.0,
+"id": "north_west_entry",
+"points": PackedVector2Array(327, 0, 326, 20, 326, 40, 329, 70, 334, 100, 350, 128, 374, 155, 381, 185, 383, 215, 379, 245, 372, 275, 371, 305, 380, 335, 388, 365, 396, 395, 406, 425, 420, 442)
+}, {
+"half_width": 36.0,
+"id": "north_east_entry",
+"points": PackedVector2Array(1172, 0, 1176, 20, 1185, 35, 1208, 62, 1248, 88, 1276, 112, 1288, 140, 1292, 170, 1290, 200, 1272, 238, 1230, 272, 1190, 300, 1180, 330, 1182, 362, 1186, 395, 1170, 425, 1152, 446)
+}, {
+"half_width": 38.0,
+"id": "main_horizontal",
+"points": PackedVector2Array(255, 492, 300, 468, 340, 454, 370, 450, 400, 448, 430, 426, 460, 416, 500, 413, 540, 416, 580, 415, 620, 416, 660, 418, 690, 424, 720, 442, 760, 470, 800, 477, 840, 476, 880, 480, 920, 467, 960, 461, 1000, 455, 1040, 459, 1080, 453, 1120, 453, 1160, 452, 1200, 455, 1240, 452, 1280, 457, 1320, 455, 1360, 458, 1400, 453, 1440, 454, 1480, 455, 1520, 474, 1560, 496, 1600, 528, 1640, 542, 1672, 548)
+}, {
+"half_width": 36.0,
+"id": "south_west_branch",
+"points": PackedVector2Array(300, 468, 272, 490, 252, 512, 236, 540, 224, 572, 238, 602, 247, 630, 246, 660, 241, 692, 245, 722, 258, 750, 300, 780, 350, 800, 382, 812, 422, 840, 445, 870, 449, 900, 444, 930, 447, 941)
+}]
+
+[node name="Water" type="Node2D" parent="." unique_id=1021047425 groups=["map01_water"]]
+
+[node name="pond_water" type="Sprite2D" parent="Water" unique_id=710679814 groups=["map01_sprite_water"]]
+texture_filter = 1
+position = Vector2(0, 274)
+texture = ExtResource("3_4iik4")
+centered = false
+
+[node name="Trees" type="Node2D" parent="." unique_id=2033532650 groups=["map01_trees"]]
+
+[node name="tree_top_left" type="Sprite2D" parent="Trees" unique_id=1377190351 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(336, 0)
+texture = ExtResource("4_p7n1d")
+centered = false
+
+[node name="tree_pine_278" type="Sprite2D" parent="Trees" unique_id=564855368 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(240, 84)
+texture = ExtResource("5_u5t5y")
+centered = false
+
+[node name="tree_pine_pond" type="Sprite2D" parent="Trees" unique_id=899184060 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(16, 151)
+texture = ExtResource("6_1xikg")
+centered = false
+
+[node name="tree_tc_690" type="Sprite2D" parent="Trees" unique_id=114171588 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(658, 6)
+texture = ExtResource("7_5xup4")
+centered = false
+
+[node name="tree_pine_700" type="Sprite2D" parent="Trees" unique_id=905835445 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(694, 0)
+texture = ExtResource("8_2nok5")
+centered = false
+
+[node name="tree_tc_side_pine" type="Sprite2D" parent="Trees" unique_id=1086616432 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(891, 12)
+texture = ExtResource("9_pnb4v")
+centered = false
+
+[node name="tree_top_1035" type="Sprite2D" parent="Trees" unique_id=1298533356 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(990, 0)
+texture = ExtResource("10_ptqww")
+centered = false
+
+[node name="tree_autumn_1095" type="Sprite2D" parent="Trees" unique_id=379981794 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1044, 24)
+texture = ExtResource("11_gjglc")
+centered = false
+
+[node name="tree_arch_left_pine" type="Sprite2D" parent="Trees" unique_id=812178646 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(956, 156)
+texture = ExtResource("12_xg8h5")
+centered = false
+
+[node name="tree_arch_right" type="Sprite2D" parent="Trees" unique_id=175514423 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1129, 82)
+texture = ExtResource("13_2pm0p")
+centered = false
+
+[node name="tree_tr_1350" type="Sprite2D" parent="Trees" unique_id=1726562962 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1318, 8)
+texture = ExtResource("14_uqldq")
+centered = false
+
+[node name="tree_rm_1360" type="Sprite2D" parent="Trees" unique_id=1627166014 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1302, 254)
+texture = ExtResource("15_ycvr0")
+centered = false
+
+[node name="tree_right_1605" type="Sprite2D" parent="Trees" unique_id=821631232 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1550, 202)
+texture = ExtResource("16_vyyqy")
+centered = false
+
+[node name="tree_pine_edge_1640" type="Sprite2D" parent="Trees" unique_id=288363473 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1598, 325)
+texture = ExtResource("17_0jxrl")
+centered = false
+
+[node name="tree_rightedge_small" type="Sprite2D" parent="Trees" unique_id=1083337537 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1614, 431)
+texture = ExtResource("18_gcgkf")
+centered = false
+
+[node name="tree_cl_632" type="Sprite2D" parent="Trees" unique_id=1687628676 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(572, 238)
+texture = ExtResource("19_etje6")
+centered = false
+
+[node name="tree_center_492" type="Sprite2D" parent="Trees" unique_id=1744166385 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(434, 439)
+texture = ExtResource("20_i343a")
+centered = false
+
+[node name="tree_ml_autumn" type="Sprite2D" parent="Trees" unique_id=486724362 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(39, 540)
+texture = ExtResource("21_yulw4")
+centered = false
+
+[node name="tree_ml_pine" type="Sprite2D" parent="Trees" unique_id=1049345169 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(104, 550)
+texture = ExtResource("22_3ifg0")
+centered = false
+
+[node name="tree_left_low" type="Sprite2D" parent="Trees" unique_id=205295036 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(0, 659)
+texture = ExtResource("23_4fn3u")
+centered = false
+
+[node name="tree_bl_pine_edge" type="Sprite2D" parent="Trees" unique_id=1998420915 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(0, 806)
+texture = ExtResource("24_bii51")
+centered = false
+
+[node name="tree_bl_leafy" type="Sprite2D" parent="Trees" unique_id=266024677 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(260, 811)
+texture = ExtResource("25_lius4")
+centered = false
+
+[node name="tree_bl_small" type="Sprite2D" parent="Trees" unique_id=243355146 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(350, 879)
+texture = ExtResource("26_cro3n")
+centered = false
+
+[node name="tree_center_pine" type="Sprite2D" parent="Trees" unique_id=256808672 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1064, 458)
+texture = ExtResource("27_c13bs")
+centered = false
+
+[node name="tree_bcl_leafy" type="Sprite2D" parent="Trees" unique_id=512322862 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(604, 700)
+texture = ExtResource("28_2833v")
+centered = false
+
+[node name="tree_bcl_pine_big" type="Sprite2D" parent="Trees" unique_id=2031622417 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(713, 684)
+texture = ExtResource("29_15acw")
+centered = false
+
+[node name="tree_bcl_pine_small" type="Sprite2D" parent="Trees" unique_id=455897426 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(802, 773)
+texture = ExtResource("30_3p6pa")
+centered = false
+
+[node name="tree_bottom_pine" type="Sprite2D" parent="Trees" unique_id=1889594720 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(836, 836)
+texture = ExtResource("31_qv2dg")
+centered = false
+
+[node name="tree_bottom_green" type="Sprite2D" parent="Trees" unique_id=749387635 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(918, 849)
+texture = ExtResource("32_weyuc")
+centered = false
+
+[node name="tree_bottom_autumn" type="Sprite2D" parent="Trees" unique_id=1241857040 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1000, 862)
+texture = ExtResource("33_071yk")
+centered = false
+
+[node name="tree_br_autumn" type="Sprite2D" parent="Trees" unique_id=807917129 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1128, 646)
+texture = ExtResource("34_oj5lg")
+centered = false
+
+[node name="tree_br_green" type="Sprite2D" parent="Trees" unique_id=1121462137 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1196, 681)
+texture = ExtResource("35_pp6ad")
+centered = false
+
+[node name="tree_br_smallpine" type="Sprite2D" parent="Trees" unique_id=334712542 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1301, 769)
+texture = ExtResource("36_mvc34")
+centered = false
+
+[node name="tree_br_arch_small" type="Sprite2D" parent="Trees" unique_id=1042138835 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1528, 690)
+texture = ExtResource("37_s3xty")
+centered = false
+
+[node name="tree_br_bigpine" type="Sprite2D" parent="Trees" unique_id=665678722 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1572, 599)
+texture = ExtResource("38_mwjvt")
+centered = false
+
+[node name="tree_br_bigleafy" type="Sprite2D" parent="Trees" unique_id=1425850794 groups=["map01_sprite_trees"]]
+texture_filter = 1
+position = Vector2(1444, 814)
+texture = ExtResource("39_4f5of")
+centered = false
+
+[node name="Rocks" type="Node2D" parent="." unique_id=651379071 groups=["map01_rocks"]]
+
+[node name="rocks_tl_cliff" type="Sprite2D" parent="Rocks" unique_id=1198587500 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+texture = ExtResource("40_y2fu7")
+centered = false
+
+[node name="rocks_pond_top" type="Sprite2D" parent="Rocks" unique_id=1256718913 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(123, 190)
+texture = ExtResource("41_fmxpi")
+centered = false
+
+[node name="rocks_nw_ruin" type="Sprite2D" parent="Rocks" unique_id=1901086280 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(430, 99)
+texture = ExtResource("42_o3xqe")
+centered = false
+
+[node name="rocks_top_570" type="Sprite2D" parent="Rocks" unique_id=1669642530 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(560, 0)
+texture = ExtResource("43_775mc")
+centered = false
+
+[node name="rocks_top_635" type="Sprite2D" parent="Rocks" unique_id=2064460898 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(633, 0)
+texture = ExtResource("44_nmejj")
+centered = false
+
+[node name="rocks_tc_pile" type="Sprite2D" parent="Rocks" unique_id=1582937705 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(758, 12)
+texture = ExtResource("45_bsvx0")
+centered = false
+
+[node name="rock_tc_small" type="Sprite2D" parent="Rocks" unique_id=1226264454 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(742, 156)
+texture = ExtResource("46_4grf3")
+centered = false
+
+[node name="rocks_rm_small" type="Sprite2D" parent="Rocks" unique_id=1572766378 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1267, 313)
+texture = ExtResource("47_ixctm")
+centered = false
+
+[node name="rocks_rm_boulder" type="Sprite2D" parent="Rocks" unique_id=764620332 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1374, 239)
+texture = ExtResource("48_8lix5")
+centered = false
+
+[node name="rocks_central" type="Sprite2D" parent="Rocks" unique_id=39604735 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(938, 499)
+texture = ExtResource("49_bqbxt")
+centered = false
+
+[node name="rock_center_small" type="Sprite2D" parent="Rocks" unique_id=1548195196 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(345, 498)
+texture = ExtResource("50_u0lh7")
+centered = false
+
+[node name="rocks_bl_cliff" type="Sprite2D" parent="Rocks" unique_id=903953304 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(3, 746)
+texture = ExtResource("51_s58vf")
+centered = false
+
+[node name="rocks_bcl_pile" type="Sprite2D" parent="Rocks" unique_id=1095032598 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(563, 724)
+texture = ExtResource("52_yi7os")
+centered = false
+
+[node name="rock_bc_small" type="Sprite2D" parent="Rocks" unique_id=958875504 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1165, 785)
+texture = ExtResource("53_iljnh")
+centered = false
+
+[node name="rocks_bottom_mid" type="Sprite2D" parent="Rocks" unique_id=1909747143 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1093, 850)
+texture = ExtResource("54_lslxl")
+centered = false
+
+[node name="rocks_br_cliff" type="Sprite2D" parent="Rocks" unique_id=128905469 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1581, 808)
+texture = ExtResource("55_t2bxa")
+centered = false
+
+[node name="rocks_tr_cliff_a" type="Sprite2D" parent="Rocks" unique_id=1900297862 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1355, 0)
+texture = ExtResource("56_avo5h")
+centered = false
+
+[node name="rocks_tr_cliff_b" type="Sprite2D" parent="Rocks" unique_id=1204127671 groups=["map01_sprite_rocks"]]
+texture_filter = 1
+position = Vector2(1545, 43)
+texture = ExtResource("57_yw54x")
+centered = false
+
+[node name="Walls" type="Node2D" parent="." unique_id=1750092118 groups=["map01_walls"]]
+
+[node name="wall_w1_450" type="Sprite2D" parent="Walls" unique_id=1807740217 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(441, 242)
+texture = ExtResource("58_affqe")
+centered = false
+
+[node name="wall_arch_w2" type="Sprite2D" parent="Walls" unique_id=1686621283 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(999, 122)
+texture = ExtResource("59_ky410")
+centered = false
+
+[node name="wall_tr_w3" type="Sprite2D" parent="Walls" unique_id=43803004 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(1354, 101)
+texture = ExtResource("60_oi8r0")
+centered = false
+
+[node name="wall_rm_w4" type="Sprite2D" parent="Walls" unique_id=1568318724 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(1462, 320)
+texture = ExtResource("61_oo57k")
+centered = false
+
+[node name="wall_rc_w5" type="Sprite2D" parent="Walls" unique_id=291355095 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(1361, 478)
+texture = ExtResource("62_u23ce")
+centered = false
+
+[node name="wall_ml_w6" type="Sprite2D" parent="Walls" unique_id=1529843766 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(345, 576)
+texture = ExtResource("63_n76ck")
+centered = false
+
+[node name="wall_pillar_c" type="Sprite2D" parent="Walls" unique_id=1515191920 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(560, 458)
+texture = ExtResource("64_r6iis")
+centered = false
+
+[node name="wall_arch_br_w8" type="Sprite2D" parent="Walls" unique_id=284150649 groups=["map01_sprite_walls"]]
+texture_filter = 1
+position = Vector2(1378, 665)
+texture = ExtResource("65_u0r6m")
+centered = false
+
+[node name="Props" type="Node2D" parent="." unique_id=1685786955 groups=["map01_props"]]
+
+[node name="crate_tl_group" type="Sprite2D" parent="Props" unique_id=1505329897 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(211, 81)
+texture = ExtResource("66_md1xw")
+centered = false
+
+[node name="crate_nw_ruin" type="Sprite2D" parent="Props" unique_id=630127773 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(485, 135)
+texture = ExtResource("67_vr805")
+centered = false
+
+[node name="barrel_nw_blue" type="Sprite2D" parent="Props" unique_id=1568646049 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(562, 131)
+texture = ExtResource("68_o2eue")
+centered = false
+
+[node name="crates_cl_group" type="Sprite2D" parent="Props" unique_id=1975355266 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(637, 310)
+texture = ExtResource("69_ntnt6")
+centered = false
+
+[node name="barrel_center_red" type="Sprite2D" parent="Props" unique_id=2027244272 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1068, 295)
+texture = ExtResource("70_2naq8")
+centered = false
+
+[node name="barrel_center_blue" type="Sprite2D" parent="Props" unique_id=2087125274 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1100, 310)
+texture = ExtResource("71_6lec3")
+centered = false
+
+[node name="crate_tr_wall" type="Sprite2D" parent="Props" unique_id=600120889 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1408, 152)
+texture = ExtResource("72_f7rqo")
+centered = false
+
+[node name="barrel_tr_wall_red" type="Sprite2D" parent="Props" unique_id=924706946 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1436, 157)
+texture = ExtResource("73_rphoe")
+centered = false
+
+[node name="barrel_rm_red" type="Sprite2D" parent="Props" unique_id=1133778871 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1427, 289)
+texture = ExtResource("74_pmq61")
+centered = false
+
+[node name="crate_rm" type="Sprite2D" parent="Props" unique_id=2058241294 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1451, 281)
+texture = ExtResource("75_8bwxk")
+centered = false
+
+[node name="barrel_ml_red" type="Sprite2D" parent="Props" unique_id=1699541080 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(304, 617)
+texture = ExtResource("76_ca0gf")
+centered = false
+
+[node name="barrel_ml_blue" type="Sprite2D" parent="Props" unique_id=1085794048 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(330, 632)
+texture = ExtResource("77_3nsmf")
+centered = false
+
+[node name="barrel_bc_red" type="Sprite2D" parent="Props" unique_id=2127241219 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1097, 721)
+texture = ExtResource("78_k3mvk")
+centered = false
+
+[node name="barrel_bc_blue" type="Sprite2D" parent="Props" unique_id=26782532 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(1133, 732)
+texture = ExtResource("79_yfv2v")
+centered = false
+
+[node name="crates_bottom_group" type="Sprite2D" parent="Props" unique_id=457404079 groups=["map01_sprite_props"]]
+texture_filter = 1
+position = Vector2(504, 861)
+texture = ExtResource("80_wlxns")
+centered = false
+
+[node name="Collision" type="Node2D" parent="." unique_id=1056786817 groups=["map01_collision"]]
+metadata/collision_layer_world = 1
+metadata/collision_mask_world = 0
+
+[node name="Water_pond_water" type="StaticBody2D" parent="Collision" unique_id=965101046 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "pond_water"
+metadata/category = "water"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Water_pond_water" unique_id=1551603503]
+polygon = PackedVector2Array(0, 319, 15, 320, 16, 317, 30, 314, 29, 320, 35, 320, 36, 314, 34, 313, 41, 314, 46, 319, 52, 319, 51, 313, 54, 312, 55, 317, 68, 315, 74, 319, 74, 325, 85, 326, 88, 320, 88, 314, 84, 312, 85, 309, 102, 312, 110, 305, 108, 293, 94, 296, 93, 299, 86, 299, 85, 295, 88, 295, 89, 291, 90, 295, 97, 295, 102, 292, 104, 285, 110, 285, 114, 282, 117, 286, 126, 285, 127, 269, 134, 269, 138, 261, 149, 259, 149, 255, 167, 255, 173, 259, 178, 259, 178, 262, 191, 262, 195, 260, 195, 257, 201, 255, 203, 249, 206, 251, 218, 250, 220, 263, 225, 263, 225, 257, 227, 256, 235, 257, 240, 261, 252, 262, 250, 269, 240, 274, 240, 281, 246, 281, 247, 277, 253, 277, 255, 273, 261, 276, 271, 275, 272, 282, 279, 282, 279, 276, 282, 276, 283, 280, 286, 281, 285, 287, 299, 290, 300, 297, 302, 297, 302, 299, 299, 299, 299, 303, 292, 304, 292, 309, 299, 310, 294, 311, 294, 319, 284, 320, 284, 325, 287, 328, 300, 328, 300, 331, 291, 333, 289, 335, 290, 341, 283, 342, 281, 350, 263, 346, 263, 353, 258, 353, 257, 356, 257, 362, 262, 362, 262, 364, 255, 366, 255, 372, 269, 370, 272, 374, 275, 374, 276, 378, 272, 378, 271, 383, 265, 382, 257, 384, 254, 389, 243, 390, 244, 402, 250, 402, 256, 393, 263, 400, 257, 400, 251, 405, 241, 404, 241, 406, 236, 406, 236, 412, 240, 412, 236, 415, 232, 414, 230, 405, 223, 405, 222, 412, 225, 413, 226, 423, 224, 428, 223, 426, 211, 427, 206, 436, 204, 424, 195, 425, 195, 433, 198, 434, 198, 437, 192, 439, 192, 442, 189, 440, 189, 434, 177, 431, 177, 437, 171, 439, 173, 448, 166, 449, 166, 458, 160, 458, 159, 461, 146, 466, 147, 475, 144, 480, 140, 480, 139, 476, 133, 472, 128, 472, 127, 477, 124, 477, 124, 472, 119, 472, 120, 468, 127, 467, 128, 457, 122, 457, 118, 461, 110, 459, 107, 462, 104, 453, 97, 452, 96, 448, 91, 448, 89, 458, 82, 454, 82, 451, 77, 451, 80, 444, 82, 444, 81, 432, 76, 432, 75, 435, 65, 435, 65, 442, 71, 442, 73, 444, 71, 446, 63, 443, 63, 440, 54, 440, 54, 438, 43, 437, 42, 435, 29, 438, 21, 437, 22, 428, 14, 427, 12, 420, 3, 422, 2, 429, 0, 429, 0, 332, 5, 330, 5, 325, 0, 323)
+
+[node name="Props_crate_tl_group" type="StaticBody2D" parent="Collision" unique_id=1133265734 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crate_tl_group"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crate_tl_group" unique_id=927404538]
+polygon = PackedVector2Array(211, 98, 218, 94, 228, 85, 240, 90, 240, 88, 254, 81, 258, 84, 261, 84, 267, 88, 274, 90, 274, 121, 258, 125, 248, 112, 249, 125, 234, 130, 232, 132, 211, 125)
+
+[node name="Props_crate_nw_ruin" type="StaticBody2D" parent="Collision" unique_id=1001310213 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crate_nw_ruin"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crate_nw_ruin" unique_id=1089617984]
+polygon = PackedVector2Array(485, 143, 490, 142, 503, 135, 518, 140, 520, 142, 526, 143, 526, 171, 522, 172, 521, 174, 513, 177, 508, 181, 493, 176, 491, 174, 485, 173)
+
+[node name="Props_barrel_nw_blue" type="StaticBody2D" parent="Collision" unique_id=1759058677 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_nw_blue"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_nw_blue" unique_id=1907166762]
+polygon = PackedVector2Array(562, 142, 568, 136, 573, 135, 577, 132, 587, 131, 595, 133, 596, 135, 601, 137, 605, 142, 605, 167, 602, 170, 602, 172, 594, 178, 591, 178, 586, 181, 576, 179, 570, 174, 568, 174, 562, 164)
+
+[node name="Props_crates_cl_group" type="StaticBody2D" parent="Collision" unique_id=1060888573 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crates_cl_group"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crates_cl_group" unique_id=1866803632]
+polygon = PackedVector2Array(637, 330, 653, 322, 656, 319, 659, 321, 663, 321, 684, 310, 689, 314, 702, 320, 702, 345, 695, 352, 693, 352, 685, 361, 673, 355, 659, 368, 658, 366, 656, 366, 651, 361, 649, 361, 644, 356, 638, 353)
+
+[node name="Props_barrel_center_red" type="StaticBody2D" parent="Collision" unique_id=1535514607 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_center_red"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_center_red" unique_id=691912972]
+polygon = PackedVector2Array(1068, 307, 1074, 300, 1084, 298, 1090, 295, 1105, 300, 1112, 307, 1112, 340, 1105, 347, 1100, 348, 1091, 353, 1076, 347, 1073, 343, 1071, 343, 1068, 340)
+
+[node name="Props_barrel_center_blue" type="StaticBody2D" parent="Collision" unique_id=903925605 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_center_blue"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_center_blue" unique_id=1988822077]
+polygon = PackedVector2Array(1100, 348, 1105, 347, 1112, 340, 1112, 312, 1119, 310, 1122, 312, 1133, 314, 1136, 317, 1136, 319, 1140, 322, 1140, 349, 1134, 356, 1130, 356, 1119, 360, 1116, 358, 1105, 356, 1100, 350)
+
+[node name="Props_crate_tr_wall" type="StaticBody2D" parent="Collision" unique_id=1274709180 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crate_tr_wall"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crate_tr_wall" unique_id=2128308551]
+polygon = PackedVector2Array(1408, 163, 1415, 160, 1416, 158, 1418, 158, 1426, 152, 1431, 154, 1432, 156, 1445, 162, 1445, 183, 1443, 183, 1442, 185, 1438, 186, 1430, 192, 1417, 186, 1414, 186, 1412, 184, 1409, 184)
+
+[node name="Props_barrel_tr_wall_red" type="StaticBody2D" parent="Collision" unique_id=297683231 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_tr_wall_red"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_tr_wall_red" unique_id=544430548]
+polygon = PackedVector2Array(1436, 188, 1445, 183, 1445, 162, 1441, 161, 1441, 159, 1450, 157, 1462, 160, 1463, 162, 1468, 164, 1468, 186, 1463, 191, 1450, 195, 1438, 191)
+
+[node name="Props_barrel_rm_red" type="StaticBody2D" parent="Collision" unique_id=1874563061 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_rm_red"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_rm_red" unique_id=1397584282]
+polygon = PackedVector2Array(1427, 298, 1430, 296, 1432, 292, 1436, 292, 1443, 289, 1455, 292, 1461, 298, 1461, 325, 1458, 327, 1456, 331, 1444, 336, 1440, 333, 1433, 331, 1427, 325)
+
+[node name="Props_crate_rm" type="StaticBody2D" parent="Collision" unique_id=1723289200 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crate_rm"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crate_rm" unique_id=2083742364]
+polygon = PackedVector2Array(1451, 291, 1460, 287, 1468, 281, 1487, 290, 1487, 316, 1485, 316, 1484, 318, 1477, 321, 1471, 326, 1462, 322, 1461, 298, 1455, 292)
+
+[node name="Props_barrel_ml_red" type="StaticBody2D" parent="Collision" unique_id=230494636 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_ml_red"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_ml_red" unique_id=806375780]
+polygon = PackedVector2Array(304, 630, 309, 622, 315, 621, 323, 617, 338, 622, 344, 630, 343, 656, 340, 658, 339, 661, 333, 662, 325, 666, 310, 661, 304, 654)
+
+[node name="Props_barrel_ml_blue" type="StaticBody2D" parent="Collision" unique_id=537002065 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_ml_blue"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_ml_blue" unique_id=1865551515]
+polygon = PackedVector2Array(330, 664, 339, 661, 344, 654, 344, 633, 347, 632, 362, 637, 368, 644, 368, 661, 362, 668, 347, 673, 339, 669, 333, 668)
+
+[node name="Props_barrel_bc_red" type="StaticBody2D" parent="Collision" unique_id=1475858994 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_bc_red"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_bc_red" unique_id=2098303927]
+polygon = PackedVector2Array(1097, 733, 1102, 726, 1108, 725, 1116, 721, 1132, 727, 1132, 729, 1136, 733, 1136, 769, 1130, 776, 1116, 782, 1110, 778, 1103, 776, 1100, 773, 1100, 771, 1097, 769)
+
+[node name="Props_barrel_bc_blue" type="StaticBody2D" parent="Collision" unique_id=1963523325 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "barrel_bc_blue"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_barrel_bc_blue" unique_id=526352956]
+polygon = PackedVector2Array(1133, 771, 1136, 769, 1136, 736, 1139, 736, 1146, 732, 1159, 736, 1165, 743, 1165, 769, 1162, 771, 1160, 775, 1150, 778, 1148, 780, 1135, 775)
+
+[node name="Props_crates_bottom_group" type="StaticBody2D" parent="Collision" unique_id=151743608 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "crates_bottom_group"
+metadata/category = "props"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Props_crates_bottom_group" unique_id=1255736198]
+polygon = PackedVector2Array(504, 878, 510, 876, 511, 874, 521, 870, 522, 868, 528, 865, 538, 871, 557, 861, 574, 870, 581, 872, 581, 885, 583, 884, 585, 887, 587, 887, 590, 891, 594, 893, 594, 916, 591, 919, 589, 919, 577, 931, 572, 928, 569, 932, 567, 932, 564, 936, 560, 938, 559, 936, 557, 936, 556, 934, 554, 934, 553, 932, 539, 924, 539, 916, 530, 924, 520, 919, 504, 914)
+
+[node name="Rocks_rocks_tl_cliff" type="StaticBody2D" parent="Collision" unique_id=2049649714 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_tl_cliff"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=523875896]
+polygon = PackedVector2Array(99, 115, 101, 115, 102, 107, 103, 114, 111, 114, 115, 125, 121, 125, 125, 122, 131, 128, 137, 127, 137, 122, 131, 119, 128, 102, 124, 101, 121, 77, 115, 78, 115, 71, 104, 65, 104, 63, 110, 63, 110, 56, 120, 56, 120, 50, 118, 49, 124, 49, 127, 45, 127, 49, 136, 55, 136, 60, 150, 59, 153, 54, 162, 53, 162, 56, 156, 57, 156, 62, 169, 62, 183, 53, 183, 47, 173, 46, 170, 43, 165, 43, 161, 47, 159, 40, 155, 40, 155, 36, 159, 36, 158, 28, 161, 25, 161, 18, 156, 13, 164, 15, 173, 10, 176, 13, 176, 19, 179, 19, 171, 21, 171, 24, 168, 26, 168, 33, 165, 35, 165, 40, 171, 39, 174, 44, 186, 43, 186, 41, 189, 44, 196, 44, 198, 37, 200, 40, 206, 40, 206, 45, 211, 45, 213, 40, 224, 37, 225, 31, 215, 27, 219, 25, 219, 19, 216, 16, 207, 17, 210, 14, 211, 5, 206, 5, 204, 8, 201, 5, 202, 0, 208, 0, 208, 4, 215, 4, 217, 6, 222, 6, 223, 0, 225, 0, 225, 6, 229, 7, 231, 11, 241, 14, 244, 18, 250, 17, 250, 10, 245, 10, 245, 5, 235, 6, 236, 0, 253, 0, 253, 5, 257, 6, 260, 16, 265, 16, 266, 12, 272, 13, 273, 9, 276, 9, 276, 4, 273, 3, 273, 0, 280, 0, 279, 6, 289, 7, 289, 10, 291, 10, 291, 14, 287, 16, 287, 23, 296, 27, 295, 34, 302, 34, 302, 40, 296, 41, 295, 44, 291, 45, 291, 48, 288, 48, 288, 51, 283, 51, 282, 47, 276, 47, 269, 51, 269, 53, 266, 49, 257, 49, 257, 60, 249, 59, 247, 67, 239, 44, 237, 31, 230, 32, 228, 38, 226, 38, 226, 49, 223, 49, 222, 45, 213, 45, 208, 48, 208, 54, 213, 58, 213, 61, 209, 61, 210, 68, 216, 68, 222, 62, 225, 62, 225, 54, 229, 60, 225, 65, 225, 74, 233, 75, 236, 78, 243, 78, 245, 76, 246, 82, 244, 82, 244, 86, 243, 84, 238, 84, 236, 87, 235, 84, 219, 83, 220, 92, 216, 95, 210, 94, 211, 103, 206, 98, 206, 93, 210, 93, 209, 84, 203, 83, 204, 93, 200, 94, 200, 99, 203, 102, 203, 107, 207, 108, 203, 121, 201, 121, 202, 103, 191, 105, 189, 100, 184, 100, 183, 109, 180, 105, 180, 99, 184, 99, 184, 96, 190, 97, 191, 88, 194, 88, 193, 77, 190, 77, 191, 65, 189, 55, 184, 55, 179, 60, 175, 60, 170, 65, 167, 65, 167, 79, 173, 79, 173, 84, 181, 84, 179, 89, 177, 89, 177, 94, 172, 99, 171, 112, 162, 113, 162, 103, 157, 103, 157, 109, 150, 110, 149, 115, 147, 111, 142, 111, 140, 124, 145, 126, 141, 126, 141, 133, 146, 133, 146, 126, 149, 126, 149, 130, 159, 129, 158, 136, 154, 136, 155, 142, 142, 142, 140, 141, 140, 135, 134, 135, 132, 138, 129, 130, 118, 132, 118, 138, 116, 138, 115, 127, 110, 127, 109, 120, 103, 121, 104, 131, 100, 131)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=1811620840]
+polygon = PackedVector2Array(0, 77, 7, 76, 10, 78, 9, 89, 26, 87, 26, 96, 32, 96, 35, 85, 45, 92, 49, 92, 50, 98, 58, 98, 62, 94, 75, 93, 91, 95, 87, 97, 86, 104, 84, 99, 70, 101, 70, 106, 75, 114, 78, 115, 78, 117, 70, 117, 70, 122, 78, 126, 84, 126, 84, 130, 79, 130, 79, 137, 88, 140, 96, 138, 96, 144, 87, 142, 83, 148, 79, 141, 74, 141, 74, 152, 68, 153, 66, 159, 66, 151, 59, 151, 59, 157, 53, 158, 53, 162, 49, 163, 49, 165, 36, 166, 43, 159, 52, 159, 53, 154, 58, 154, 58, 141, 56, 139, 51, 139, 53, 148, 49, 148, 47, 151, 47, 148, 41, 145, 41, 143, 45, 143, 45, 138, 40, 138, 40, 143, 29, 141, 31, 168, 23, 170, 26, 169, 24, 161, 14, 164, 14, 155, 21, 145, 21, 138, 13, 139, 13, 135, 23, 132, 23, 126, 16, 125, 11, 128, 11, 135, 8, 135, 8, 132, 0, 133, 0, 100, 7, 100, 7, 95, 0, 92)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=1171142798]
+polygon = PackedVector2Array(0, 62, 11, 57, 11, 51, 15, 49, 17, 51, 28, 50, 27, 63, 32, 63, 32, 56, 39, 54, 39, 52, 49, 51, 49, 45, 50, 48, 56, 49, 54, 51, 55, 58, 49, 59, 49, 64, 52, 67, 38, 71, 38, 76, 43, 76, 41, 79, 36, 77, 36, 71, 33, 71, 33, 67, 39, 66, 39, 61, 34, 61, 33, 65, 25, 64, 24, 62, 19, 62, 17, 65, 9, 64, 4, 71, 0, 71)
+
+[node name="Poly3" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=790392669]
+polygon = PackedVector2Array(67, 66, 69, 64, 75, 65, 75, 57, 70, 57, 68, 52, 78, 54, 80, 47, 89, 47, 89, 44, 93, 45, 90, 48, 86, 48, 86, 53, 89, 53, 89, 55, 94, 55, 95, 53, 96, 55, 101, 55, 103, 52, 104, 54, 103, 57, 94, 57, 90, 68, 87, 67, 88, 56, 81, 56, 81, 61, 76, 64, 76, 67, 68, 69)
+
+[node name="Poly4" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=549727624]
+polygon = PackedVector2Array(89, 80, 99, 82, 100, 86, 105, 86, 105, 84, 109, 83, 109, 86, 106, 87, 106, 96, 102, 100, 100, 100, 99, 95, 92, 95)
+
+[node name="Poly5" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=527446043]
+polygon = PackedVector2Array(113, 36, 116, 33, 122, 33, 122, 31, 126, 35, 131, 35, 131, 30, 138, 28, 133, 42, 131, 42, 132, 36, 123, 36, 115, 44)
+
+[node name="Poly6" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=216968998]
+polygon = PackedVector2Array(104, 139, 105, 133, 106, 136, 113, 139, 113, 143, 118, 145, 118, 152, 117, 147, 111, 147, 111, 144, 104, 142)
+
+[node name="Poly7" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=1265931984]
+polygon = PackedVector2Array(58, 74, 61, 73, 62, 76, 67, 76, 68, 81, 59, 84)
+
+[node name="Poly8" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tl_cliff" unique_id=574324057]
+polygon = PackedVector2Array(246, 74, 248, 69, 253, 69, 254, 66, 257, 66, 254, 76, 246, 76)
+
+[node name="Rocks_rocks_pond_top" type="StaticBody2D" parent="Collision" unique_id=1914594418 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_pond_top"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_pond_top" unique_id=531437305]
+polygon = PackedVector2Array(124, 239, 132, 221, 131, 214, 141, 215, 144, 212, 156, 211, 161, 199, 176, 196, 182, 191, 195, 194, 199, 198, 186, 194, 177, 196, 177, 201, 184, 202, 181, 203, 181, 210, 203, 207, 203, 210, 200, 211, 201, 218, 206, 223, 219, 224, 217, 225, 217, 237, 220, 241, 216, 242, 207, 242, 207, 239, 211, 239, 212, 232, 206, 232, 206, 238, 199, 238, 199, 235, 202, 235, 202, 228, 197, 220, 197, 215, 187, 215, 182, 219, 182, 224, 188, 223, 188, 225, 183, 225, 183, 230, 191, 230, 191, 232, 184, 232, 185, 244, 183, 246, 176, 243, 168, 243, 168, 245, 157, 247, 154, 236, 161, 239, 162, 243, 167, 243, 168, 241, 168, 235, 165, 235, 164, 227, 147, 230, 149, 238, 146, 240, 146, 249, 139, 245, 139, 241, 125, 242)
+
+[node name="Rocks_rocks_nw_ruin" type="StaticBody2D" parent="Collision" unique_id=1565182563 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_nw_ruin"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_nw_ruin" unique_id=1331878920]
+polygon = PackedVector2Array(431, 163, 434, 159, 436, 147, 435, 131, 437, 129, 446, 127, 445, 130, 442, 130, 442, 135, 447, 135, 450, 139, 461, 137, 460, 127, 452, 125, 454, 122, 463, 126, 468, 132, 471, 132, 471, 138, 473, 141, 476, 141, 476, 144, 473, 144, 473, 150, 479, 150, 485, 145, 485, 155, 473, 155, 471, 159, 471, 165, 479, 165, 485, 161, 485, 169, 477, 168, 477, 174, 473, 169, 462, 171, 463, 167, 466, 167, 466, 162, 461, 162, 461, 165, 459, 165, 460, 157, 451, 159, 451, 169, 453, 169, 451, 172, 446, 172, 445, 165, 440, 165, 439, 169, 431, 165)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_nw_ruin" unique_id=1814271404]
+polygon = PackedVector2Array(477, 129, 481, 125, 483, 115, 494, 109, 500, 109, 499, 118, 495, 118, 495, 123, 498, 125, 506, 125, 507, 123, 507, 129, 530, 128, 531, 123, 536, 121, 536, 113, 539, 121, 548, 122, 544, 127, 541, 127, 540, 139, 543, 140, 544, 144, 538, 150, 534, 130, 517, 133, 517, 140, 504, 135, 492, 140, 492, 138, 486, 139, 480, 136, 480, 132)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_nw_ruin" unique_id=1265256057]
+polygon = PackedVector2Array(532, 162, 540, 162, 542, 158, 546, 158, 551, 144, 552, 150, 555, 153, 562, 153, 560, 169, 559, 165, 554, 165, 554, 161, 549, 161, 549, 167, 551, 168, 542, 168, 542, 173, 540, 173, 539, 167, 533, 167)
+
+[node name="Poly3" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_nw_ruin" unique_id=2057881643]
+polygon = PackedVector2Array(514, 103, 521, 100, 529, 104, 541, 103, 545, 106, 545, 109, 558, 113, 559, 117, 549, 121, 550, 114, 544, 114, 541, 106, 526, 106, 524, 103)
+
+[node name="Rocks_rocks_top_570" type="StaticBody2D" parent="Collision" unique_id=1824929051 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_top_570"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_top_570" unique_id=1501644530]
+polygon = PackedVector2Array(561, 14, 574, 18, 577, 7, 582, 3, 582, 0, 590, 0, 590, 6, 595, 10, 595, 13, 612, 15, 612, 17, 601, 20, 600, 43, 596, 43, 592, 41, 592, 37, 581, 39, 581, 37, 575, 37, 575, 35, 571, 35, 571, 32, 567, 32, 566, 25, 569, 25, 569, 19, 566, 19, 566, 16, 561, 16)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_top_570" unique_id=1320906860]
+polygon = PackedVector2Array(614, 12, 616, 12, 616, 5, 632, 3, 632, 29, 629, 29, 629, 24, 623, 24, 627, 23, 625, 12, 620, 12, 617, 15, 614, 15)
+
+[node name="Rocks_rocks_top_635" type="StaticBody2D" parent="Collision" unique_id=674185986 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_top_635"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_top_635" unique_id=1340608416]
+polygon = PackedVector2Array(652, 17, 656, 5, 661, 5, 661, 0, 663, 0, 666, 10, 671, 10, 669, 0, 684, 0, 684, 4, 678, 4, 674, 8, 675, 16, 679, 16, 679, 18, 676, 18, 674, 25, 670, 26, 668, 18, 657, 18, 656, 26, 653, 26, 654, 20)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_top_635" unique_id=797487892]
+polygon = PackedVector2Array(633, 6, 642, 7, 640, 9, 641, 21, 647, 21, 643, 31, 638, 29, 638, 24, 633, 21)
+
+[node name="Rocks_rocks_tc_pile" type="StaticBody2D" parent="Collision" unique_id=1708288340 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_tc_pile"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tc_pile" unique_id=1253690860]
+polygon = PackedVector2Array(759, 131, 762, 126, 762, 116, 763, 119, 771, 119, 773, 114, 777, 112, 777, 99, 767, 101, 766, 110, 763, 110, 761, 107, 762, 100, 772, 96, 772, 91, 769, 90, 769, 87, 775, 84, 777, 76, 782, 72, 786, 57, 789, 57, 792, 52, 809, 50, 811, 48, 815, 31, 819, 25, 826, 24, 828, 21, 838, 21, 838, 19, 843, 19, 847, 15, 851, 15, 851, 13, 856, 13, 860, 17, 868, 21, 874, 21, 874, 23, 878, 23, 882, 28, 885, 28, 886, 34, 879, 37, 879, 41, 872, 43, 875, 57, 872, 57, 871, 47, 859, 48, 854, 52, 854, 59, 851, 60, 852, 78, 855, 80, 866, 79, 875, 76, 875, 68, 893, 66, 891, 70, 882, 71, 882, 76, 886, 81, 885, 89, 890, 91, 891, 96, 896, 96, 898, 85, 901, 102, 898, 102, 897, 105, 893, 100, 886, 101, 886, 97, 873, 100, 868, 104, 868, 110, 867, 108, 862, 108, 862, 120, 857, 120, 857, 112, 851, 112, 851, 120, 857, 121, 857, 127, 864, 126, 866, 136, 862, 140, 857, 140, 856, 136, 852, 135, 852, 133, 842, 131, 850, 126, 850, 116, 846, 115, 845, 97, 837, 98, 837, 102, 830, 101, 829, 104, 826, 104, 825, 115, 825, 124, 834, 122, 833, 129, 836, 132, 836, 141, 846, 140, 844, 146, 824, 143, 824, 140, 820, 139, 824, 137, 823, 129, 817, 128, 814, 133, 809, 134, 808, 142, 808, 148, 815, 148, 815, 140, 817, 154, 814, 154, 814, 149, 809, 149, 809, 154, 801, 154, 800, 148, 796, 147, 796, 145, 791, 145, 790, 147, 789, 145, 773, 142, 783, 139, 782, 131, 769, 132, 769, 127, 764, 127, 761, 135)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tc_pile" unique_id=1034157466]
+polygon = PackedVector2Array(888, 43, 891, 50, 896, 50, 898, 40, 904, 41, 904, 60, 900, 62, 899, 53, 891, 55)
+
+[node name="Rocks_rock_tc_small" type="StaticBody2D" parent="Collision" unique_id=705757860 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rock_tc_small"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rock_tc_small" unique_id=1843054197]
+polygon = PackedVector2Array(743, 174, 748, 172, 747, 165, 750, 163, 751, 168, 756, 168, 761, 161, 765, 161, 765, 159, 770, 157, 778, 160, 768, 160, 765, 163, 765, 168, 774, 169, 784, 163, 787, 166, 779, 168, 778, 172, 769, 172, 767, 177, 768, 183, 765, 184, 763, 184, 761, 178, 746, 177)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rock_tc_small" unique_id=1410792155]
+polygon = PackedVector2Array(778, 178, 779, 174, 787, 174, 787, 171, 798, 171, 798, 176, 793, 177, 793, 182, 789, 182, 788, 186, 785, 185, 783, 180)
+
+[node name="Rocks_rocks_rm_small" type="StaticBody2D" parent="Collision" unique_id=727268243 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_rm_small"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_rm_small" unique_id=1095985784]
+polygon = PackedVector2Array(1268, 354, 1270, 353, 1270, 342, 1274, 338, 1276, 329, 1279, 326, 1289, 324, 1295, 318, 1299, 318, 1312, 325, 1319, 325, 1320, 316, 1316, 315, 1325, 314, 1322, 317, 1321, 325, 1327, 325, 1327, 328, 1333, 328, 1334, 331, 1342, 330, 1342, 332, 1336, 333, 1327, 332, 1326, 326, 1320, 326, 1321, 343, 1331, 342, 1333, 349, 1328, 357, 1327, 355, 1320, 355, 1320, 359, 1315, 359, 1315, 364, 1311, 364, 1311, 358, 1315, 358, 1315, 353, 1310, 353, 1310, 358, 1298, 359, 1298, 357, 1293, 357, 1289, 359, 1287, 356, 1281, 355, 1282, 345, 1275, 346, 1273, 356)
+
+[node name="Rocks_rocks_rm_boulder" type="StaticBody2D" parent="Collision" unique_id=1561755848 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_rm_boulder"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_rm_boulder" unique_id=1028487622]
+polygon = PackedVector2Array(1375, 266, 1384, 266, 1387, 256, 1391, 252, 1397, 252, 1397, 256, 1402, 256, 1402, 261, 1405, 262, 1405, 265, 1416, 266, 1416, 263, 1419, 261, 1418, 273, 1431, 272, 1437, 268, 1437, 263, 1440, 262, 1451, 263, 1451, 260, 1455, 259, 1455, 254, 1445, 254, 1443, 251, 1436, 251, 1436, 248, 1430, 244, 1425, 244, 1424, 248, 1424, 245, 1418, 244, 1425, 240, 1438, 246, 1438, 250, 1448, 249, 1461, 256, 1461, 261, 1456, 261, 1452, 267, 1445, 269, 1445, 280, 1449, 280, 1449, 285, 1456, 286, 1456, 289, 1453, 291, 1443, 289, 1432, 292, 1427, 298, 1427, 313, 1421, 314, 1422, 322, 1418, 321, 1416, 317, 1416, 315, 1419, 315, 1420, 304, 1412, 303, 1413, 309, 1411, 309, 1409, 316, 1407, 316, 1408, 324, 1405, 323, 1405, 317, 1400, 316, 1404, 314, 1404, 309, 1407, 307, 1407, 302, 1404, 301, 1404, 293, 1398, 293, 1400, 292, 1399, 286, 1385, 286, 1385, 283, 1389, 283, 1386, 271, 1384, 268)
+
+[node name="Rocks_rocks_central" type="StaticBody2D" parent="Collision" unique_id=461297892 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_central"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_central" unique_id=244980268]
+polygon = PackedVector2Array(939, 565, 943, 555, 949, 549, 952, 536, 960, 530, 978, 528, 983, 513, 989, 512, 993, 508, 1002, 508, 1002, 511, 996, 511, 992, 514, 992, 525, 1008, 524, 1009, 526, 1017, 526, 1020, 527, 1020, 532, 1025, 532, 1025, 529, 1037, 530, 1044, 527, 1046, 519, 1044, 519, 1045, 513, 1040, 513, 1040, 511, 1033, 511, 1033, 514, 1030, 515, 1030, 510, 1026, 510, 1024, 503, 1018, 503, 1018, 500, 1023, 500, 1033, 505, 1037, 510, 1047, 510, 1059, 518, 1059, 521, 1053, 521, 1049, 529, 1036, 535, 1039, 553, 1048, 554, 1053, 549, 1053, 561, 1057, 561, 1057, 563, 1062, 565, 1056, 566, 1056, 576, 1057, 579, 1065, 578, 1065, 581, 1053, 581, 1055, 588, 1047, 588, 1047, 590, 1043, 591, 1042, 589, 1033, 589, 1033, 583, 1045, 582, 1046, 580, 1046, 570, 1041, 569, 1041, 566, 1032, 566, 1031, 563, 1031, 560, 1036, 560, 1033, 537, 1024, 538, 1022, 539, 1021, 546, 1015, 546, 1016, 555, 1025, 555, 1025, 557, 1016, 557, 1016, 568, 1011, 569, 1012, 586, 1013, 589, 1016, 589, 1015, 598, 1013, 594, 1008, 592, 1008, 588, 996, 589, 995, 582, 967, 584, 963, 576, 959, 576, 958, 573, 953, 573, 953, 579, 951, 579, 952, 571, 943, 570)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_central" unique_id=124528152]
+polygon = PackedVector2Array(1053, 546, 1057, 544, 1060, 521, 1060, 529, 1068, 530, 1065, 531, 1065, 536, 1068, 536, 1067, 542, 1081, 540, 1081, 543, 1078, 543, 1079, 551, 1096, 546, 1096, 570, 1088, 566, 1078, 569, 1072, 561, 1071, 552, 1062, 553, 1061, 547, 1053, 548)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_central" unique_id=1064997231]
+polygon = PackedVector2Array(1019, 568, 1022, 568, 1022, 572, 1030, 577, 1027, 582, 1027, 590, 1024, 589, 1024, 584, 1022, 584)
+
+[node name="Rocks_rock_center_small" type="StaticBody2D" parent="Collision" unique_id=692616063 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rock_center_small"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rock_center_small" unique_id=567309765]
+polygon = PackedVector2Array(346, 518, 353, 516, 358, 503, 363, 500, 368, 499, 368, 506, 371, 508, 379, 506, 379, 509, 372, 510, 372, 524, 367, 522, 365, 517, 352, 518, 350, 521, 346, 520)
+
+[node name="Rocks_rocks_bl_cliff" type="StaticBody2D" parent="Collision" unique_id=2042180318 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_bl_cliff"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=1070014467]
+polygon = PackedVector2Array(4, 926, 14, 927, 14, 922, 5, 921, 6, 917, 11, 916, 11, 909, 5, 909, 7, 900, 15, 899, 13, 907, 23, 906, 27, 902, 27, 913, 33, 913, 36, 903, 39, 913, 44, 913, 45, 908, 51, 908, 51, 904, 60, 906, 61, 903, 66, 903, 68, 890, 59, 887, 64, 881, 63, 874, 58, 874, 57, 880, 51, 876, 43, 875, 37, 877, 34, 881, 27, 881, 23, 887, 23, 881, 19, 881, 17, 876, 12, 875, 12, 872, 18, 872, 18, 875, 23, 875, 27, 871, 30, 878, 35, 878, 36, 870, 44, 872, 45, 867, 46, 873, 51, 873, 55, 867, 58, 867, 58, 860, 51, 860, 51, 854, 43, 852, 40, 848, 27, 849, 29, 847, 39, 847, 40, 841, 48, 839, 52, 834, 58, 806, 62, 805, 68, 798, 88, 794, 95, 769, 104, 762, 111, 762, 111, 766, 114, 766, 114, 768, 100, 767, 100, 772, 103, 772, 106, 778, 118, 779, 118, 783, 131, 785, 129, 792, 135, 792, 135, 790, 142, 791, 133, 797, 133, 806, 138, 806, 139, 802, 141, 807, 145, 807, 142, 809, 142, 817, 153, 818, 154, 823, 162, 823, 162, 818, 178, 817, 179, 811, 165, 806, 165, 798, 166, 804, 173, 803, 173, 808, 179, 810, 196, 810, 201, 808, 202, 805, 205, 805, 205, 810, 195, 812, 195, 823, 201, 824, 191, 831, 183, 832, 184, 818, 179, 818, 176, 821, 167, 823, 167, 835, 161, 834, 160, 840, 162, 841, 155, 842, 153, 846, 146, 843, 146, 837, 140, 837, 140, 852, 138, 853, 130, 852, 130, 850, 138, 849, 138, 838, 128, 829, 128, 827, 133, 826, 134, 819, 115, 822, 115, 824, 106, 824, 106, 830, 110, 833, 119, 832, 120, 839, 107, 840, 109, 848, 105, 850, 105, 858, 112, 858, 113, 856, 116, 866, 138, 867, 142, 866, 142, 861, 138, 860, 138, 858, 146, 858, 146, 855, 149, 855, 146, 860, 147, 868, 139, 870, 138, 874, 133, 874, 128, 879, 130, 889, 142, 890, 162, 885, 158, 886, 155, 891, 152, 891, 152, 897, 167, 898, 173, 894, 178, 894, 179, 904, 186, 902, 187, 894, 188, 907, 179, 906, 177, 919, 182, 919, 182, 913, 194, 916, 194, 913, 201, 906, 202, 912, 195, 916, 196, 923, 212, 921, 214, 924, 229, 924, 240, 922, 241, 930, 245, 934, 245, 941, 237, 941, 235, 927, 227, 927, 227, 932, 230, 932, 227, 935, 226, 931, 220, 931, 219, 941, 194, 941, 194, 938, 189, 938, 189, 941, 137, 941, 139, 931, 133, 931, 131, 941, 123, 941, 125, 928, 118, 928, 118, 941, 103, 941, 102, 934, 93, 936, 93, 930, 90, 930, 89, 925, 76, 924, 78, 932, 74, 933, 76, 914, 64, 907, 52, 910, 53, 918, 59, 919, 57, 927, 53, 926, 52, 921, 47, 916, 42, 916, 35, 927, 25, 931, 23, 941, 22, 936, 19, 936, 21, 929, 8, 932, 8, 928, 4, 928)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=600549133]
+polygon = PackedVector2Array(164, 845, 170, 845, 171, 842, 176, 842, 180, 837, 179, 855, 181, 855, 181, 860, 185, 860, 185, 864, 190, 864, 190, 860, 197, 860, 200, 864, 200, 871, 205, 871, 206, 867, 212, 867, 213, 871, 209, 871, 209, 877, 204, 877, 204, 884, 209, 884, 208, 893, 203, 890, 203, 881, 199, 876, 194, 876, 191, 881, 191, 887, 186, 889, 189, 885, 189, 880, 194, 875, 194, 870, 176, 866, 176, 860, 169, 859, 169, 853)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=314627231]
+polygon = PackedVector2Array(215, 833, 218, 836, 223, 836, 242, 831, 242, 834, 237, 834, 231, 838, 231, 848, 233, 848, 237, 865, 231, 866, 231, 864, 226, 863, 226, 860, 222, 860, 226, 856, 226, 851, 224, 848, 221, 848, 222, 839, 215, 838)
+
+[node name="Poly3" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=534733932]
+polygon = PackedVector2Array(145, 788, 151, 784, 151, 779, 161, 779, 163, 777, 163, 772, 157, 771, 157, 766, 154, 766, 153, 762, 171, 770, 172, 776, 166, 776, 163, 781, 158, 782, 157, 786, 153, 786, 154, 804, 162, 806, 161, 808, 156, 808, 156, 811, 151, 809, 151, 790, 145, 790)
+
+[node name="Poly4" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=549402251]
+polygon = PackedVector2Array(213, 894, 223, 893, 223, 895, 231, 896, 235, 900, 241, 901, 247, 901, 249, 897, 252, 897, 251, 907, 254, 914, 253, 912, 248, 912, 246, 916, 242, 916, 241, 920, 241, 915, 234, 914, 234, 912, 240, 912, 240, 902, 228, 900, 228, 897, 223, 897, 222, 900, 219, 900, 219, 895)
+
+[node name="Poly5" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=1405719660]
+polygon = PackedVector2Array(255, 841, 263, 842, 265, 845, 271, 845, 272, 842, 271, 850, 269, 850, 269, 855, 271, 856, 270, 865, 262, 865, 262, 862, 265, 862, 264, 845, 259, 845, 259, 850, 256, 851)
+
+[node name="Poly6" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=1240673136]
+polygon = PackedVector2Array(238, 867, 243, 867, 242, 852, 244, 852, 246, 857, 251, 857, 251, 860, 257, 863, 257, 865, 262, 865, 262, 868, 259, 870, 257, 866, 249, 866, 248, 873, 247, 868, 239, 868, 238, 870)
+
+[node name="Poly7" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=858161117]
+polygon = PackedVector2Array(197, 780, 206, 783, 209, 787, 217, 788, 223, 795, 223, 799, 222, 796, 217, 796, 212, 801, 212, 796, 209, 795, 209, 788, 202, 786)
+
+[node name="Poly8" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=370545667]
+polygon = PackedVector2Array(170, 782, 172, 782, 172, 776, 174, 781, 182, 781, 191, 776, 195, 776, 197, 779, 188, 780, 185, 783, 171, 784, 171, 789)
+
+[node name="Poly9" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=777345741]
+polygon = PackedVector2Array(80, 939, 81, 934, 84, 931, 88, 931, 89, 941, 80, 941)
+
+[node name="Poly10" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bl_cliff" unique_id=1242651553]
+polygon = PackedVector2Array(136, 752, 138, 747, 138, 753, 145, 755, 146, 758, 153, 762, 144, 763, 144, 758, 136, 754)
+
+[node name="Rocks_rocks_bcl_pile" type="StaticBody2D" parent="Collision" unique_id=1849479251 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_bcl_pile"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bcl_pile" unique_id=632849014]
+polygon = PackedVector2Array(564, 783, 567, 781, 571, 766, 575, 763, 581, 762, 581, 764, 578, 764, 578, 769, 590, 771, 593, 759, 582, 762, 588, 757, 595, 758, 608, 765, 613, 765, 615, 778, 623, 778, 624, 784, 626, 784, 627, 805, 635, 813, 645, 812, 641, 816, 641, 824, 645, 824, 645, 827, 650, 827, 651, 824, 657, 825, 657, 820, 655, 817, 652, 817, 650, 810, 659, 805, 660, 797, 655, 797, 649, 804, 639, 806, 637, 799, 635, 799, 634, 789, 636, 786, 643, 785, 643, 774, 638, 768, 625, 769, 625, 767, 633, 766, 633, 760, 630, 760, 632, 756, 637, 760, 642, 760, 642, 751, 646, 753, 654, 752, 655, 755, 662, 753, 661, 760, 668, 760, 671, 755, 679, 755, 681, 753, 681, 745, 684, 745, 685, 736, 692, 734, 694, 731, 699, 731, 703, 726, 712, 725, 718, 728, 719, 731, 726, 732, 732, 737, 735, 743, 734, 752, 741, 752, 744, 749, 744, 756, 749, 756, 751, 752, 754, 752, 757, 754, 757, 758, 762, 758, 765, 752, 770, 755, 768, 760, 769, 767, 765, 762, 756, 761, 756, 764, 747, 770, 748, 778, 756, 776, 757, 782, 763, 783, 765, 777, 768, 782, 772, 783, 768, 784, 767, 793, 777, 796, 777, 793, 782, 792, 781, 800, 792, 801, 789, 801, 789, 808, 778, 807, 778, 813, 784, 812, 788, 814, 787, 817, 781, 818, 781, 822, 779, 817, 776, 816, 774, 802, 767, 803, 766, 808, 762, 808, 761, 811, 754, 812, 750, 816, 753, 841, 743, 842, 743, 840, 738, 840, 738, 837, 733, 837, 731, 841, 714, 839, 713, 842, 710, 842, 713, 839, 713, 829, 705, 829, 704, 836, 697, 838, 696, 841, 688, 840, 691, 829, 686, 829, 686, 833, 682, 833, 680, 836, 681, 825, 676, 825, 676, 829, 673, 829, 672, 826, 667, 826, 668, 836, 662, 835, 664, 827, 653, 827, 653, 838, 651, 838, 650, 829, 640, 830, 640, 825, 632, 825, 636, 823, 637, 815, 625, 812, 625, 803, 622, 803, 622, 800, 616, 800, 616, 797, 612, 797, 612, 793, 602, 795, 605, 792, 605, 787, 598, 788, 597, 786, 592, 786, 590, 796, 586, 797, 583, 793, 566, 792)
+
+[node name="Rocks_rock_bc_small" type="StaticBody2D" parent="Collision" unique_id=576692109 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rock_bc_small"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rock_bc_small" unique_id=854160151]
+polygon = PackedVector2Array(1166, 804, 1174, 804, 1178, 793, 1189, 786, 1191, 787, 1188, 789, 1188, 797, 1202, 797, 1207, 794, 1205, 798, 1192, 801, 1192, 811, 1184, 810, 1181, 806, 1169, 807)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rock_bc_small" unique_id=1348843669]
+polygon = PackedVector2Array(1204, 805, 1211, 805, 1216, 800, 1216, 802, 1222, 802, 1222, 810, 1212, 811)
+
+[node name="Rocks_rocks_bottom_mid" type="StaticBody2D" parent="Collision" unique_id=1530641000 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_bottom_mid"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=1191105447]
+polygon = PackedVector2Array(1232, 936, 1238, 936, 1239, 933, 1241, 937, 1249, 938, 1252, 925, 1257, 918, 1258, 912, 1265, 908, 1265, 903, 1266, 906, 1278, 904, 1285, 883, 1299, 874, 1311, 874, 1316, 871, 1312, 876, 1297, 879, 1293, 883, 1293, 888, 1297, 889, 1297, 892, 1303, 895, 1303, 897, 1312, 895, 1312, 900, 1317, 900, 1317, 898, 1322, 898, 1322, 896, 1328, 894, 1328, 898, 1317, 902, 1317, 907, 1322, 909, 1339, 909, 1342, 905, 1351, 905, 1364, 900, 1364, 886, 1340, 882, 1342, 878, 1352, 878, 1359, 868, 1364, 868, 1362, 869, 1362, 874, 1371, 883, 1371, 885, 1368, 885, 1368, 890, 1392, 891, 1392, 893, 1381, 893, 1372, 900, 1372, 909, 1375, 910, 1371, 911, 1371, 916, 1374, 916, 1375, 919, 1359, 920, 1354, 924, 1352, 934, 1356, 937, 1356, 941, 1342, 941, 1342, 938, 1330, 941, 1331, 934, 1323, 935, 1320, 941, 1272, 941, 1272, 935, 1267, 935, 1265, 941, 1263, 941, 1263, 937, 1259, 936, 1254, 936, 1251, 938, 1251, 941, 1240, 941, 1240, 937)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=1828964924]
+polygon = PackedVector2Array(1094, 939, 1098, 935, 1102, 923, 1108, 919, 1109, 915, 1129, 911, 1136, 889, 1146, 883, 1156, 883, 1169, 876, 1184, 880, 1187, 884, 1198, 885, 1200, 889, 1206, 892, 1206, 895, 1202, 895, 1199, 901, 1192, 904, 1193, 922, 1202, 922, 1204, 923, 1202, 924, 1202, 929, 1216, 931, 1215, 941, 1196, 941, 1196, 935, 1192, 932, 1193, 925, 1189, 909, 1184, 909, 1174, 912, 1171, 920, 1173, 937, 1181, 941, 1157, 941, 1156, 937, 1150, 937, 1149, 941, 1138, 941, 1136, 934, 1131, 934, 1129, 941, 1094, 941)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=315789604]
+polygon = PackedVector2Array(1412, 858, 1423, 856, 1432, 851, 1439, 853, 1458, 864, 1459, 874, 1463, 877, 1457, 880, 1449, 879, 1446, 884, 1439, 882, 1439, 877, 1431, 874, 1436, 869, 1449, 871, 1451, 862, 1448, 859, 1442, 859, 1437, 854, 1428, 854, 1418, 859)
+
+[node name="Poly3" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=1196827803]
+polygon = PackedVector2Array(1210, 909, 1213, 916, 1218, 916, 1218, 912, 1223, 911, 1228, 915, 1232, 915, 1233, 920, 1227, 922, 1224, 930, 1220, 929, 1226, 924, 1226, 919, 1221, 917, 1211, 919)
+
+[node name="Poly4" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=1588745841]
+polygon = PackedVector2Array(1421, 876, 1426, 876, 1428, 883, 1438, 882, 1433, 893, 1429, 892, 1428, 884, 1422, 883)
+
+[node name="Poly5" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_bottom_mid" unique_id=497052418]
+polygon = PackedVector2Array(1396, 863, 1405, 863, 1405, 861, 1412, 859, 1410, 860, 1410, 871, 1415, 872, 1407, 872, 1406, 875, 1404, 865)
+
+[node name="Rocks_rocks_br_cliff" type="StaticBody2D" parent="Collision" unique_id=27283328 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_br_cliff"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_br_cliff" unique_id=865884140]
+polygon = PackedVector2Array(1582, 879, 1583, 875, 1591, 876, 1594, 872, 1594, 864, 1601, 857, 1601, 850, 1595, 851, 1595, 849, 1599, 849, 1602, 843, 1607, 846, 1607, 849, 1613, 849, 1607, 850, 1607, 856, 1609, 860, 1614, 860, 1616, 851, 1618, 851, 1620, 842, 1625, 835, 1632, 834, 1634, 831, 1651, 828, 1658, 809, 1666, 813, 1666, 817, 1663, 817, 1657, 823, 1657, 830, 1660, 831, 1657, 831, 1657, 836, 1653, 841, 1648, 840, 1646, 831, 1640, 831, 1634, 834, 1634, 838, 1626, 838, 1626, 843, 1634, 848, 1634, 852, 1641, 851, 1641, 848, 1648, 848, 1643, 850, 1644, 857, 1650, 857, 1651, 859, 1661, 858, 1662, 856, 1668, 857, 1668, 861, 1672, 862, 1672, 890, 1665, 890, 1663, 888, 1662, 882, 1665, 880, 1665, 874, 1659, 874, 1658, 881, 1656, 885, 1652, 886, 1651, 893, 1644, 894, 1643, 904, 1639, 904, 1638, 898, 1625, 894, 1625, 890, 1631, 887, 1632, 878, 1623, 879, 1623, 889, 1622, 883, 1617, 883, 1616, 886, 1616, 882, 1606, 884, 1605, 881, 1597, 881, 1596, 891, 1593, 889, 1593, 881, 1583, 881)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_br_cliff" unique_id=2128467163]
+polygon = PackedVector2Array(1661, 841, 1664, 840, 1664, 835, 1670, 836, 1672, 832, 1672, 839, 1666, 839, 1665, 846, 1661, 846)
+
+[node name="Rocks_rocks_tr_cliff_a" type="StaticBody2D" parent="Collision" unique_id=834427323 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_tr_cliff_a"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tr_cliff_a" unique_id=1550932701]
+polygon = PackedVector2Array(1356, 21, 1365, 21, 1365, 19, 1368, 19, 1368, 14, 1372, 16, 1373, 20, 1379, 19, 1379, 13, 1376, 8, 1370, 8, 1362, 3, 1361, 0, 1394, 0, 1394, 6, 1401, 8, 1401, 13, 1411, 15, 1412, 17, 1417, 17, 1418, 13, 1418, 17, 1422, 17, 1422, 22, 1425, 23, 1440, 21, 1444, 17, 1460, 15, 1460, 10, 1458, 9, 1461, 9, 1461, 14, 1468, 14, 1472, 10, 1473, 18, 1478, 18, 1486, 13, 1488, 17, 1484, 17, 1483, 26, 1493, 29, 1492, 35, 1497, 38, 1505, 38, 1507, 43, 1523, 43, 1532, 39, 1543, 39, 1543, 42, 1548, 42, 1551, 38, 1549, 23, 1553, 26, 1564, 25, 1564, 30, 1555, 31, 1555, 39, 1559, 39, 1559, 41, 1554, 43, 1554, 50, 1559, 52, 1560, 55, 1564, 55, 1564, 102, 1560, 102, 1560, 94, 1554, 94, 1550, 102, 1527, 102, 1527, 98, 1523, 98, 1523, 94, 1518, 93, 1525, 91, 1525, 93, 1536, 94, 1536, 79, 1530, 79, 1527, 87, 1524, 86, 1523, 81, 1517, 81, 1512, 90, 1512, 95, 1516, 95, 1515, 99, 1506, 95, 1506, 92, 1501, 92, 1497, 96, 1492, 88, 1480, 89, 1483, 84, 1487, 83, 1490, 67, 1485, 67, 1478, 74, 1475, 79, 1474, 89, 1468, 87, 1473, 81, 1473, 75, 1459, 76, 1458, 88, 1455, 88, 1451, 76, 1446, 76, 1446, 78, 1439, 77, 1439, 80, 1436, 78, 1442, 76, 1442, 71, 1436, 71, 1435, 65, 1429, 65, 1427, 73, 1416, 73, 1418, 66, 1413, 66, 1413, 71, 1411, 71, 1410, 66, 1404, 66, 1403, 72, 1403, 69, 1394, 67, 1395, 61, 1393, 56, 1396, 62, 1401, 62, 1402, 58, 1404, 58, 1404, 45, 1394, 46, 1393, 52, 1390, 50, 1384, 51, 1384, 60, 1389, 60, 1387, 64, 1385, 61, 1381, 61, 1381, 57, 1378, 54, 1364, 54, 1364, 52, 1372, 51, 1373, 45, 1379, 38, 1379, 31, 1376, 30, 1378, 22, 1362, 22, 1362, 24, 1356, 26)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tr_cliff_a" unique_id=2112281942]
+polygon = PackedVector2Array(1516, 17, 1525, 18, 1531, 15, 1531, 22, 1536, 23, 1527, 25, 1527, 23, 1516, 20)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tr_cliff_a" unique_id=2066297796]
+polygon = PackedVector2Array(1380, 85, 1382, 85, 1382, 81, 1387, 80, 1388, 74, 1392, 75, 1388, 86)
+
+[node name="Rocks_rocks_tr_cliff_b" type="StaticBody2D" parent="Collision" unique_id=1228797561 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "rocks_tr_cliff_b"
+metadata/category = "rocks"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tr_cliff_b" unique_id=633697834]
+polygon = PackedVector2Array(1546, 115, 1550, 115, 1560, 103, 1565, 103, 1565, 54, 1571, 52, 1571, 57, 1577, 58, 1582, 58, 1583, 55, 1588, 55, 1589, 53, 1605, 55, 1605, 50, 1603, 50, 1604, 44, 1615, 44, 1616, 51, 1606, 52, 1608, 62, 1602, 65, 1602, 71, 1608, 71, 1617, 66, 1633, 66, 1637, 69, 1637, 80, 1640, 88, 1629, 87, 1628, 92, 1630, 80, 1623, 80, 1623, 86, 1619, 82, 1612, 82, 1605, 86, 1605, 93, 1615, 92, 1613, 97, 1611, 97, 1611, 102, 1619, 103, 1619, 108, 1624, 108, 1624, 111, 1647, 113, 1652, 111, 1652, 107, 1662, 111, 1662, 125, 1667, 125, 1668, 109, 1672, 110, 1672, 129, 1669, 129, 1669, 135, 1672, 135, 1672, 149, 1666, 149, 1666, 154, 1672, 154, 1672, 167, 1668, 167, 1664, 160, 1656, 159, 1654, 173, 1645, 170, 1645, 168, 1651, 166, 1651, 161, 1654, 160, 1653, 154, 1646, 154, 1647, 161, 1642, 161, 1641, 163, 1640, 161, 1635, 161, 1632, 165, 1622, 163, 1621, 166, 1621, 163, 1618, 163, 1616, 159, 1611, 159, 1610, 161, 1602, 160, 1602, 166, 1586, 163, 1593, 158, 1592, 149, 1586, 149, 1586, 144, 1588, 144, 1588, 147, 1593, 147, 1594, 145, 1595, 148, 1600, 148, 1602, 142, 1605, 142, 1605, 133, 1600, 133, 1598, 136, 1590, 136, 1590, 138, 1582, 136, 1581, 142, 1574, 142, 1576, 126, 1571, 126, 1571, 129, 1568, 130, 1566, 129, 1568, 120, 1575, 118, 1575, 112, 1577, 117, 1582, 117, 1582, 113, 1587, 112, 1587, 107, 1580, 106, 1577, 100, 1571, 100, 1569, 102, 1567, 119, 1564, 119, 1563, 112, 1557, 112, 1553, 118, 1546, 118)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Rocks_rocks_tr_cliff_b" unique_id=1311770571]
+polygon = PackedVector2Array(1619, 57, 1626, 56, 1625, 45, 1629, 45, 1629, 51, 1638, 49, 1638, 53, 1631, 52, 1631, 59, 1620, 60)
+
+[node name="Walls_wall_w1_450" type="StaticBody2D" parent="Collision" unique_id=1150305117 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_w1_450"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_w1_450" unique_id=555182287]
+polygon = PackedVector2Array(442, 305, 446, 303, 446, 300, 449, 300, 450, 295, 449, 258, 451, 256, 459, 254, 461, 256, 460, 264, 469, 264, 469, 258, 466, 258, 465, 255, 468, 250, 478, 249, 491, 243, 506, 251, 509, 256, 509, 263, 519, 262, 521, 258, 532, 257, 534, 251, 542, 247, 554, 250, 562, 256, 562, 279, 567, 292, 563, 294, 561, 291, 556, 291, 555, 296, 547, 298, 549, 297, 547, 287, 542, 287, 539, 307, 537, 307, 535, 297, 530, 297, 530, 301, 527, 303, 523, 295, 529, 291, 536, 293, 536, 288, 550, 284, 551, 276, 543, 276, 541, 280, 540, 278, 531, 279, 534, 276, 542, 276, 544, 273, 542, 266, 522, 270, 522, 279, 526, 281, 520, 281, 521, 271, 508, 274, 503, 273, 511, 270, 511, 264, 508, 264, 508, 257, 497, 259, 497, 264, 501, 265, 496, 265, 496, 267, 495, 262, 479, 265, 479, 278, 487, 278, 489, 275, 498, 273, 498, 279, 492, 278, 492, 287, 503, 287, 503, 289, 499, 289, 499, 295, 493, 294, 489, 297, 487, 308, 485, 308, 485, 314, 492, 314, 492, 307, 495, 308, 493, 310, 494, 320, 482, 319, 482, 342, 474, 341, 474, 347, 483, 346, 484, 357, 478, 358, 478, 361, 474, 361, 474, 357, 469, 357, 468, 361, 458, 360, 455, 365, 454, 359, 451, 357, 451, 351, 447, 349, 450, 343, 452, 343, 452, 306)
+
+[node name="Walls_wall_arch_w2" type="StaticBody2D" parent="Collision" unique_id=1915336221 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_arch_w2"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_w2" unique_id=315325897]
+polygon = PackedVector2Array(1000, 232, 1006, 230, 1009, 220, 1014, 220, 1014, 216, 1018, 214, 1018, 209, 1025, 208, 1025, 195, 1023, 195, 1020, 189, 1015, 189, 1013, 196, 1009, 196, 1009, 199, 1004, 201, 1004, 198, 1007, 197, 1006, 190, 1010, 190, 1012, 183, 1014, 168, 1013, 137, 1016, 134, 1027, 133, 1037, 127, 1042, 127, 1044, 130, 1051, 131, 1051, 134, 1056, 134, 1060, 142, 1066, 142, 1080, 141, 1081, 137, 1094, 136, 1097, 133, 1104, 134, 1104, 132, 1109, 131, 1111, 136, 1100, 137, 1100, 142, 1106, 142, 1111, 141, 1111, 138, 1114, 140, 1127, 140, 1127, 133, 1125, 131, 1132, 133, 1137, 133, 1138, 131, 1138, 135, 1143, 135, 1144, 125, 1153, 123, 1160, 126, 1166, 132, 1172, 154, 1176, 154, 1177, 160, 1184, 162, 1184, 168, 1174, 168, 1175, 174, 1172, 171, 1163, 169, 1158, 169, 1158, 172, 1155, 172, 1155, 167, 1165, 168, 1165, 155, 1153, 157, 1151, 160, 1151, 158, 1144, 155, 1144, 144, 1135, 144, 1131, 145, 1131, 147, 1129, 147, 1129, 144, 1122, 144, 1119, 147, 1119, 156, 1129, 155, 1130, 160, 1136, 160, 1136, 166, 1139, 169, 1141, 180, 1143, 180, 1140, 183, 1140, 192, 1150, 190, 1151, 184, 1151, 190, 1153, 191, 1143, 193, 1143, 198, 1167, 197, 1168, 205, 1172, 206, 1173, 210, 1172, 212, 1164, 213, 1163, 218, 1159, 218, 1159, 214, 1162, 214, 1163, 208, 1166, 207, 1166, 201, 1158, 199, 1157, 214, 1154, 214, 1154, 217, 1152, 217, 1151, 209, 1147, 209, 1147, 207, 1152, 207, 1152, 202, 1140, 200, 1139, 212, 1144, 213, 1139, 213, 1139, 218, 1136, 221, 1136, 216, 1132, 215, 1132, 213, 1127, 213, 1125, 208, 1121, 206, 1124, 164, 1121, 157, 1116, 157, 1118, 146, 1108, 147, 1107, 156, 1109, 159, 1107, 160, 1105, 150, 1092, 152, 1089, 157, 1088, 153, 1077, 153, 1076, 159, 1076, 156, 1068, 154, 1073, 152, 1073, 147, 1068, 147, 1068, 143, 1063, 143, 1062, 150, 1062, 144, 1053, 143, 1051, 135, 1034, 131, 1032, 135, 1027, 135, 1027, 140, 1034, 141, 1036, 144, 1044, 144, 1044, 140, 1048, 140, 1048, 143, 1052, 143, 1053, 153, 1050, 154, 1051, 146, 1032, 150, 1033, 166, 1040, 166, 1043, 162, 1062, 159, 1062, 156, 1064, 158, 1063, 162, 1056, 163, 1056, 167, 1055, 163, 1047, 164, 1044, 174, 1040, 173, 1040, 168, 1031, 167, 1030, 182, 1037, 183, 1038, 181, 1038, 184, 1033, 184, 1031, 187, 1031, 197, 1038, 197, 1041, 193, 1044, 197, 1039, 197, 1032, 201, 1030, 214, 1041, 213, 1041, 210, 1047, 211, 1045, 212, 1045, 226, 1043, 225, 1043, 216, 1033, 216, 1030, 219, 1030, 233, 1027, 239, 1025, 239, 1024, 232, 1027, 228, 1026, 218, 1020, 218, 1021, 230, 1015, 229, 1015, 233, 1009, 234, 1000, 234)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_w2" unique_id=1369467541]
+polygon = PackedVector2Array(1167, 182, 1181, 183, 1183, 175, 1184, 181, 1196, 178, 1196, 173, 1184, 174, 1184, 171, 1189, 171, 1189, 168, 1191, 168, 1191, 156, 1188, 153, 1181, 152, 1182, 146, 1179, 145, 1180, 142, 1184, 143, 1188, 151, 1193, 151, 1193, 142, 1190, 139, 1194, 137, 1201, 139, 1204, 137, 1204, 145, 1211, 145, 1213, 138, 1215, 138, 1212, 152, 1205, 154, 1204, 163, 1203, 159, 1198, 159, 1195, 162, 1196, 170, 1204, 169, 1204, 164, 1211, 166, 1208, 172, 1202, 171, 1205, 181, 1186, 183, 1186, 195, 1203, 194, 1204, 188, 1205, 199, 1204, 196, 1187, 198, 1187, 206, 1185, 206, 1186, 215, 1184, 216, 1184, 213, 1179, 211, 1179, 205, 1184, 204, 1184, 198, 1173, 198, 1182, 195, 1182, 186, 1181, 184, 1171, 185)
+
+[node name="Poly2" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_w2" unique_id=1083435997]
+polygon = PackedVector2Array(1083, 208, 1089, 207, 1087, 180, 1091, 175, 1090, 206, 1092, 209, 1092, 221, 1090, 221, 1089, 210)
+
+[node name="Poly3" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_w2" unique_id=849754198]
+polygon = PackedVector2Array(1196, 206, 1198, 202, 1202, 202, 1202, 205, 1210, 206, 1211, 209, 1199, 211, 1196, 210)
+
+[node name="Walls_wall_tr_w3" type="StaticBody2D" parent="Collision" unique_id=1492107003 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_tr_w3"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_tr_w3" unique_id=237119609]
+polygon = PackedVector2Array(1355, 162, 1358, 162, 1360, 150, 1359, 133, 1361, 130, 1367, 131, 1370, 126, 1374, 126, 1379, 131, 1386, 132, 1388, 127, 1407, 124, 1408, 110, 1410, 108, 1421, 105, 1424, 102, 1432, 102, 1434, 106, 1443, 107, 1451, 112, 1444, 120, 1444, 132, 1446, 133, 1453, 132, 1453, 128, 1456, 127, 1467, 130, 1467, 132, 1462, 132, 1462, 137, 1470, 137, 1470, 134, 1473, 132, 1477, 132, 1477, 136, 1487, 136, 1487, 131, 1477, 131, 1480, 127, 1488, 127, 1490, 131, 1500, 133, 1500, 136, 1490, 141, 1490, 146, 1493, 146, 1490, 147, 1490, 154, 1492, 154, 1491, 161, 1498, 161, 1499, 155, 1497, 152, 1500, 144, 1500, 158, 1503, 163, 1502, 168, 1500, 168, 1500, 162, 1492, 163, 1491, 171, 1494, 173, 1495, 178, 1486, 180, 1485, 167, 1477, 166, 1476, 172, 1479, 173, 1475, 175, 1468, 174, 1469, 171, 1472, 171, 1472, 164, 1466, 164, 1462, 160, 1450, 157, 1440, 160, 1438, 158, 1441, 158, 1441, 150, 1434, 150, 1433, 147, 1424, 147, 1419, 150, 1413, 149, 1412, 158, 1416, 159, 1410, 162, 1410, 157, 1404, 157, 1404, 162, 1409, 162, 1408, 169, 1405, 167, 1389, 169, 1398, 165, 1398, 157, 1393, 157, 1393, 154, 1383, 157, 1383, 170, 1378, 170, 1378, 164, 1373, 164, 1373, 171, 1372, 167, 1364, 167, 1364, 170, 1360, 171, 1361, 164)
+
+[node name="Walls_wall_rm_w4" type="StaticBody2D" parent="Collision" unique_id=2025989056 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_rm_w4"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_rm_w4" unique_id=545614039]
+polygon = PackedVector2Array(1463, 386, 1465, 386, 1466, 376, 1468, 375, 1469, 348, 1489, 341, 1493, 345, 1497, 345, 1497, 349, 1504, 349, 1504, 344, 1517, 340, 1518, 329, 1531, 326, 1536, 321, 1543, 321, 1546, 325, 1558, 330, 1558, 377, 1546, 380, 1546, 374, 1541, 374, 1541, 381, 1543, 382, 1535, 384, 1536, 371, 1530, 370, 1530, 387, 1512, 386, 1508, 389, 1507, 386, 1501, 386, 1498, 394, 1494, 394, 1494, 396, 1493, 391, 1485, 391, 1484, 399, 1488, 399, 1485, 403, 1478, 402, 1476, 399, 1465, 398, 1469, 397, 1469, 392, 1465, 392)
+
+[node name="Walls_wall_rc_w5" type="StaticBody2D" parent="Collision" unique_id=1381397930 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_rc_w5"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_rc_w5" unique_id=346714088]
+polygon = PackedVector2Array(1362, 534, 1367, 522, 1367, 487, 1383, 483, 1377, 489, 1377, 494, 1394, 496, 1394, 494, 1403, 493, 1403, 488, 1396, 486, 1396, 484, 1385, 483, 1393, 479, 1398, 485, 1407, 487, 1412, 497, 1422, 498, 1425, 504, 1429, 505, 1430, 510, 1436, 510, 1434, 499, 1440, 497, 1440, 495, 1447, 494, 1447, 498, 1443, 498, 1443, 505, 1449, 505, 1449, 498, 1452, 497, 1460, 501, 1462, 505, 1462, 524, 1458, 524, 1458, 518, 1456, 518, 1460, 515, 1460, 509, 1449, 509, 1448, 520, 1451, 521, 1452, 525, 1446, 531, 1444, 525, 1436, 524, 1436, 540, 1444, 541, 1446, 547, 1451, 547, 1451, 543, 1453, 543, 1455, 550, 1461, 550, 1462, 546, 1462, 550, 1468, 551, 1465, 553, 1464, 551, 1456, 551, 1454, 555, 1442, 554, 1438, 546, 1432, 546, 1431, 548, 1431, 543, 1428, 541, 1424, 527, 1418, 528, 1418, 525, 1404, 525, 1402, 527, 1401, 537, 1403, 539, 1400, 539, 1400, 545, 1406, 547, 1406, 550, 1405, 548, 1396, 548, 1397, 542, 1389, 542, 1389, 544, 1384, 544, 1384, 551, 1386, 553, 1383, 554, 1375, 551, 1376, 540, 1374, 540, 1373, 534, 1368, 534, 1369, 544, 1366, 538, 1362, 538)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Walls_wall_rc_w5" unique_id=661646683]
+polygon = PackedVector2Array(1470, 543, 1474, 543, 1474, 538, 1478, 541, 1483, 541, 1485, 534, 1491, 535, 1492, 521, 1497, 520, 1502, 515, 1510, 517, 1514, 523, 1529, 531, 1529, 543, 1528, 534, 1521, 534, 1521, 538, 1514, 539, 1515, 553, 1526, 553, 1526, 548, 1528, 548, 1528, 554, 1515, 557, 1515, 566, 1519, 566, 1520, 570, 1526, 570, 1526, 575, 1513, 574, 1512, 576, 1511, 572, 1502, 574, 1501, 563, 1496, 563, 1494, 566, 1490, 562, 1483, 562, 1483, 567, 1475, 570, 1474, 567, 1481, 566, 1480, 556, 1489, 557, 1491, 547)
+
+[node name="Walls_wall_ml_w6" type="StaticBody2D" parent="Collision" unique_id=862732793 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_ml_w6"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_ml_w6" unique_id=1421121173]
+polygon = PackedVector2Array(346, 631, 355, 632, 355, 586, 373, 577, 382, 577, 386, 584, 382, 584, 382, 587, 366, 584, 366, 590, 382, 593, 383, 598, 389, 598, 390, 588, 387, 585, 392, 585, 407, 593, 407, 596, 397, 597, 397, 599, 390, 603, 388, 617, 398, 618, 399, 612, 405, 611, 414, 616, 414, 624, 426, 627, 428, 637, 436, 637, 437, 640, 443, 642, 450, 642, 452, 639, 458, 638, 467, 646, 473, 647, 481, 653, 481, 668, 479, 668, 480, 654, 471, 655, 471, 650, 468, 647, 464, 647, 462, 644, 455, 645, 455, 653, 461, 652, 463, 656, 470, 656, 465, 661, 462, 661, 463, 673, 471, 671, 470, 675, 463, 679, 463, 687, 470, 687, 471, 685, 471, 689, 464, 691, 464, 696, 471, 696, 471, 691, 482, 692, 483, 687, 495, 689, 495, 684, 497, 686, 496, 694, 504, 694, 504, 696, 497, 696, 497, 700, 485, 698, 485, 709, 483, 709, 483, 701, 477, 701, 476, 697, 465, 697, 466, 707, 463, 707, 463, 703, 460, 700, 451, 701, 450, 683, 443, 683, 443, 693, 445, 695, 442, 695, 443, 701, 441, 705, 439, 702, 440, 693, 435, 693, 435, 691, 438, 691, 438, 682, 433, 682, 433, 685, 430, 685, 430, 688, 428, 688, 425, 685, 425, 680, 420, 680, 419, 683, 419, 680, 411, 679, 407, 674, 393, 673, 395, 661, 389, 661, 388, 667, 380, 669, 379, 673, 369, 669, 359, 669, 363, 668, 364, 665, 370, 664, 372, 647, 368, 647, 368, 644, 370, 646, 379, 644, 383, 638, 384, 628, 379, 628, 374, 636, 367, 635, 367, 643, 362, 637, 347, 633)
+
+[node name="Walls_wall_pillar_c" type="StaticBody2D" parent="Collision" unique_id=22838660 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_pillar_c"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_pillar_c" unique_id=1298664283]
+polygon = PackedVector2Array(561, 538, 564, 531, 570, 530, 570, 515, 572, 512, 571, 467, 584, 463, 589, 459, 594, 462, 594, 464, 590, 464, 590, 476, 593, 478, 607, 480, 607, 473, 603, 473, 604, 470, 614, 474, 614, 480, 613, 478, 608, 478, 608, 481, 603, 481, 602, 484, 599, 484, 599, 497, 613, 494, 611, 500, 604, 499, 604, 501, 601, 501, 601, 516, 606, 516, 607, 523, 603, 524, 603, 530, 607, 532, 606, 540, 614, 538, 614, 541, 609, 541, 609, 543, 608, 541, 600, 541, 599, 546, 599, 541, 590, 541, 592, 531, 585, 531, 584, 541, 579, 543, 581, 541, 580, 531, 582, 531, 582, 524, 575, 524, 573, 526, 573, 534, 567, 535, 564, 539)
+
+[node name="Walls_wall_arch_br_w8" type="StaticBody2D" parent="Collision" unique_id=1206790754 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "wall_arch_br_w8"
+metadata/category = "walls"
+
+[node name="Poly0" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_br_w8" unique_id=143808651]
+polygon = PackedVector2Array(1379, 797, 1383, 779, 1386, 775, 1386, 751, 1393, 746, 1398, 746, 1401, 742, 1407, 742, 1409, 711, 1416, 707, 1424, 708, 1424, 705, 1431, 701, 1442, 701, 1446, 678, 1460, 674, 1474, 666, 1486, 666, 1492, 673, 1498, 675, 1504, 683, 1522, 686, 1526, 681, 1535, 678, 1542, 685, 1553, 689, 1553, 693, 1545, 694, 1537, 699, 1536, 711, 1535, 707, 1533, 707, 1533, 701, 1524, 703, 1522, 707, 1522, 700, 1526, 700, 1527, 690, 1522, 690, 1522, 694, 1510, 696, 1510, 699, 1502, 699, 1502, 684, 1496, 684, 1487, 689, 1472, 693, 1468, 699, 1467, 716, 1455, 720, 1454, 727, 1452, 725, 1452, 718, 1445, 718, 1430, 725, 1431, 758, 1423, 758, 1422, 761, 1414, 761, 1408, 765, 1407, 774, 1410, 780, 1405, 780, 1405, 787, 1410, 790, 1404, 794, 1402, 811, 1399, 808, 1391, 810, 1390, 807, 1387, 807, 1386, 802, 1379, 799)
+
+[node name="Poly1" type="CollisionPolygon2D" parent="Collision/Walls_wall_arch_br_w8" unique_id=370807710]
+polygon = PackedVector2Array(1497, 712, 1502, 710, 1503, 712, 1509, 711, 1510, 713, 1517, 714, 1517, 719, 1522, 723, 1522, 757, 1527, 757, 1530, 753, 1536, 752, 1536, 736, 1533, 734, 1537, 733, 1537, 744, 1543, 746, 1538, 749, 1539, 756, 1531, 758, 1532, 766, 1530, 766, 1530, 771, 1535, 771, 1535, 776, 1539, 776, 1535, 777, 1538, 789, 1524, 785, 1523, 783, 1527, 783, 1527, 778, 1524, 778, 1523, 774, 1518, 774, 1518, 779, 1514, 778, 1512, 765, 1498, 767, 1497, 763, 1500, 758, 1501, 745, 1501, 718)
+
+[node name="Trees_tree_top_left" type="StaticBody2D" parent="Collision" unique_id=1204381770 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_top_left"
+metadata/category = "trees"
+metadata/trunk = Vector3(405, 66.5, 15)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_top_left" unique_id=895728447]
+position = Vector2(405, 66.5)
+shape = SubResource("CircleShape2D_dqeh0")
+
+[node name="Trees_tree_pine_278" type="StaticBody2D" parent="Collision" unique_id=1147179452 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_pine_278"
+metadata/category = "trees"
+metadata/trunk = Vector3(286, 199.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_pine_278" unique_id=549172733]
+position = Vector2(286, 199.5)
+shape = SubResource("CircleShape2D_qq48i")
+
+[node name="Trees_tree_pine_pond" type="StaticBody2D" parent="Collision" unique_id=659797595 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_pine_pond"
+metadata/category = "trees"
+metadata/trunk = Vector3(64, 267.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_pine_pond" unique_id=902938319]
+position = Vector2(64, 267.5)
+shape = SubResource("CircleShape2D_k588o")
+
+[node name="Trees_tree_tc_690" type="StaticBody2D" parent="Collision" unique_id=970426279 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_tc_690"
+metadata/category = "trees"
+metadata/trunk = Vector3(695, 29.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_tc_690" unique_id=1986905940]
+position = Vector2(695, 29.5)
+shape = SubResource("CircleShape2D_476fy")
+
+[node name="Trees_tree_pine_700" type="StaticBody2D" parent="Collision" unique_id=47238987 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_pine_700"
+metadata/category = "trees"
+metadata/trunk = Vector3(738.5, 88.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_pine_700" unique_id=794725049]
+position = Vector2(738.5, 88.5)
+shape = SubResource("CircleShape2D_htewc")
+
+[node name="Trees_tree_tc_side_pine" type="StaticBody2D" parent="Collision" unique_id=112219126 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_tc_side_pine"
+metadata/category = "trees"
+metadata/trunk = Vector3(926, 77.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_tc_side_pine" unique_id=514962237]
+position = Vector2(926, 77.5)
+shape = SubResource("CircleShape2D_p6pvb")
+
+[node name="Trees_tree_top_1035" type="StaticBody2D" parent="Collision" unique_id=528536254 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_top_1035"
+metadata/category = "trees"
+metadata/trunk = Vector3(1043.5, 43.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_top_1035" unique_id=1029507071]
+position = Vector2(1043.5, 43.5)
+shape = SubResource("CircleShape2D_3ubl8")
+
+[node name="Trees_tree_autumn_1095" type="StaticBody2D" parent="Collision" unique_id=902986377 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_autumn_1095"
+metadata/category = "trees"
+metadata/trunk = Vector3(1093, 109.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_autumn_1095" unique_id=1092656709]
+position = Vector2(1093, 109.5)
+shape = SubResource("CircleShape2D_d8xnf")
+
+[node name="Trees_tree_arch_left_pine" type="StaticBody2D" parent="Collision" unique_id=1216038744 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_arch_left_pine"
+metadata/category = "trees"
+metadata/trunk = Vector3(991, 227.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_arch_left_pine" unique_id=696763600]
+position = Vector2(991, 227.5)
+shape = SubResource("CircleShape2D_a50dx")
+
+[node name="Trees_tree_arch_right" type="StaticBody2D" parent="Collision" unique_id=1921499008 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_arch_right"
+metadata/category = "trees"
+metadata/trunk = Vector3(1186.5, 159.5, 10)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_arch_right" unique_id=785750158]
+position = Vector2(1186.5, 159.5)
+shape = SubResource("CircleShape2D_axcb7")
+
+[node name="Trees_tree_tr_1350" type="StaticBody2D" parent="Collision" unique_id=343461413 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_tr_1350"
+metadata/category = "trees"
+metadata/trunk = Vector3(1357, 52.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_tr_1350" unique_id=1217025112]
+position = Vector2(1357, 52.5)
+shape = SubResource("CircleShape2D_xot7a")
+
+[node name="Trees_tree_rm_1360" type="StaticBody2D" parent="Collision" unique_id=87189768 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_rm_1360"
+metadata/category = "trees"
+metadata/trunk = Vector3(1360, 352.7, 8.8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_rm_1360" unique_id=1811212031]
+position = Vector2(1360, 352.7)
+shape = SubResource("CircleShape2D_cjqe3")
+
+[node name="Trees_tree_right_1605" type="StaticBody2D" parent="Collision" unique_id=460979538 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_right_1605"
+metadata/category = "trees"
+metadata/trunk = Vector3(1604, 288.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_right_1605" unique_id=1066841532]
+position = Vector2(1604, 288.5)
+shape = SubResource("CircleShape2D_3vydq")
+
+[node name="Trees_tree_pine_edge_1640" type="StaticBody2D" parent="Collision" unique_id=1202848133 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_pine_edge_1640"
+metadata/category = "trees"
+metadata/trunk = Vector3(1649, 421.5, 10)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_pine_edge_1640" unique_id=359819904]
+position = Vector2(1649, 421.5)
+shape = SubResource("CircleShape2D_obm1m")
+
+[node name="Trees_tree_rightedge_small" type="StaticBody2D" parent="Collision" unique_id=161698752 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_rightedge_small"
+metadata/category = "trees"
+metadata/trunk = Vector3(1656.5, 490.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_rightedge_small" unique_id=798235583]
+position = Vector2(1656.5, 490.5)
+shape = SubResource("CircleShape2D_i6bic")
+
+[node name="Trees_tree_cl_632" type="StaticBody2D" parent="Collision" unique_id=977498260 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_cl_632"
+metadata/category = "trees"
+metadata/trunk = Vector3(625, 328.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_cl_632" unique_id=1766453929]
+position = Vector2(625, 328.5)
+shape = SubResource("CircleShape2D_4y651")
+
+[node name="Trees_tree_center_492" type="StaticBody2D" parent="Collision" unique_id=1683837585 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_center_492"
+metadata/category = "trees"
+metadata/trunk = Vector3(492, 543.5, 11)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_center_492" unique_id=1684077651]
+position = Vector2(492, 543.5)
+shape = SubResource("CircleShape2D_rih6g")
+
+[node name="Trees_tree_ml_autumn" type="StaticBody2D" parent="Collision" unique_id=30922009 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_ml_autumn"
+metadata/category = "trees"
+metadata/trunk = Vector3(89, 629.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_ml_autumn" unique_id=283106978]
+position = Vector2(89, 629.5)
+shape = SubResource("CircleShape2D_y15gx")
+
+[node name="Trees_tree_ml_pine" type="StaticBody2D" parent="Collision" unique_id=1950504802 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_ml_pine"
+metadata/category = "trees"
+metadata/trunk = Vector3(150, 658.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_ml_pine" unique_id=345414189]
+position = Vector2(150, 658.5)
+shape = SubResource("CircleShape2D_c4jvq")
+
+[node name="Trees_tree_left_low" type="StaticBody2D" parent="Collision" unique_id=1518049261 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_left_low"
+metadata/category = "trees"
+metadata/trunk = Vector3(34, 758.7, 8.8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_left_low" unique_id=938655865]
+position = Vector2(34, 758.7)
+shape = SubResource("CircleShape2D_qmvjk")
+
+[node name="Trees_tree_bl_pine_edge" type="StaticBody2D" parent="Collision" unique_id=83127251 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bl_pine_edge"
+metadata/category = "trees"
+metadata/trunk = Vector3(51, 930.5, 10)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bl_pine_edge" unique_id=1801519657]
+position = Vector2(51, 930.5)
+shape = SubResource("CircleShape2D_xjx0u")
+
+[node name="Trees_tree_bl_leafy" type="StaticBody2D" parent="Collision" unique_id=154140698 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bl_leafy"
+metadata/category = "trees"
+metadata/trunk = Vector3(313, 898.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bl_leafy" unique_id=652570344]
+position = Vector2(313, 898.5)
+shape = SubResource("CircleShape2D_sl4jh")
+
+[node name="Trees_tree_bl_small" type="StaticBody2D" parent="Collision" unique_id=1874109599 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bl_small"
+metadata/category = "trees"
+metadata/trunk = Vector3(356, 916.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bl_small" unique_id=1018873013]
+position = Vector2(356, 916.5)
+shape = SubResource("CircleShape2D_ooayv")
+
+[node name="Trees_tree_center_pine" type="StaticBody2D" parent="Collision" unique_id=2058504182 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_center_pine"
+metadata/category = "trees"
+metadata/trunk = Vector3(1099, 561.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_center_pine" unique_id=1427045363]
+position = Vector2(1099, 561.5)
+shape = SubResource("CircleShape2D_5xdr1")
+
+[node name="Trees_tree_bcl_leafy" type="StaticBody2D" parent="Collision" unique_id=1819143172 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bcl_leafy"
+metadata/category = "trees"
+metadata/trunk = Vector3(632, 795.5, 10)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bcl_leafy" unique_id=324071492]
+position = Vector2(632, 795.5)
+shape = SubResource("CircleShape2D_xfxq7")
+
+[node name="Trees_tree_bcl_pine_big" type="StaticBody2D" parent="Collision" unique_id=27646093 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bcl_pine_big"
+metadata/category = "trees"
+metadata/trunk = Vector3(764.5, 815.5, 15)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bcl_pine_big" unique_id=1993923007]
+position = Vector2(764.5, 815.5)
+shape = SubResource("CircleShape2D_aya3y")
+
+[node name="Trees_tree_bcl_pine_small" type="StaticBody2D" parent="Collision" unique_id=1240628029 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bcl_pine_small"
+metadata/category = "trees"
+metadata/trunk = Vector3(805, 814.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bcl_pine_small" unique_id=1825856215]
+position = Vector2(805, 814.5)
+shape = SubResource("CircleShape2D_vg8lb")
+
+[node name="Trees_tree_bottom_pine" type="StaticBody2D" parent="Collision" unique_id=1235202438 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bottom_pine"
+metadata/category = "trees"
+metadata/trunk = Vector3(870, 930.5, 10)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bottom_pine" unique_id=1336732711]
+position = Vector2(870, 930.5)
+shape = SubResource("CircleShape2D_y3gnu")
+
+[node name="Trees_tree_bottom_green" type="StaticBody2D" parent="Collision" unique_id=51035650 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bottom_green"
+metadata/category = "trees"
+metadata/trunk = Vector3(964, 927.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bottom_green" unique_id=1558259953]
+position = Vector2(964, 927.5)
+shape = SubResource("CircleShape2D_7lhjw")
+
+[node name="Trees_tree_bottom_autumn" type="StaticBody2D" parent="Collision" unique_id=1045292417 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_bottom_autumn"
+metadata/category = "trees"
+metadata/trunk = Vector3(1025, 932.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_bottom_autumn" unique_id=1959267333]
+position = Vector2(1025, 932.5)
+shape = SubResource("CircleShape2D_uuym3")
+
+[node name="Trees_tree_br_autumn" type="StaticBody2D" parent="Collision" unique_id=1630749224 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_autumn"
+metadata/category = "trees"
+metadata/trunk = Vector3(1184, 743.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_autumn" unique_id=1876409763]
+position = Vector2(1184, 743.5)
+shape = SubResource("CircleShape2D_visr3")
+
+[node name="Trees_tree_br_green" type="StaticBody2D" parent="Collision" unique_id=767265850 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_green"
+metadata/category = "trees"
+metadata/trunk = Vector3(1252, 764.1, 9.4)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_green" unique_id=1901130627]
+position = Vector2(1252, 764.1)
+shape = SubResource("CircleShape2D_7dbig")
+
+[node name="Trees_tree_br_smallpine" type="StaticBody2D" parent="Collision" unique_id=41499118 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_smallpine"
+metadata/category = "trees"
+metadata/trunk = Vector3(1333, 853.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_smallpine" unique_id=948096846]
+position = Vector2(1333, 853.5)
+shape = SubResource("CircleShape2D_jxput")
+
+[node name="Trees_tree_br_arch_small" type="StaticBody2D" parent="Collision" unique_id=991059013 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_arch_small"
+metadata/category = "trees"
+metadata/trunk = Vector3(1554, 783.5, 8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_arch_small" unique_id=474680258]
+position = Vector2(1554, 783.5)
+shape = SubResource("CircleShape2D_u5pdu")
+
+[node name="Trees_tree_br_bigpine" type="StaticBody2D" parent="Collision" unique_id=1984207575 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_bigpine"
+metadata/category = "trees"
+metadata/trunk = Vector3(1618, 729.7, 8.8)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_bigpine" unique_id=2137486422]
+position = Vector2(1618, 729.7)
+shape = SubResource("CircleShape2D_vu2tn")
+
+[node name="Trees_tree_br_bigleafy" type="StaticBody2D" parent="Collision" unique_id=94006043 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/object_id = "tree_br_bigleafy"
+metadata/category = "trees"
+metadata/trunk = Vector3(1529, 909.2, 8.2)
+
+[node name="Circle" type="CollisionShape2D" parent="Collision/Trees_tree_br_bigleafy" unique_id=204049912]
+position = Vector2(1529, 909.2)
+shape = SubResource("CircleShape2D_tg344")
+
+[node name="MapBoundary" type="StaticBody2D" parent="Collision" unique_id=1030907702 groups=["map01_collision_body"]]
+collision_mask = 0
+metadata/category = "boundary"
+metadata/object_id = "map_boundary"
+
+[node name="WallLeft" type="CollisionShape2D" parent="Collision/MapBoundary" unique_id=637198960]
+position = Vector2(-24, 470.5)
+shape = SubResource("RectangleShape2D_5c6bd")
+
+[node name="WallRight" type="CollisionShape2D" parent="Collision/MapBoundary" unique_id=523330425]
+position = Vector2(1696, 470.5)
+shape = SubResource("RectangleShape2D_8orgt")
+
+[node name="WallTop" type="CollisionShape2D" parent="Collision/MapBoundary" unique_id=1453047985]
+position = Vector2(836, -24)
+shape = SubResource("RectangleShape2D_p3i4m")
+
+[node name="WallBottom" type="CollisionShape2D" parent="Collision/MapBoundary" unique_id=1365140848]
+position = Vector2(836, 965)
+shape = SubResource("RectangleShape2D_n24qd")
+
+[node name="PlayerSpawn" type="Marker2D" parent="." unique_id=2064058019 groups=["map01_player_spawn"]]
+position = Vector2(700, 600)
+
+[node name="DebugOverlay" type="Node2D" parent="." unique_id=1507571865]
+visible = false
+z_index = 50
+z_as_relative = false
+script = ExtResource("81_tl8ls")

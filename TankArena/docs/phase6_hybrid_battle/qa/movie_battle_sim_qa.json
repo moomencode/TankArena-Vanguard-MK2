@@ -1,0 +1,813 @@
+{
+  "alignment_debug": {
+    "cam3d_pos": [
+      48.0,
+      80.0,
+      36.0
+    ],
+    "cam3d_size": 54.0,
+    "center_px": [
+      480.0,
+      360.0
+    ],
+    "container_size": [
+      960.0,
+      540.0
+    ],
+    "expected": [
+      120.0,
+      270.0
+    ],
+    "got": [
+      120.0,
+      269.999969482422
+    ],
+    "p2d": [
+      120.0,
+      360.0
+    ],
+    "svp": [
+      960,
+      540
+    ],
+    "vp": [
+      960.0,
+      540.0
+    ],
+    "zoom": 1.0
+  },
+  "architecture": "2D production map (LevelRoot.tscn, layer 0) + transparent orthographic top-down SubViewport with 3D tanks only (CanvasLayer 1); 3D metres = 2D pixels / 10",
+  "auto_mode": true,
+  "battle_over": true,
+  "camera": {
+    "mode": "follow",
+    "third_person_behind_player": false,
+    "type": "2D Camera2D follow (smoothing 7) locked to orthographic top-down 3D camera"
+  },
+  "checks": [
+    {
+      "detail": "scene=res://scenes/levels/LevelRoot.tscn node=Node2D tile_layers=5 ground_tiles=360 wall_tiles=74 map_px=1152x720 3d_meshes_in_map=0 grid=24x15 chars_blocked=129",
+      "ok": true,
+      "test": "H01_map_is_production_2d_level"
+    },
+    {
+      "detail": "player meshes=793 tris=103098 materials=14 | heavy(rev02) chassis mesh nodes=3 textured_surfaces=20 materials=11 | other 9 chassis mesh nodes=[148, 154, 154, 151, 149, 156, 146, 148, 155] | all turret mesh nodes=63: true",
+      "ok": true,
+      "test": "H02_real_3d_models_in_tanks"
+    },
+    {
+      "detail": "t=0.8s on_floor=10 at_ground=10 in_map=10 player_on_floor=true player_px=[120.0, 360.0]",
+      "ok": true,
+      "test": "H03_all_enemies_spawned_on_2d_map"
+    },
+    {
+      "detail": "enemies that travelled > 2.5 m on the 2D map: 10 / 10",
+      "ok": true,
+      "test": "H04_enemies_moved"
+    },
+    {
+      "detail": "turret yaw target +60 -> 60.00 deg, -30 -> -30.00 deg | hull yaw change=0.0000 deg, player model moved=0.00000 m | cannon arc move=1.280 m",
+      "ok": true,
+      "test": "H05_player_turret_rotates_independently"
+    },
+    {
+      "detail": "cannon pitch target +18 -> 18.00 deg, -6 -> -6.00 deg (hull unchanged: true)",
+      "ok": true,
+      "test": "H06_player_cannon_elevates"
+    },
+    {
+      "detail": "enemies whose turret yaw moved > 25 deg from rest: 10 / 10",
+      "ok": true,
+      "test": "H07_enemy_turrets_rotated"
+    },
+    {
+      "detail": "enemies with <= 8 deg aim error: 10 / 10 | enemies whose cannon elevation moved: 10 / 10",
+      "ok": true,
+      "test": "H08_enemy_cannons_aimed"
+    },
+    {
+      "detail": "enemies that fired: 10 / 10, enemy shells=31, enemy hits=31",
+      "ok": true,
+      "test": "H09_enemies_fired"
+    },
+    {
+      "detail": "player travelled=29.7 m shots=31 hits=26",
+      "ok": true,
+      "test": "H10_player_moved_fired_hit"
+    },
+    {
+      "detail": "enemy shells hit player: 31 (of 31 enemy shots) | player shells hit tanks: 26 (of 31 player shots) | world impacts=5",
+      "ok": true,
+      "test": "H11_projectile_hits_both_ways"
+    },
+    {
+      "detail": "player min hp=187 / 300 | enemies damaged or destroyed=10 (destroyed=10)",
+      "ok": true,
+      "test": "H12_health_and_damage"
+    },
+    {
+      "detail": "enemy tanks destroyed with burnt 3D wreck on the 2D map: 10",
+      "ok": true,
+      "test": "H13_destruction_works"
+    },
+    {
+      "detail": "2D ExplosionFx: muzzle=62 impact=62 explosion=20 destruction=10 | crater decals added to map Decals=30",
+      "ok": true,
+      "test": "H14_2d_effects_spawned"
+    },
+    {
+      "detail": "AStarGrid2D path requests=405 solid_cells=129 walkable_cells=231",
+      "ok": true,
+      "test": "H15_navigation_used"
+    },
+    {
+      "detail": "ortho 3D camera, transparent SubViewport=true, pitch=90 deg | ground alignment error early=0.000 px, max=0.000 px (tolerance 1.5 px)",
+      "ok": true,
+      "test": "H16_hybrid_alignment_3d_over_2d"
+    },
+    {
+      "detail": "display=Windows frames=767 avg_fps=28.2 process=11.87 ms physics=7.95 ms draw_calls_max=4296 primitives_max=302154 nodes=3781 vmem=46.1 MB",
+      "ok": true,
+      "test": "H17_performance_playable"
+    },
+    {
+      "detail": "battle_over=true victory=true destroyed=10 player_hp=187 time=32.6 s",
+      "ok": true,
+      "test": "H18_battle_engaged_and_decided"
+    },
+    {
+      "detail": "production 2D player removed from map instance=true, map wave loop processing=false",
+      "ok": true,
+      "test": "H19_no_production_player_or_waves"
+    }
+  ],
+  "crater_decals": 30,
+  "display": "Windows",
+  "elapsed": 32.56,
+  "enemies": [
+    {
+      "cannon_elev_deg": -3.16,
+      "dead": true,
+      "detected_time": 11.18,
+      "hits": 4,
+      "hp": 0.0,
+      "max_turret_yaw": 179.8,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 19,
+      "on_floor": true,
+      "pos": [
+        26.88,
+        -0.07,
+        24.42
+      ],
+      "repositions": 0,
+      "shots": 4,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": 31.51,
+      "variant": "light",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -136.8
+    },
+    {
+      "cannon_elev_deg": -3.17,
+      "dead": true,
+      "detected_time": 10.28,
+      "hits": 2,
+      "hp": 0.0,
+      "max_turret_yaw": 67.8,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 162,
+      "on_floor": true,
+      "pos": [
+        31.49,
+        -0.07,
+        41.39
+      ],
+      "repositions": 0,
+      "shots": 2,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": -28.65,
+      "variant": "medium",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -82.77
+    },
+    {
+      "cannon_elev_deg": -4.4,
+      "dead": true,
+      "detected_time": 14.72,
+      "hits": 3,
+      "hp": 0.0,
+      "max_turret_yaw": 78.4,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 23,
+      "on_floor": true,
+      "pos": [
+        32.79,
+        -0.07,
+        28.19
+      ],
+      "repositions": 0,
+      "shots": 3,
+      "speed": 0.0,
+      "state": "engage",
+      "turret_yaw_deg": 31.51,
+      "variant": "heavy",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -91.24
+    },
+    {
+      "cannon_elev_deg": -4.93,
+      "dead": true,
+      "detected_time": 5.65,
+      "hits": 2,
+      "hp": 0.0,
+      "max_turret_yaw": 72.9,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 9,
+      "on_floor": true,
+      "pos": [
+        25.85,
+        -0.07,
+        37.72
+      ],
+      "repositions": 0,
+      "shots": 2,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": -28.65,
+      "variant": "assault",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -108.82
+    },
+    {
+      "cannon_elev_deg": -3.2,
+      "dead": true,
+      "detected_time": 18.37,
+      "hits": 2,
+      "hp": 0.0,
+      "max_turret_yaw": 120.9,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 29,
+      "on_floor": true,
+      "pos": [
+        34.79,
+        -0.07,
+        35.68
+      ],
+      "repositions": 0,
+      "shots": 2,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": 31.51,
+      "variant": "defender",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -85.65
+    },
+    {
+      "cannon_elev_deg": -2.54,
+      "dead": true,
+      "detected_time": 19.33,
+      "hits": 2,
+      "hp": 0.0,
+      "max_turret_yaw": 179.9,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 32,
+      "on_floor": true,
+      "pos": [
+        39.66,
+        -0.07,
+        31.54
+      ],
+      "repositions": 0,
+      "shots": 2,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": -28.65,
+      "variant": "mobile",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -85.16
+    },
+    {
+      "cannon_elev_deg": -2.76,
+      "dead": true,
+      "detected_time": 17.65,
+      "hits": 3,
+      "hp": 0.0,
+      "max_turret_yaw": 137.6,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 39,
+      "on_floor": true,
+      "pos": [
+        38.22,
+        -0.07,
+        26.35
+      ],
+      "repositions": 0,
+      "shots": 3,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": 31.51,
+      "variant": "artillery_style",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -89.35
+    },
+    {
+      "cannon_elev_deg": -4.29,
+      "dead": true,
+      "detected_time": 8.37,
+      "hits": 3,
+      "hp": 0.0,
+      "max_turret_yaw": 53.3,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 12,
+      "on_floor": true,
+      "pos": [
+        28.6,
+        -0.07,
+        33.29
+      ],
+      "repositions": 0,
+      "shots": 3,
+      "speed": 0.0,
+      "state": "reposition",
+      "turret_yaw_deg": -28.65,
+      "variant": "amphibious",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -81.88
+    },
+    {
+      "cannon_elev_deg": -2.34,
+      "dead": true,
+      "detected_time": 8.52,
+      "hits": 1,
+      "hp": 0.0,
+      "max_turret_yaw": 92.9,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 38,
+      "on_floor": true,
+      "pos": [
+        36.85,
+        -0.07,
+        40.84
+      ],
+      "repositions": 0,
+      "shots": 1,
+      "speed": 0.0,
+      "state": "advance",
+      "turret_yaw_deg": 31.51,
+      "variant": "stealth",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": -90.47
+    },
+    {
+      "cannon_elev_deg": -1.74,
+      "dead": true,
+      "detected_time": 27.57,
+      "hits": 9,
+      "hp": 0.0,
+      "max_turret_yaw": 142.0,
+      "min_aim_err": 0.0,
+      "mode": "battle",
+      "nav_requests": 42,
+      "on_floor": true,
+      "pos": [
+        9.68,
+        -0.08,
+        46.1
+      ],
+      "repositions": 0,
+      "shots": 9,
+      "speed": 0.0,
+      "state": "engage",
+      "turret_yaw_deg": -28.65,
+      "variant": "support",
+      "waypoint_index": 0,
+      "waypoints_reached": 0,
+      "yaw_deg": 126.78
+    }
+  ],
+  "enemy_models": [
+    {
+      "chassis_materials": 11,
+      "chassis_meshes": 148,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 36324,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "light"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 154,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 36596,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "medium"
+    },
+    {
+      "chassis_materials": 11,
+      "chassis_meshes": 3,
+      "chassis_textured_surfaces": 20,
+      "chassis_triangles": 46632,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "heavy"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 154,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 36208,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "assault"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 151,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 37492,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "defender"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 149,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 35900,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "mobile"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 156,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 36796,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "artillery_style"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 146,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 35492,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "amphibious"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 148,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 35392,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "stealth"
+    },
+    {
+      "chassis_materials": 12,
+      "chassis_meshes": 155,
+      "chassis_textured_surfaces": 0,
+      "chassis_triangles": 37360,
+      "turret_meshes": 63,
+      "turret_triangles": 8026,
+      "variant": "support"
+    }
+  ],
+  "events": [
+    {
+      "event": "destroyed",
+      "px": [
+        258.5,
+        377.2
+      ],
+      "t": 5.66,
+      "variant": "assault"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        286.0,
+        332.9
+      ],
+      "t": 8.36,
+      "variant": "amphibious"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        314.9,
+        413.9
+      ],
+      "t": 10.29,
+      "variant": "medium"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        268.8,
+        244.2
+      ],
+      "t": 11.19,
+      "variant": "light"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        327.9,
+        281.9
+      ],
+      "t": 14.72,
+      "variant": "heavy"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        347.9,
+        356.8
+      ],
+      "t": 18.36,
+      "variant": "defender"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        396.6,
+        315.4
+      ],
+      "t": 19.33,
+      "variant": "mobile"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        368.5,
+        408.4
+      ],
+      "t": 22.19,
+      "variant": "stealth"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        382.2,
+        263.5
+      ],
+      "t": 23.96,
+      "variant": "artillery_style"
+    },
+    {
+      "event": "destroyed",
+      "px": [
+        96.8,
+        461.0
+      ],
+      "t": 27.56,
+      "variant": "support"
+    }
+  ],
+  "failed": 0,
+  "fx_2d": {
+    "destruction": 10,
+    "explosion": 20,
+    "impact": 62,
+    "muzzle": 62
+  },
+  "godot": "4.7.2-stable (official)",
+  "hybrid": {
+    "alignment_error_early_px": 0.0,
+    "alignment_error_max_px": 0.0,
+    "camera_height_m": 80.0,
+    "camera_pitch_deg": 90.0,
+    "camera_projection": "orthographic straight top-down",
+    "follow_zoom": 1.0,
+    "layer_0": "2D map + 2D Camera2D",
+    "layer_1": "CanvasLayer > SubViewportContainer > SubViewport(transparent_bg=true, own_world_3d=true) > orthographic Camera3D following the 2D camera",
+    "overview_zoom": 0.74,
+    "px_per_m": 10.0,
+    "world_to_map": "px = (x_m * 10, z_m * 10)"
+  },
+  "map_2d": {
+    "3d_mesh_nodes_inside_map": 0,
+    "cell_px": 48.0,
+    "grid": [
+      24,
+      15
+    ],
+    "ground_tiles": 360,
+    "node_type": "Node2D / TileMapLayer + Sprite2D props (production LevelRoot)",
+    "production_player_removed": true,
+    "props_in_map_2d": 12,
+    "scene": "res://scenes/levels/LevelRoot.tscn",
+    "size_px": [
+      1152.0,
+      720.0
+    ],
+    "tile_layers": 5,
+    "wall_tiles": 74
+  },
+  "map_nav": {
+    "cell_m": 4.8,
+    "cell_px": 48.0,
+    "colliders": {
+      "barrels": 5,
+      "boundaries": 4,
+      "buildings": 2,
+      "collider_shapes": 70,
+      "crates": 6,
+      "ground": 1,
+      "rocks": 5,
+      "trees": 7,
+      "wall_water_runs": 40
+    },
+    "grid": [
+      24,
+      15
+    ],
+    "level_id": 1,
+    "level_name": "Green Valley",
+    "map_size_m": [
+      115.199996948242,
+      72.0
+    ],
+    "map_size_px": [
+      1152.0,
+      720.0
+    ],
+    "nav_solid_cells": 129,
+    "nav_walkable_cells": 231
+  },
+  "motion_test": {
+    "cannon_move_up_m": 1.27999997138977,
+    "cannon_pos_before": "(13.28, 2.58, 36.0)",
+    "hull_yaw_before": 1.57079637050629,
+    "hull_yaw_delta_after_deg": 0.0,
+    "hull_yaw_delta_deg": 0.0,
+    "model_xf_before": "[X: (-0.0, 0.0, -1.0), Y: (0.0, 1.0, 0.0), Z: (1.0, 0.0, -0.0), O: (12.0, 0.0, 36.0)]",
+    "model_xf_delta": 0.0,
+    "pitch_down_deg": -6.00000016696521,
+    "pitch_up_deg": 18.0000005008956,
+    "yaw_down_deg": -30.0000008348261,
+    "yaw_up_deg": 60.0000016696521
+  },
+  "passed": 19,
+  "perf": {
+    "avg_fps": 28.2,
+    "avg_physics_ms": 7.95,
+    "avg_process_ms": 11.87,
+    "draw_calls_max": 4296,
+    "frames": 767,
+    "nodes": 3781,
+    "primitives_max": 302154,
+    "video_mem_mb": 46.1
+  },
+  "player": {
+    "alive": true,
+    "distance_travelled": 29.72,
+    "hits": 26,
+    "hp": 187.0,
+    "max_hp": 300.0,
+    "min_hp": 187.0,
+    "model": {
+      "materials": 14,
+      "mesh_nodes": 793,
+      "textured_surfaces": 0,
+      "triangles": 103098
+    },
+    "model_glb": "res://assets/player_tank/tank-arena-vanguard-mk2.glb",
+    "shots": 31
+  },
+  "repositions_total": 0,
+  "scene": "res://scenes/tests/Tank_Battle_Simulation.tscn",
+  "screenshots": [],
+  "spawn_check": {
+    "at_ground": 10,
+    "enemies": 10,
+    "enemy_spawns": [
+      [
+        "light",
+        31.2,
+        31.2,
+        true,
+        0.0,
+        45.0
+      ],
+      [
+        "medium",
+        44.9,
+        45.4,
+        true,
+        0.0,
+        70.0
+      ],
+      [
+        "heavy",
+        52.8,
+        30.7,
+        true,
+        0.004,
+        140.0
+      ],
+      [
+        "assault",
+        35.4,
+        40.6,
+        true,
+        0.0,
+        80.0
+      ],
+      [
+        "defender",
+        53.3,
+        43.6,
+        true,
+        0.004,
+        115.0
+      ],
+      [
+        "mobile",
+        65.5,
+        31.5,
+        true,
+        0.006,
+        45.0
+      ],
+      [
+        "artillery_style",
+        77.2,
+        35.7,
+        true,
+        0.004,
+        60.0
+      ],
+      [
+        "amphibious",
+        45.0,
+        35.8,
+        true,
+        0.0,
+        85.0
+      ],
+      [
+        "stealth",
+        69.2,
+        43.8,
+        true,
+        0.0,
+        75.0
+      ],
+      [
+        "support",
+        62.1,
+        41.0,
+        true,
+        0.004,
+        80.0
+      ]
+    ],
+    "in_map": 10,
+    "on_floor": 10,
+    "player_on_floor": true,
+    "player_px": [
+      120.0,
+      360.0
+    ]
+  },
+  "stats": {
+    "damage_taken": 113.0,
+    "destroyed": 10,
+    "enemy_hits": 31,
+    "enemy_shots": 31,
+    "enemy_tank_hits": 31,
+    "player_damage_dealt": 910.0,
+    "player_hits": 31,
+    "player_shots": 31,
+    "player_tank_hits": 26,
+    "world_impacts": 5
+  },
+  "victory": true
+}

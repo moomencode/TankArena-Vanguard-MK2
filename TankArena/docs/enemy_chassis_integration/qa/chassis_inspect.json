@@ -1,0 +1,362 @@
+[
+ {
+  "folder": "Chassis_01_Light",
+  "root": "Chassis_01_Light",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.575,
+   -0.67,
+   -2.496
+  ],
+  "bbox_max": [
+   1.575,
+   1.94,
+   2.436
+  ],
+  "size": [
+   3.15,
+   2.61,
+   4.933
+  ],
+  "tris": 15504,
+  "nodes": 176,
+  "meshes": 73,
+  "materials": 11,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_02_Medium",
+  "root": "Chassis_02_Medium",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.67,
+   -0.67,
+   -2.6
+  ],
+  "bbox_max": [
+   1.67,
+   2.09,
+   2.616
+  ],
+  "size": [
+   3.34,
+   2.76,
+   5.216
+  ],
+  "tris": 15504,
+  "nodes": 183,
+  "meshes": 79,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_03_Heavy",
+  "root": "Chassis_03_Heavy",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -2.15,
+   -0.67,
+   -2.816
+  ],
+  "bbox_max": [
+   2.15,
+   1.945,
+   2.746
+  ],
+  "size": [
+   4.3,
+   2.615,
+   5.563
+  ],
+  "tris": 15504,
+  "nodes": 179,
+  "meshes": 76,
+  "materials": 11,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_04_Assault",
+  "root": "Chassis_04_Assault",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.82,
+   -0.67,
+   -2.575
+  ],
+  "bbox_max": [
+   1.82,
+   1.94,
+   2.656
+  ],
+  "size": [
+   3.64,
+   2.61,
+   5.231
+  ],
+  "tris": 15504,
+  "nodes": 183,
+  "meshes": 79,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_05_Defender",
+  "root": "Chassis_05_Defender",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -2.16,
+   -0.67,
+   -2.65
+  ],
+  "bbox_max": [
+   2.16,
+   2.02,
+   2.616
+  ],
+  "size": [
+   4.32,
+   2.69,
+   5.266
+  ],
+  "tris": 15504,
+  "nodes": 179,
+  "meshes": 76,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_06_Mobile",
+  "root": "Chassis_06_Mobile",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.53,
+   -0.67,
+   -2.59
+  ],
+  "bbox_max": [
+   1.53,
+   1.94,
+   2.57
+  ],
+  "size": [
+   3.06,
+   2.61,
+   5.16
+  ],
+  "tris": 15504,
+  "nodes": 177,
+  "meshes": 74,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_07_Artillery_Style",
+  "root": "Chassis_07_Artillery_Style",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -2.01,
+   -0.67,
+   -2.65
+  ],
+  "bbox_max": [
+   2.01,
+   2.2,
+   2.536
+  ],
+  "size": [
+   4.02,
+   2.87,
+   5.186
+  ],
+  "tris": 15504,
+  "nodes": 186,
+  "meshes": 81,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_08_Amphibious",
+  "root": "Chassis_08_Amphibious",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.66,
+   -0.67,
+   -2.555
+  ],
+  "bbox_max": [
+   1.66,
+   1.94,
+   2.593
+  ],
+  "size": [
+   3.32,
+   2.61,
+   5.148
+  ],
+  "tris": 15504,
+  "nodes": 174,
+  "meshes": 71,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_09_Stealth",
+  "root": "Chassis_09_Stealth",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -1.558,
+   -0.67,
+   -2.473
+  ],
+  "bbox_max": [
+   1.558,
+   1.94,
+   2.485
+  ],
+  "size": [
+   3.116,
+   2.61,
+   4.957
+  ],
+  "tris": 15504,
+  "nodes": 177,
+  "meshes": 73,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ },
+ {
+  "folder": "Chassis_10_Support",
+  "root": "Chassis_10_Support",
+  "root_translation": null,
+  "root_rotation": null,
+  "interface_t": null,
+  "interface_r": null,
+  "anchor_t": null,
+  "anchor_r": null,
+  "anchor_world": [
+   0,
+   0,
+   0
+  ],
+  "bbox_min": [
+   -2.08,
+   -0.67,
+   -2.85
+  ],
+  "bbox_max": [
+   2.08,
+   2.215,
+   2.64
+  ],
+  "size": [
+   4.16,
+   2.885,
+   5.49
+  ],
+  "tris": 15504,
+  "nodes": 186,
+  "meshes": 80,
+  "materials": 12,
+  "images": 0,
+  "anims": 0
+ }
+]

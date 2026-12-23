@@ -1,0 +1,68 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/3d/prototype/phase9_3d_tank_test.gd" id="1_proto"]
+[ext_resource type="Script" path="res://scripts/3d/tank/turret_controller_3d.gd" id="2_ctrl"]
+[ext_resource type="Script" path="res://scripts/3d/camera/tank_orbit_camera_3d.gd" id="3_cam"]
+[ext_resource type="Script" path="res://scripts/3d/debug/direction_debug_overlay_3d.gd" id="4_dbg"]
+
+[sub_resource type="Environment" id="Environment_p9"]
+background_mode = 1
+background_color = Color(0.09, 0.11, 0.14, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.58, 0.62, 1)
+ambient_light_energy = 0.7
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
+size = Vector2(120, 120)
+
+[sub_resource type="StandardMaterial3D" id="Material_ground"]
+albedo_color = Color(0.24, 0.3, 0.2, 1)
+roughness = 0.95
+
+[sub_resource type="BoxShape3D" id="BoxShape_ground"]
+size = Vector3(120, 0.2, 120)
+
+[node name="Phase9_3D_Tank_Test" type="Node3D"]
+script = ExtResource("1_proto")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_p9")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.25, 0.433, 0, 0.866, 0.5, -0.5, -0.433, 0.75, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Ground" type="StaticBody3D" parent="."]
+
+[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("PlaneMesh_ground")
+surface_material_override/0 = SubResource("Material_ground")
+
+[node name="GroundCollision" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("BoxShape_ground")
+position = Vector3(0, -0.1, 0)
+
+[node name="TankRoot" type="Node3D" parent="."]
+
+[node name="TurretController" type="Node" parent="."]
+script = ExtResource("2_ctrl")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.92, 0.39, 0, -0.39, 0.92, 0, 6, -14)
+fov = 55.0
+current = true
+script = ExtResource("3_cam")
+
+[node name="DebugOverlay" type="Node3D" parent="."]
+script = ExtResource("4_dbg")
+
+[node name="Projectiles" type="Node3D" parent="."]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="StatusLabel" type="Label" parent="HUD"]
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 940.0
+offset_bottom = 170.0
+theme_override_font_sizes/font_size = 14

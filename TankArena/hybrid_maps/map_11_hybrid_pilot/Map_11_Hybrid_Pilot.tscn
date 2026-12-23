@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://hybrid_maps/map_11_hybrid_pilot/map_11_hybrid_pilot.gd" id="1_map"]
+
+[node name="Map_11_Hybrid_Pilot" type="Node2D"]
+script = ExtResource("1_map")

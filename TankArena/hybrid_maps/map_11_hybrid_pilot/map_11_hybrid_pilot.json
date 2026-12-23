@@ -1,0 +1,902 @@
+{
+ "format": "tank_arena.map_data",
+ "version": 1,
+ "map_id": "Map_11_Hybrid_Pilot",
+ "order": 11,
+ "kind": "hybrid",
+ "name_en": "Winding Dirt Roads",
+ "name_ar": "الطرق الترابية المتعرجة",
+ "description_ar": "خريطة هجينة تجريبية: صورة أرضية مولدة بالذكاء الاصطناعي + كائنات مستقلة من مكتبة الأصول مع تصادم حقيقي وفرز Y.",
+ "ground": {
+  "texture": "res://hybrid_maps/map_11_hybrid_pilot/ground/Map_11_Hybrid_Ground.png",
+  "source_file": "Winding Dirt Roads Through Grassy Fields.png",
+  "source_sha256": "7993973f99cede2d5bc45420a2bf027248a72d4647ffc8ca5c71c79cc79fc3e2",
+  "source_size": [
+   1672,
+   941
+  ],
+  "scale": 1.0,
+  "world_size": [
+   1672,
+   941
+  ],
+  "world_per_source_px": 1.0,
+  "upscaled": false,
+  "scale_rationale_ar": "مقياس 1.0: بكسل الصورة = بكسل العالم، نفس نظام إحداثيات Map_Collision_Output. عرض الطريق الترابي في الصورة 70-120 بكسل، والدبابة نصف قطرها 18 (قطر 36)، فتسير في الطريق بأريحية دون أي تكبير للصورة. الكائنات مقياسها 0.36-1.25 لتناسب الدبابة والطريق."
+ },
+ "player_spawn": {
+  "position": [
+   708,
+   454
+  ],
+  "rotation_deg": 0.0
+ },
+ "camera_limits": {
+  "left": 0,
+  "top": 0,
+  "right": 1672,
+  "bottom": 941
+ },
+ "collision_reference": {
+  "world_layer": 1,
+  "player_layer": 2,
+  "player_mask": 13,
+  "destructible_layer": 8,
+  "source": "project.godot [layer_names] + scripts/core/game_state.gd"
+ },
+ "objects": [
+  {
+   "name": "Rock_TopLeft",
+   "asset": "Rock_001",
+   "scene": "res://asset_library/scenes/Rock_001.tscn",
+   "class": "rock",
+   "position": [
+	129.9,
+	185.8
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 211.5,
+	"y": 294.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	423,
+	306
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_NW_1",
+   "asset": "Tree_006",
+   "scene": "res://asset_library/scenes/Tree_006.tscn",
+   "class": "tree",
+   "position": [
+	508.0,
+	190.0
+   ],
+   "scale": 0.42,
+   "anchor": {
+	"x": 197.0,
+	"y": 401.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	394,
+	413
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_NE_1",
+   "asset": "Tree_003",
+   "scene": "res://asset_library/scenes/Tree_003.tscn",
+   "class": "tree",
+   "position": [
+	1480,
+	330
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 144.0,
+	"y": 398.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	288,
+	410
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Rock_TopRight",
+   "asset": "Rock_004",
+   "scene": "res://asset_library/scenes/Rock_004.tscn",
+   "class": "rock",
+   "position": [
+	1575.1,
+	112.4
+   ],
+   "scale": 0.45,
+   "anchor": {
+	"x": 177.0,
+	"y": 230.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	354,
+	242
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Building_CommandBase",
+   "asset": "Building_CommandBase_Intact_001",
+   "scene": "res://asset_library/scenes/Building_CommandBase_Intact_001.tscn",
+   "class": "building_intact",
+   "position": [
+	780.0,
+	350.0
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 349.0,
+	"y": 517.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	698,
+	529
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_N_2",
+   "asset": "Tree_001",
+   "scene": "res://asset_library/scenes/Tree_001.tscn",
+   "class": "tree",
+   "position": [
+	1039.3,
+	215.0
+   ],
+   "scale": 0.36,
+   "anchor": {
+	"x": 198.5,
+	"y": 414.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	397,
+	426
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Wall_Arch_Intact",
+   "asset": "Wall_Intact_001",
+   "scene": "res://asset_library/scenes/Wall_Intact_001.tscn",
+   "class": "wall_intact",
+   "position": [
+	560,
+	730
+   ],
+   "scale": 1.15,
+   "anchor": {
+	"x": 117.0,
+	"y": 123.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	234,
+	126
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Wall_Arch_Ruined",
+   "asset": "Wall_Ruined_001",
+   "scene": "res://asset_library/scenes/Wall_Ruined_001.tscn",
+   "class": "wall_ruined",
+   "position": [
+	900,
+	730
+   ],
+   "scale": 1.25,
+   "anchor": {
+	"x": 121.0,
+	"y": 127.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	242,
+	130
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Rock_BottomLeft",
+   "asset": "Rock_002",
+   "scene": "res://asset_library/scenes/Rock_002.tscn",
+   "class": "rock",
+   "position": [
+	106.9,
+	899.4
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 184.5,
+	"y": 260.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	369,
+	272
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Rock_Right",
+   "asset": "Rock_006",
+   "scene": "res://asset_library/scenes/Rock_006.tscn",
+   "class": "rock",
+   "position": [
+	1180,
+	800
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 190.5,
+	"y": 220.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	381,
+	232
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_S_1",
+   "asset": "Tree_004",
+   "scene": "res://asset_library/scenes/Tree_004.tscn",
+   "class": "tree",
+   "position": [
+	650,
+	900
+   ],
+   "scale": 0.45,
+   "anchor": {
+	"x": 160.0,
+	"y": 314.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	320,
+	326
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_SE_1",
+   "asset": "Tree_008",
+   "scene": "res://asset_library/scenes/Tree_008.tscn",
+   "class": "tree",
+   "position": [
+	1500,
+	760
+   ],
+   "scale": 0.5,
+   "anchor": {
+	"x": 120.0,
+	"y": 372.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	240,
+	384
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Tree_SE_2",
+   "asset": "Tree_002",
+   "scene": "res://asset_library/scenes/Tree_002.tscn",
+   "class": "tree",
+   "position": [
+	1570.9,
+	930.1
+   ],
+   "scale": 0.4,
+   "anchor": {
+	"x": 170.5,
+	"y": 376.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	341,
+	388
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": true,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Building_SE",
+   "asset": "Building_Intact_002",
+   "scene": "res://asset_library/scenes/Building_Intact_002.tscn",
+   "class": "building_intact",
+   "position": [
+	1330,
+	900
+   ],
+   "scale": 0.45,
+   "anchor": {
+	"x": 74.0,
+	"y": 182.0,
+	"rule": "bottom-center of content (ground contact)"
+   },
+   "texture_size_px": [
+	148,
+	185
+   ],
+   "collision_layer": 1,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "solid world obstacle"
+  },
+  {
+   "name": "Crate_1",
+   "asset": "Crate_Wooden_001",
+   "scene": "res://asset_library/scenes/Crate_Wooden_001.tscn",
+   "class": "crate",
+   "position": [
+	1102.0,
+	565.0
+   ],
+   "scale": 0.16,
+   "anchor": {
+	"x": 235.0,
+	"y": 233.0,
+	"rule": "texture center (matches existing Destructible.tscn placement)"
+   },
+   "texture_size_px": [
+	470,
+	466
+   ],
+   "collision_layer": 8,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "destructible (existing Destructible system)"
+  },
+  {
+   "name": "Crate_2",
+   "asset": "Crate_Military_Ammo_001",
+   "scene": "res://asset_library/scenes/Crate_Military_Ammo_001.tscn",
+   "class": "crate",
+   "position": [
+	1197.0,
+	585.0
+   ],
+   "scale": 0.16,
+   "anchor": {
+	"x": 282.5,
+	"y": 210.5,
+	"rule": "texture center (matches existing Destructible.tscn placement)"
+   },
+   "texture_size_px": [
+	565,
+	421
+   ],
+   "collision_layer": 8,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "destructible (existing Destructible system)"
+  },
+  {
+   "name": "Barrel_1",
+   "asset": "Barrel_Explosive_Red_001",
+   "scene": "res://asset_library/scenes/Barrel_Explosive_Red_001.tscn",
+   "class": "barrel",
+   "position": [
+	1380,
+	570
+   ],
+   "scale": 0.16,
+   "anchor": {
+	"x": 180.0,
+	"y": 255.5,
+	"rule": "texture center (matches existing Destructible.tscn placement)"
+   },
+   "texture_size_px": [
+	360,
+	511
+   ],
+   "collision_layer": 8,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "destructible (existing Destructible system)"
+  },
+  {
+   "name": "Barrel_2",
+   "asset": "Barrel_Fuel_Blue_001",
+   "scene": "res://asset_library/scenes/Barrel_Fuel_Blue_001.tscn",
+   "class": "barrel",
+   "position": [
+	1288.9,
+	636.0
+   ],
+   "scale": 0.16,
+   "anchor": {
+	"x": 178.5,
+	"y": 254.5,
+	"rule": "texture center (matches existing Destructible.tscn placement)"
+   },
+   "texture_size_px": [
+	357,
+	509
+   ],
+   "collision_layer": 8,
+   "collision_mask": 0,
+   "y_sort": false,
+   "role": "destructible (existing Destructible system)"
+  }
+ ],
+ "road_paths": {
+  "main_west_to_east": [
+   [
+	14,
+	545
+   ],
+   [
+	55,
+	546
+   ],
+   [
+	97,
+	546
+   ],
+   [
+	139,
+	546
+   ],
+   [
+	181,
+	546
+   ],
+   [
+	223,
+	546
+   ],
+   [
+	237,
+	518
+   ],
+   [
+	250,
+	489
+   ],
+   [
+	270,
+	467
+   ],
+   [
+	300,
+	455
+   ],
+   [
+	337,
+	450
+   ],
+   [
+	367,
+	438
+   ],
+   [
+	389,
+	418
+   ],
+   [
+	424,
+	411
+   ],
+   [
+	466,
+	411
+   ],
+   [
+	508,
+	411
+   ],
+   [
+	550,
+	411
+   ],
+   [
+	592,
+	411
+   ],
+   [
+	633,
+	412
+   ],
+   [
+	666,
+	421
+   ],
+   [
+	693,
+	436
+   ],
+   [
+	717,
+	454
+   ],
+   [
+	748,
+	465
+   ],
+   [
+	785,
+	470
+   ],
+   [
+	827,
+	470
+   ],
+   [
+	869,
+	470
+   ],
+   [
+	902,
+	461
+   ],
+   [
+	936,
+	453
+   ],
+   [
+	978,
+	453
+   ],
+   [
+	1020,
+	453
+   ],
+   [
+	1062,
+	453
+   ],
+   [
+	1102,
+	451
+   ],
+   [
+	1143,
+	450
+   ],
+   [
+	1185,
+	450
+   ],
+   [
+	1225,
+	452
+   ],
+   [
+	1266,
+	453
+   ],
+   [
+	1305,
+	450
+   ],
+   [
+	1347,
+	450
+   ],
+   [
+	1389,
+	450
+   ],
+   [
+	1429,
+	452
+   ],
+   [
+	1469,
+	454
+   ],
+   [
+	1500,
+	465
+   ],
+   [
+	1524,
+	483
+   ],
+   [
+	1544,
+	505
+   ],
+   [
+	1566,
+	525
+   ],
+   [
+	1595,
+	538
+   ],
+   [
+	1635,
+	540
+   ],
+   [
+	1650,
+	539
+   ]
+  ],
+  "northwest_entry": [
+   [
+	380,
+	445
+   ],
+   [
+	381,
+	404
+   ],
+   [
+	378,
+	365
+   ],
+   [
+	366,
+	335
+   ],
+   [
+	363,
+	296
+   ],
+   [
+	363,
+	254
+   ],
+   [
+	366,
+	215
+   ],
+   [
+	366,
+	173
+   ],
+   [
+	359,
+	138
+   ],
+   [
+	338,
+	117
+   ],
+   [
+	319,
+	94
+   ],
+   [
+	316,
+	55
+   ],
+   [
+	324,
+	21
+   ],
+   [
+	335,
+	10
+   ]
+  ],
+  "northeast_entry": [
+   [
+	1150,
+	445
+   ],
+   [
+	1158,
+	411
+   ],
+   [
+	1158,
+	369
+   ],
+   [
+	1158,
+	327
+   ],
+   [
+	1166,
+	293
+   ],
+   [
+	1190,
+	275
+   ],
+   [
+	1220,
+	263
+   ],
+   [
+	1247,
+	248
+   ],
+   [
+	1265,
+	224
+   ],
+   [
+	1267,
+	184
+   ],
+   [
+	1267,
+	142
+   ],
+   [
+	1255,
+	112
+   ],
+   [
+	1233,
+	92
+   ],
+   [
+	1207,
+	76
+   ],
+   [
+	1177,
+	64
+   ],
+   [
+	1155,
+	44
+   ],
+   [
+	1152,
+	8
+   ]
+  ],
+  "southwest_branch": [
+   [
+	195,
+	540
+   ],
+   [
+	223,
+	554
+   ],
+   [
+	234,
+	585
+   ],
+   [
+	235,
+	626
+   ],
+   [
+	235,
+	668
+   ],
+   [
+	235,
+	710
+   ],
+   [
+	247,
+	740
+   ],
+   [
+	265,
+	764
+   ],
+   [
+	291,
+	780
+   ],
+   [
+	324,
+	789
+   ],
+   [
+	357,
+	798
+   ],
+   [
+	383,
+	814
+   ],
+   [
+	406,
+	833
+   ],
+   [
+	425,
+	856
+   ],
+   [
+	434,
+	889
+   ],
+   [
+	437,
+	928
+   ],
+   [
+	440,
+	930
+   ]
+  ],
+  "west_exit": [
+   [
+	190,
+	540
+   ],
+   [
+	153,
+	545
+   ],
+   [
+	111,
+	545
+   ],
+   [
+	70,
+	546
+   ],
+   [
+	28,
+	546
+   ],
+   [
+	14,
+	545
+   ]
+  ]
+ },
+ "road_walkability_note": "الطرق مرسومة في صورة الأرض فقط. العبور ممكن لأنها خالية من أي تصادم، وليس لأن ملف المسارات يحرك الدبابة. road_paths بيانات مرجعية للاختبار فقط."
+}
