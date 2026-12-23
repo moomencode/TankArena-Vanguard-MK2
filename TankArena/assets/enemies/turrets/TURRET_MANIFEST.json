@@ -80,7 +80,7 @@
     },
     {
       "name": "turret_02_rotary_minigun.glb",
-      "design": "`…/turret_02_rotary_minigun.glb`",
+      "design": "Rotary Minigun",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_02_rotary_minigun.glb",
       "size_bytes": 432672,
       "sha256": "d275b17f22aab301a873a6f7057178eac92abecefe5bc6d280b73b44681971b1",
@@ -118,7 +118,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,204",
+      "elevation_range_deg": "−15 … 35",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -128,7 +128,7 @@
     },
     {
       "name": "turret_03_multi_rocket_launcher.glb",
-      "design": "`…/turret_03_multi_rocket_launcher.glb`",
+      "design": "Multi-Rocket Launcher",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_03_multi_rocket_launcher.glb",
       "size_bytes": 438348,
       "sha256": "60aaa0b1f22632fddbf7f0d20dfd0c93911674e6c377eff310a850914e083aed",
@@ -167,7 +167,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "9,208",
+      "elevation_range_deg": "−5 … 60",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -177,7 +177,7 @@
     },
     {
       "name": "turret_04_guided_missile_launcher.glb",
-      "design": "`…/turret_04_guided_missile_launcher.glb`",
+      "design": "Guided Missile Launcher",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_04_guided_missile_launcher.glb",
       "size_bytes": 471964,
       "sha256": "ff55fe727f4fc5f0283929e65609f01325343cb7ae7e17ffbd73a02e10217827",
@@ -217,7 +217,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,784",
+      "elevation_range_deg": "−5 … 55",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -227,7 +227,7 @@
     },
     {
       "name": "turret_05_autocannon.glb",
-      "design": "`…/turret_05_autocannon.glb`",
+      "design": "Rapid-Fire Autocannon",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_05_autocannon.glb",
       "size_bytes": 437880,
       "sha256": "1247f9678c7085d82f6e31916cd7ac29193320497c13e150d77d9c43095e0ff3",
@@ -265,7 +265,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,340",
+      "elevation_range_deg": "−8 … 40",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -275,7 +275,7 @@
     },
     {
       "name": "turret_06_grenade_launcher.glb",
-      "design": "`…/turret_06_grenade_launcher.glb`",
+      "design": "Grenade Launcher",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_06_grenade_launcher.glb",
       "size_bytes": 465728,
       "sha256": "adbd10a0893a3c3588fdbc5c314a669222d7c8cd1bdec69ad34d4cd76a735c49",
@@ -312,7 +312,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,308",
+      "elevation_range_deg": "−5 … 45",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -322,7 +322,7 @@
     },
     {
       "name": "turret_07_anti_air.glb",
-      "design": "`…/turret_07_anti_air.glb`",
+      "design": "Anti-Aircraft Turret",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_07_anti_air.glb",
       "size_bytes": 422816,
       "sha256": "284f5e63b9e824f2b66bc5a87847aef256a17a3e038aed337c36117199642fff",
@@ -360,7 +360,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,196",
+      "elevation_range_deg": "0 … 80",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -370,7 +370,7 @@
     },
     {
       "name": "turret_08_railgun.glb",
-      "design": "`…/turret_08_railgun.glb`",
+      "design": "Railgun Turret",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_08_railgun.glb",
       "size_bytes": 443656,
       "sha256": "3a089d6f88853f8eed11eb6693e9d5f9291c8e598129441c0b269cc165921d64",
@@ -410,7 +410,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "9,928",
+      "elevation_range_deg": "−5 … 30",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -420,7 +420,7 @@
     },
     {
       "name": "turret_09_smart_twin_autocannon.glb",
-      "design": "`…/turret_09_smart_twin_autocannon.glb`",
+      "design": "Smart Twin Autocannon",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_09_smart_twin_autocannon.glb",
       "size_bytes": 473420,
       "sha256": "bb4d55a0d2a7b3bc2d6c1be839813775fe9371d3e10309c0a80c3e96831d509c",
@@ -458,7 +458,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,972",
+      "elevation_range_deg": "−10 … 40",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -468,7 +468,7 @@
     },
     {
       "name": "turret_10_hybrid_weapon.glb",
-      "design": "`…/turret_10_hybrid_weapon.glb`",
+      "design": "Hybrid Weapon Turret",
       "path_in_repository": "TankArena/assets/enemies/turrets/turret_10_hybrid_weapon.glb",
       "size_bytes": 453960,
       "sha256": "53ca7878cbac94d3f07c13c9a5349686f53e1d8cc44276bff2d0a8a1a889f83a",
@@ -509,7 +509,7 @@
           0.862
         ]
       },
-      "elevation_range_deg": "8,020",
+      "elevation_range_deg": "−10 … 50",
       "pivot_nodes": [
         "Mount_Base",
         "Azimuth_Pivot",
@@ -517,5 +517,6 @@
       ],
       "notes": "Pivot group nodes are present with identity transforms in the GLB (geometry baked in Turret_Root space). Source report: azimuth rotates about Y (Azimuth_Pivot), weapon elevation about X (Weapon_Elevation_Pivot). Weapon/barrel extends toward negative Z (bounds min z is the muzzle extreme)."
     }
-  ]
+  ],
+  "correction_note": "v2: design names and elevation ranges corrected from section 2 table of FINAL_TURRET_REPORT.md (v1 mistakenly took values from the metrics table). Model files unchanged and byte-identical."
 }
