@@ -1,0 +1,113 @@
+{
+  "generated_from": "actual Godot 4.7.2 runtime measurements (same harness / same scene for before and after)",
+  "glb": {
+    "rev02_sha256": "e10b887349b834adb6f0d8e31f34bc36a9595eb263c2c68f1216adfc7f47ecd0",
+    "rev02_bytes": 6055472,
+    "baseline_sha256": "d4a15a99065692968c21aa206c002752645bb45d7634acfceda68be08d1fc1a9",
+    "baseline_bytes": 2163504
+  },
+  "isolated_heavy_scene": {
+    "description": "Heavy_Chassis_Revision_02_QA.tscn: flat ground + sun + one heavy tank (vsync off, 1280x720 request, viewport 960x540, 150 samples)",
+    "before": {
+      "mesh_nodes": 151,
+      "surfaces": 303,
+      "triangles": 36996,
+      "materials": 11,
+      "textured_surfaces": 0,
+      "bounds_size": [
+        4.3,
+        1.926,
+        5.563
+      ],
+      "fps_avg": 211.0,
+      "avg_process_ms": 60.62,
+      "avg_physics_ms": 0.69,
+      "draw_calls": 755,
+      "primitives": 87062,
+      "nodes": 287,
+      "video_mem_mb": 15.3
+    },
+    "after": {
+      "mesh_nodes": 3,
+      "surfaces": 21,
+      "triangles": 46632,
+      "materials": 11,
+      "textured_surfaces": 20,
+      "bounds_size": [
+        4.3,
+        2.023,
+        5.563
+      ],
+      "fps_avg": 224.4,
+      "avg_process_ms": 41.78,
+      "avg_physics_ms": 0.95,
+      "draw_calls": 209,
+      "primitives": 153794,
+      "nodes": 111,
+      "video_mem_mb": 23.7
+    },
+    "delta": {
+      "draw_calls": -72.3,
+      "surfaces": -93.1,
+      "mesh_nodes": -98.0,
+      "triangles": 26.0,
+      "primitives": 76.6,
+      "fps_avg": 6.4,
+      "video_mem_mb": 54.9,
+      "nodes": -61.3,
+      "avg_process_ms": -31.1
+    }
+  },
+  "full_integration_scene": {
+    "description": "Enemy_Chassis_Integration_Test.tscn: 3D level_01 + player tank + 10 enemies, windowed 1280x720 (viewport 960x540), vsync on",
+    "before_phase4": {
+      "fps_avg": 52.4,
+      "avg_process_ms": 58.03,
+      "avg_physics_ms": 4.01,
+      "draw_calls": 12783,
+      "primitives": 1020241,
+      "nodes": 3805,
+      "video_mem_mb": 32.6
+    },
+    "after_rev02": {
+      "fps_avg": 50.1,
+      "avg_process_ms": 61.44,
+      "avg_physics_ms": 3.94,
+      "draw_calls": 11937,
+      "primitives": 1064851,
+      "nodes": 3629,
+      "video_mem_mb": 41.0
+    },
+    "delta": {
+      "draw_calls": -6.6,
+      "primitives": 4.4,
+      "nodes": -4.6,
+      "fps_avg": -4.4,
+      "avg_process_ms": 5.9,
+      "avg_physics_ms": -1.7,
+      "video_mem_mb": 25.8
+    }
+  },
+  "qa": {
+    "isolated_before": {
+      "passed": 13,
+      "failed": 0
+    },
+    "isolated_after": {
+      "passed": 13,
+      "failed": 0
+    },
+    "full_windowed_before_phase4": {
+      "passed": 212,
+      "failed": 0
+    },
+    "full_windowed_after": {
+      "passed": 212,
+      "failed": 0
+    },
+    "full_headless_after": {
+      "passed": 212,
+      "failed": 0
+    }
+  }
+}

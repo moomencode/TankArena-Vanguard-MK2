@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Texture2D" path="res://asset_library/textures/01_ENVIRONMENT/Rocks/Rock_005.png" id="1_tex"]
+[node name="Rock_005" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+position = Vector2(-228.5, -226)
+texture_filter = 1
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape_1" type="CollisionPolygon2D" parent="StaticBody2D"]
+polygon = PackedVector2Array(211.5, -89, 191.5, -95, 178.5, -128, 145.5, -140, 131.5, -185, 71.5, -210, 30.5, -190, 13.5, -151, -4.5, -160, -43.5, -149, -75.5, -112, -122.5, -102, -137.5, -115, -149.5, -89, -171.5, -95, -196.5, -76, -187.5, -57, -210.5, -34, -167.5, -12, -52.5, -11, 30.5, -29, 38.5, -44, 64.5, -33, 50.5, -48, 61.5, -59, 97.5, -52, 133.5, -65, 164.5, -54)

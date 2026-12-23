@@ -1,0 +1,206 @@
+{
+  "failed": 0,
+  "godot_version": "4.7.2-stable (official)",
+  "label": "before",
+  "metrics": {
+    "bounds_max": [
+      2.15,
+      1.945,
+      2.746
+    ],
+    "bounds_min": [
+      -2.15,
+      0.019,
+      -2.816
+    ],
+    "bounds_size": [
+      4.3,
+      1.926,
+      5.563
+    ],
+    "glb_root_found": true,
+    "material_names": [
+      "C03_Armor_Light_Paint",
+      "C03_Armor_Paint",
+      "C03_Dark_Metal",
+      "C03_Edge_Wear",
+      "C03_Hull_Paint",
+      "C03_Identification_Paint",
+      "C03_Lamp_Lens",
+      "C03_Machined_Steel",
+      "C03_Roadwheel_Rubber",
+      "C03_Seal_Black",
+      "C03_Track_Steel"
+    ],
+    "materials": 11,
+    "mesh_nodes": 151,
+    "performance_isolated": {
+      "avg_physics_ms": 0.69,
+      "avg_process_ms": 60.62,
+      "display": "Windows",
+      "draw_calls": 755,
+      "fps_avg": 211.0,
+      "nodes": 287,
+      "primitives": 87062,
+      "video_mem_mb": 15.3,
+      "window": [
+        960,
+        540
+      ]
+    },
+    "scene": "res://scenes/enemies/chassis/enemy_heavy.tscn",
+    "surfaces": 303,
+    "textured_surfaces": 0,
+    "triangles": 36996
+  },
+  "passed": 13,
+  "results": [
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_heavy.tscn node=Enemy_Heavy variant=heavy",
+      "ok": true,
+      "test": "H01_scene_loads"
+    },
+    {
+      "detail": "glb_root=true mesh_nodes=151 surfaces=303 triangles=36996 materials=11 textured_surfaces=0",
+      "ok": true,
+      "test": "H02_chassis_import"
+    },
+    {
+      "detail": "size=(4.300,1.926,5.563) min=(-2.150,0.019,-2.816) max=(2.150,1.945,2.746)",
+      "ok": true,
+      "test": "H03_bounds_forward_axis"
+    },
+    {
+      "detail": "shapes=1 box=true layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "H04_collision_single_hull_box"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true hull_bottom_y=0.0191 left_track_bottom=0.0191 right_track_bottom=0.0191 up_dot=1.00000",
+      "ok": true,
+      "test": "H05_ground_and_track_alignment"
+    },
+    {
+      "detail": "mount=true anchor=true pivot=true model=true cannon_pivot=true mount_err=0.00000 turret_meshes=63 turret_tris=8026",
+      "ok": true,
+      "test": "H06_turret_mount_and_hierarchy"
+    },
+    {
+      "detail": "local=(0.0, 0.64, 1.28) rest_deg=(-4.0, 0.0, 0.0)",
+      "ok": true,
+      "test": "H07_cannon_pivot_rest"
+    },
+    {
+      "detail": "pivot_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "H08_turret_rotates_independently"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00",
+      "ok": true,
+      "test": "H09_cannon_elevation_limits"
+    },
+    {
+      "detail": "distance=6.38 m speed=4.60 m/s (max 4.6) yaw_drift=0.000 deg floor_bad=0",
+      "ok": true,
+      "test": "H10_forward_drive"
+    },
+    {
+      "detail": "yaw 0.00 -> 48.00 (delta=48.00 deg in 60 physics frames) floor_bad=0",
+      "ok": true,
+      "test": "H11_turning_left"
+    },
+    {
+      "detail": "speed=0.0000 on_floor=true up_dot=1.00000 y=0.0000 floor_bad_total=0 travelled_after_stop_check=ok",
+      "ok": true,
+      "test": "H12_brake_stop_and_stability"
+    },
+    {
+      "detail": "fps=211.0 draw_calls=755 primitives=87062 process=60.62 ms physics=0.69 ms nodes=287",
+      "ok": true,
+      "test": "H13_isolated_render_performance"
+    }
+  ],
+  "scene": "res://scenes/enemies/chassis/enemy_heavy.tscn",
+  "screenshots": [
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_front.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_rear.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_left.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_right.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_top.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_front_three_quarter.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_rear_three_quarter.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_detail_front_armor.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_detail_side_skirt.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_detail_rear_engine.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_detail_top_deck.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_moving_turret_yaw55_elev14.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    },
+    {
+      "file": "D:/TANK_ARENA_/Heavy_Rev02_Work/qa/before/before_turret_yaw35_elev12.png",
+      "height": 720,
+      "saved": true,
+      "width": 1280
+    }
+  ],
+  "total": 13
+}

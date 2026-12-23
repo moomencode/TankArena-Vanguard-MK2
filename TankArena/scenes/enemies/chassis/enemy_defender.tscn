@@ -1,0 +1,33 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_chassis_controller.gd" id="1_ctrl"]
+[ext_resource type="PackedScene" path="res://assets/enemies/chassis/chassis_05_defender/Chassis_05_Defender.glb" id="2_chassis"]
+[ext_resource type="PackedScene" path="res://assets/enemies/turrets/temporary/temporary_enemy_turret.tscn" id="3_turret"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hull"]
+size = Vector3(4.32, 1.88, 5.266)
+
+[node name="Enemy_Defender" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 7
+script = ExtResource("1_ctrl")
+variant_id = "defender"
+display_name = "Defender Chassis"
+max_forward_speed = 5.2
+max_reverse_speed = 2.0
+acceleration = 9.0
+braking = 14.0
+turn_speed_deg = 46.0
+turret_traverse_deg = 52.0
+cannon_elev_rate_deg = 19.0
+cannon_min_elev_deg = -8.0
+cannon_max_elev_deg = 20.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, 0)
+shape = SubResource("BoxShape3D_hull")
+
+[node name="Chassis" parent="." instance=ExtResource("2_chassis")]
+
+[node name="Temporary_Enemy_Turret" parent="." instance=ExtResource("3_turret")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.94, 0)

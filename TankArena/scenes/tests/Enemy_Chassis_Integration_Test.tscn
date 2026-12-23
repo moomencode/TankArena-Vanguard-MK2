@@ -1,0 +1,84 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/chassis_test_director.gd" id="1_dir"]
+[ext_resource type="Script" path="res://scripts/enemies/chassis_test_map.gd" id="2_map"]
+[ext_resource type="PackedScene" path="res://scenes/tests/Original_Player_Tank_3D.tscn" id="3_player"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_light.tscn" id="e_light"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_medium.tscn" id="e_medium"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_heavy.tscn" id="e_heavy"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_assault.tscn" id="e_assault"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_defender.tscn" id="e_defender"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_mobile.tscn" id="e_mobile"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_artillery_style.tscn" id="e_artillery_style"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_amphibious.tscn" id="e_amphibious"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_stealth.tscn" id="e_stealth"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/chassis/enemy_support.tscn" id="e_support"]
+
+[node name="Enemy_Chassis_Integration_Test" type="Node3D"]
+script = ExtResource("1_dir")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+shadow_enabled = true
+light_energy = 1.1
+
+[node name="MapRoot" type="Node3D" parent="."]
+script = ExtResource("2_map")
+
+[node name="PlayerTank" parent="." instance=ExtResource("3_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.2, 0, 36.0)
+
+[node name="Enemies" type="Node3D" parent="."]
+
+[node name="Enemy_Light" parent="Enemies" instance=ExtResource("e_light")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.0, 0, 40.8)
+
+[node name="Enemy_Medium" parent="Enemies" instance=ExtResource("e_medium")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0, 0, 40.8)
+
+[node name="Enemy_Heavy" parent="Enemies" instance=ExtResource("e_heavy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.0, 0, 40.8)
+
+[node name="Enemy_Assault" parent="Enemies" instance=ExtResource("e_assault")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.0, 0, 40.8)
+
+[node name="Enemy_Defender" parent="Enemies" instance=ExtResource("e_defender")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.0, 0, 40.8)
+
+[node name="Enemy_Mobile" parent="Enemies" instance=ExtResource("e_mobile")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48.0, 0, 40.8)
+
+[node name="Enemy_Artillery_Style" parent="Enemies" instance=ExtResource("e_artillery_style")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.0, 0, 40.8)
+
+[node name="Enemy_Amphibious" parent="Enemies" instance=ExtResource("e_amphibious")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.0, 0, 40.8)
+
+[node name="Enemy_Stealth" parent="Enemies" instance=ExtResource("e_stealth")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.0, 0, 40.8)
+
+[node name="Enemy_Support" parent="Enemies" instance=ExtResource("e_support")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76.0, 0, 40.8)
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.5, 46.0, 88.0)
+fov = 40.0
+near = 0.1
+far = 400.0
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 5
+
+[node name="Hint" type="Label" parent="UI"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 8.0
+offset_right = -12.0
+offset_bottom = -8.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.97, 0.86, 0.95)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 15

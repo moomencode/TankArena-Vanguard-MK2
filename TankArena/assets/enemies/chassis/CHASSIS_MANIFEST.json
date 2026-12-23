@@ -303,17 +303,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_01_Light/Chassis_01_Light.glb",
+          "path": "chassis_01_light/Chassis_01_Light.glb",
           "bytes": 2096632,
           "sha256": "027a04b9c84fea5984bf03982e14d1937f42b0fda9b84ed70fed7a930bf74f99"
         },
-        "gltf": "Chassis_01_Light/Chassis_01_Light.gltf",
-        "params": "Chassis_01_Light/Chassis_01_Light.params.json",
+        "gltf": "chassis_01_light/Chassis_01_Light.gltf",
+        "params": "chassis_01_light/Chassis_01_Light.params.json",
         "previews": [
-          "Chassis_01_Light/preview/Chassis_01_Light_front.png",
-          "Chassis_01_Light/preview/Chassis_01_Light_side.png",
-          "Chassis_01_Light/preview/Chassis_01_Light_rear.png",
-          "Chassis_01_Light/preview/Chassis_01_Light_three-quarter.png"
+          "chassis_01_light/preview/Chassis_01_Light_front.png",
+          "chassis_01_light/preview/Chassis_01_Light_side.png",
+          "chassis_01_light/preview/Chassis_01_Light_rear.png",
+          "chassis_01_light/preview/Chassis_01_Light_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -562,17 +562,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_02_Medium/Chassis_02_Medium.glb",
+          "path": "chassis_02_medium/Chassis_02_Medium.glb",
           "bytes": 2127960,
           "sha256": "cf0b739e708b16e580d9cd1a8e3dbfdb60da7508ba7c23e6952eec591d363b8e"
         },
-        "gltf": "Chassis_02_Medium/Chassis_02_Medium.gltf",
-        "params": "Chassis_02_Medium/Chassis_02_Medium.params.json",
+        "gltf": "chassis_02_medium/Chassis_02_Medium.gltf",
+        "params": "chassis_02_medium/Chassis_02_Medium.params.json",
         "previews": [
-          "Chassis_02_Medium/preview/Chassis_02_Medium_front.png",
-          "Chassis_02_Medium/preview/Chassis_02_Medium_side.png",
-          "Chassis_02_Medium/preview/Chassis_02_Medium_rear.png",
-          "Chassis_02_Medium/preview/Chassis_02_Medium_three-quarter.png"
+          "chassis_02_medium/preview/Chassis_02_Medium_front.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_side.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_rear.png",
+          "chassis_02_medium/preview/Chassis_02_Medium_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -828,17 +828,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_03_Heavy/Chassis_03_Heavy.glb",
+          "path": "chassis_03_heavy/Chassis_03_Heavy.glb",
           "bytes": 2163504,
           "sha256": "d4a15a99065692968c21aa206c002752645bb45d7634acfceda68be08d1fc1a9"
         },
-        "gltf": "Chassis_03_Heavy/Chassis_03_Heavy.gltf",
-        "params": "Chassis_03_Heavy/Chassis_03_Heavy.params.json",
+        "gltf": "chassis_03_heavy/Chassis_03_Heavy.gltf",
+        "params": "chassis_03_heavy/Chassis_03_Heavy.params.json",
         "previews": [
-          "Chassis_03_Heavy/preview/Chassis_03_Heavy_front.png",
-          "Chassis_03_Heavy/preview/Chassis_03_Heavy_side.png",
-          "Chassis_03_Heavy/preview/Chassis_03_Heavy_rear.png",
-          "Chassis_03_Heavy/preview/Chassis_03_Heavy_three-quarter.png"
+          "chassis_03_heavy/preview/Chassis_03_Heavy_front.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_side.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_rear.png",
+          "chassis_03_heavy/preview/Chassis_03_Heavy_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -1095,17 +1095,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_04_Assault/Chassis_04_Assault.glb",
+          "path": "chassis_04_assault/Chassis_04_Assault.glb",
           "bytes": 2090804,
           "sha256": "6313a0c359c02a5f17beaa48eac42982523d37865f2bf7fa3dca04ccaabc18e1"
         },
-        "gltf": "Chassis_04_Assault/Chassis_04_Assault.gltf",
-        "params": "Chassis_04_Assault/Chassis_04_Assault.params.json",
+        "gltf": "chassis_04_assault/Chassis_04_Assault.gltf",
+        "params": "chassis_04_assault/Chassis_04_Assault.params.json",
         "previews": [
-          "Chassis_04_Assault/preview/Chassis_04_Assault_front.png",
-          "Chassis_04_Assault/preview/Chassis_04_Assault_side.png",
-          "Chassis_04_Assault/preview/Chassis_04_Assault_rear.png",
-          "Chassis_04_Assault/preview/Chassis_04_Assault_three-quarter.png"
+          "chassis_04_assault/preview/Chassis_04_Assault_front.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_side.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_rear.png",
+          "chassis_04_assault/preview/Chassis_04_Assault_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -1354,17 +1354,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_05_Defender/Chassis_05_Defender.glb",
+          "path": "chassis_05_defender/Chassis_05_Defender.glb",
           "bytes": 2211468,
           "sha256": "adacf3accc05d67dc68c5687e8249da9a08c575df701a219d9f8e36f28ca7f5c"
         },
-        "gltf": "Chassis_05_Defender/Chassis_05_Defender.gltf",
-        "params": "Chassis_05_Defender/Chassis_05_Defender.params.json",
+        "gltf": "chassis_05_defender/Chassis_05_Defender.gltf",
+        "params": "chassis_05_defender/Chassis_05_Defender.params.json",
         "previews": [
-          "Chassis_05_Defender/preview/Chassis_05_Defender_front.png",
-          "Chassis_05_Defender/preview/Chassis_05_Defender_side.png",
-          "Chassis_05_Defender/preview/Chassis_05_Defender_rear.png",
-          "Chassis_05_Defender/preview/Chassis_05_Defender_three-quarter.png"
+          "chassis_05_defender/preview/Chassis_05_Defender_front.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_side.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_rear.png",
+          "chassis_05_defender/preview/Chassis_05_Defender_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -1637,17 +1637,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_06_Mobile/Chassis_06_Mobile.glb",
+          "path": "chassis_06_mobile/Chassis_06_Mobile.glb",
           "bytes": 2057040,
           "sha256": "9558c98c8c21b96ffad8406c19f0aaa1a0164696cb1a16e05c74ef84f84c9355"
         },
-        "gltf": "Chassis_06_Mobile/Chassis_06_Mobile.gltf",
-        "params": "Chassis_06_Mobile/Chassis_06_Mobile.params.json",
+        "gltf": "chassis_06_mobile/Chassis_06_Mobile.gltf",
+        "params": "chassis_06_mobile/Chassis_06_Mobile.params.json",
         "previews": [
-          "Chassis_06_Mobile/preview/Chassis_06_Mobile_front.png",
-          "Chassis_06_Mobile/preview/Chassis_06_Mobile_side.png",
-          "Chassis_06_Mobile/preview/Chassis_06_Mobile_rear.png",
-          "Chassis_06_Mobile/preview/Chassis_06_Mobile_three-quarter.png"
+          "chassis_06_mobile/preview/Chassis_06_Mobile_front.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_side.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_rear.png",
+          "chassis_06_mobile/preview/Chassis_06_Mobile_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -1896,17 +1896,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_07_Artillery_Style/Chassis_07_Artillery_Style.glb",
+          "path": "chassis_07_artillery_style/Chassis_07_Artillery_Style.glb",
           "bytes": 2148660,
           "sha256": "5e18ac6d7dd3814dd3975dac8c06b4c0eeaa0648abd552174cfee8b9f3e75ead"
         },
-        "gltf": "Chassis_07_Artillery_Style/Chassis_07_Artillery_Style.gltf",
-        "params": "Chassis_07_Artillery_Style/Chassis_07_Artillery_Style.params.json",
+        "gltf": "chassis_07_artillery_style/Chassis_07_Artillery_Style.gltf",
+        "params": "chassis_07_artillery_style/Chassis_07_Artillery_Style.params.json",
         "previews": [
-          "Chassis_07_Artillery_Style/preview/Chassis_07_Artillery_Style_front.png",
-          "Chassis_07_Artillery_Style/preview/Chassis_07_Artillery_Style_side.png",
-          "Chassis_07_Artillery_Style/preview/Chassis_07_Artillery_Style_rear.png",
-          "Chassis_07_Artillery_Style/preview/Chassis_07_Artillery_Style_three-quarter.png"
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_front.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_side.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_rear.png",
+          "chassis_07_artillery_style/preview/Chassis_07_Artillery_Style_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -2171,17 +2171,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_08_Amphibious/Chassis_08_Amphibious.glb",
+          "path": "chassis_08_amphibious/Chassis_08_Amphibious.glb",
           "bytes": 2015380,
           "sha256": "ac3cd87f31a6ce5fb75923dcbd1ddab771a9b4bbda5ead75d1945897c1f5d56b"
         },
-        "gltf": "Chassis_08_Amphibious/Chassis_08_Amphibious.gltf",
-        "params": "Chassis_08_Amphibious/Chassis_08_Amphibious.params.json",
+        "gltf": "chassis_08_amphibious/Chassis_08_Amphibious.gltf",
+        "params": "chassis_08_amphibious/Chassis_08_Amphibious.params.json",
         "previews": [
-          "Chassis_08_Amphibious/preview/Chassis_08_Amphibious_front.png",
-          "Chassis_08_Amphibious/preview/Chassis_08_Amphibious_side.png",
-          "Chassis_08_Amphibious/preview/Chassis_08_Amphibious_rear.png",
-          "Chassis_08_Amphibious/preview/Chassis_08_Amphibious_three-quarter.png"
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_front.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_side.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_rear.png",
+          "chassis_08_amphibious/preview/Chassis_08_Amphibious_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -2445,17 +2445,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_09_Stealth/Chassis_09_Stealth.glb",
+          "path": "chassis_09_stealth/Chassis_09_Stealth.glb",
           "bytes": 2007744,
           "sha256": "44af48c363602ce358566db7a5cd99ad0875344ac6694c351569253db83917ec"
         },
-        "gltf": "Chassis_09_Stealth/Chassis_09_Stealth.gltf",
-        "params": "Chassis_09_Stealth/Chassis_09_Stealth.params.json",
+        "gltf": "chassis_09_stealth/Chassis_09_Stealth.gltf",
+        "params": "chassis_09_stealth/Chassis_09_Stealth.params.json",
         "previews": [
-          "Chassis_09_Stealth/preview/Chassis_09_Stealth_front.png",
-          "Chassis_09_Stealth/preview/Chassis_09_Stealth_side.png",
-          "Chassis_09_Stealth/preview/Chassis_09_Stealth_rear.png",
-          "Chassis_09_Stealth/preview/Chassis_09_Stealth_three-quarter.png"
+          "chassis_09_stealth/preview/Chassis_09_Stealth_front.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_side.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_rear.png",
+          "chassis_09_stealth/preview/Chassis_09_Stealth_three-quarter.png"
         ],
         "reload": {
           "ok": true,
@@ -2704,17 +2704,17 @@
       ],
       "files": {
         "glb": {
-          "path": "Chassis_10_Support/Chassis_10_Support.glb",
+          "path": "chassis_10_support/Chassis_10_Support.glb",
           "bytes": 2202312,
           "sha256": "b78685e0c3869286e49633b1855037646dbf679a799d0bd15c33d2fc013aadcf"
         },
-        "gltf": "Chassis_10_Support/Chassis_10_Support.gltf",
-        "params": "Chassis_10_Support/Chassis_10_Support.params.json",
+        "gltf": "chassis_10_support/Chassis_10_Support.gltf",
+        "params": "chassis_10_support/Chassis_10_Support.params.json",
         "previews": [
-          "Chassis_10_Support/preview/Chassis_10_Support_front.png",
-          "Chassis_10_Support/preview/Chassis_10_Support_side.png",
-          "Chassis_10_Support/preview/Chassis_10_Support_rear.png",
-          "Chassis_10_Support/preview/Chassis_10_Support_three-quarter.png"
+          "chassis_10_support/preview/Chassis_10_Support_front.png",
+          "chassis_10_support/preview/Chassis_10_Support_side.png",
+          "chassis_10_support/preview/Chassis_10_Support_rear.png",
+          "chassis_10_support/preview/Chassis_10_Support_three-quarter.png"
         ],
         "reload": {
           "ok": true,

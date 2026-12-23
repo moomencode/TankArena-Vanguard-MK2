@@ -1,0 +1,134 @@
+{
+  "id": 10,
+  "name": "Support Chassis",
+  "node": "Chassis_10_Support",
+  "stations": [
+    {
+      "z": -2.5,
+      "yb": 0.78,
+      "yt": 1.5,
+      "xb": 1,
+      "xs": 1.14,
+      "xt": 1.06
+    },
+    {
+      "z": -2.2,
+      "yb": 0.7,
+      "yt": 1.82,
+      "xb": 1.06,
+      "xs": 1.22,
+      "xt": 1.17
+    },
+    {
+      "z": -1.85,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 1.45,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 2.05,
+      "yb": 0.7,
+      "yt": 1.52,
+      "xb": 1.04,
+      "xs": 1.18,
+      "xt": 1.06
+    },
+    {
+      "z": 2.44,
+      "yb": 0.76,
+      "yt": 1.04,
+      "xb": 0.94,
+      "xs": 1.04,
+      "xt": 0.9
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#5d6540",
+      "m": 0.12,
+      "r": 0.8
+    },
+    "armor": {
+      "c": "#4c5535",
+      "m": 0.13,
+      "r": 0.75
+    },
+    "armorLight": {
+      "c": "#6c7548",
+      "m": 0.09999999999999999,
+      "r": 0.78
+    },
+    "accent": {
+      "c": "#b0976a",
+      "m": 0.07999999999999999,
+      "r": 0.8500000000000001
+    },
+    "mark": {
+      "c": "#c2ab7e",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#23291f",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Three lockers per side on wide fenders (lids, handles, latches)",
+    "Rear cargo deck with three crates, rails and a rear locker pair",
+    "Front guard frame (stanchions + bar)",
+    "Reinforced belt and rear utility plate",
+    "No weapons"
+  ],
+  "colorScheme": "Olive green and desert tan",
+  "finish": "Matte olive (rough 0.8) with tan stowage (rough 0.86)",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

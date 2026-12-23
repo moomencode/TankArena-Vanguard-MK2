@@ -1,0 +1,112 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Texture2D" path="res://asset_library/textures/02_BUILDINGS/Ruined/Building_Ruined_004.png" id="1_tex"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(18, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(90, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(126, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(144, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(162, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(171, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(180, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(189, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(198, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(198, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_11"]
+size = Vector2(108, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(81, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13"]
+size = Vector2(36, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_14"]
+size = Vector2(18, 9)
+
+[node name="Building_Ruined_004" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+position = Vector2(-109, -149)
+texture_filter = 1
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape_1" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -144.5)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Shape_2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -135.5)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Shape_3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -126.5)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Shape_4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -117.5)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Shape_5" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -108.5)
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Shape_6" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(3.5, -99.5)
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Shape_7" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -86)
+shape = SubResource("RectangleShape2D_7")
+
+[node name="Shape_8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(3.5, -72.5)
+shape = SubResource("RectangleShape2D_8")
+
+[node name="Shape_9" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(8, -54.5)
+shape = SubResource("RectangleShape2D_9")
+
+[node name="Shape_10" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-1, -32)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Shape_11" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-46, -18.5)
+shape = SubResource("RectangleShape2D_11")
+
+[node name="Shape_12" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(66.5, -18.5)
+shape = SubResource("RectangleShape2D_12")
+
+[node name="Shape_13" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-55, -9.5)
+shape = SubResource("RectangleShape2D_13")
+
+[node name="Shape_14" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-10, -9.5)
+shape = SubResource("RectangleShape2D_14")

@@ -1,0 +1,178 @@
+{
+ "chassis": [
+  {
+   "index": 1,
+   "id": "light",
+   "name": "Light Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_01_light/Chassis_01_Light.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_light.tscn",
+   "bytes": 2096632,
+   "sha256": "027a04b9c84fea5984bf03982e14d1937f42b0fda9b84ed70fed7a930bf74f99",
+   "triangles": 36324,
+   "bounds_m": [
+    4.135,
+    1.921,
+    5.04
+   ]
+  },
+  {
+   "index": 2,
+   "id": "medium",
+   "name": "Medium Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_02_medium/Chassis_02_Medium.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_medium.tscn",
+   "bytes": 2127960,
+   "sha256": "cf0b739e708b16e580d9cd1a8e3dbfdb60da7508ba7c23e6952eec591d363b8e",
+   "triangles": 36596,
+   "bounds_m": [
+    4.135,
+    2.071,
+    5.216
+   ]
+  },
+  {
+   "index": 3,
+   "id": "heavy",
+   "name": "Heavy Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_03_heavy/Chassis_03_Heavy.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_heavy.tscn",
+   "bytes": 2163504,
+   "sha256": "d4a15a99065692968c21aa206c002752645bb45d7634acfceda68be08d1fc1a9",
+   "triangles": 36996,
+   "bounds_m": [
+    4.3,
+    1.926,
+    5.563
+   ]
+  },
+  {
+   "index": 4,
+   "id": "assault",
+   "name": "Assault Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_04_assault/Chassis_04_Assault.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_assault.tscn",
+   "bytes": 2090804,
+   "sha256": "6313a0c359c02a5f17beaa48eac42982523d37865f2bf7fa3dca04ccaabc18e1",
+   "triangles": 36208,
+   "bounds_m": [
+    4.135,
+    1.921,
+    5.231
+   ]
+  },
+  {
+   "index": 5,
+   "id": "defender",
+   "name": "Defender Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_05_defender/Chassis_05_Defender.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_defender.tscn",
+   "bytes": 2211468,
+   "sha256": "adacf3accc05d67dc68c5687e8249da9a08c575df701a219d9f8e36f28ca7f5c",
+   "triangles": 37492,
+   "bounds_m": [
+    4.32,
+    2.001,
+    5.266
+   ]
+  },
+  {
+   "index": 6,
+   "id": "mobile",
+   "name": "Mobile Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_06_mobile/Chassis_06_Mobile.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_mobile.tscn",
+   "bytes": 2057040,
+   "sha256": "9558c98c8c21b96ffad8406c19f0aaa1a0164696cb1a16e05c74ef84f84c9355",
+   "triangles": 35900,
+   "bounds_m": [
+    4.135,
+    1.921,
+    5.16
+   ]
+  },
+  {
+   "index": 7,
+   "id": "artillery_style",
+   "name": "Artillery-Style Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_07_artillery_style/Chassis_07_Artillery_Style.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_artillery_style.tscn",
+   "bytes": 2148660,
+   "sha256": "5e18ac6d7dd3814dd3975dac8c06b4c0eeaa0648abd552174cfee8b9f3e75ead",
+   "triangles": 36796,
+   "bounds_m": [
+    4.135,
+    2.181,
+    5.186
+   ]
+  },
+  {
+   "index": 8,
+   "id": "amphibious",
+   "name": "Amphibious-Inspired Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_08_amphibious/Chassis_08_Amphibious.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_amphibious.tscn",
+   "bytes": 2015380,
+   "sha256": "ac3cd87f31a6ce5fb75923dcbd1ddab771a9b4bbda5ead75d1945897c1f5d56b",
+   "triangles": 35492,
+   "bounds_m": [
+    4.135,
+    1.921,
+    5.148
+   ]
+  },
+  {
+   "index": 9,
+   "id": "stealth",
+   "name": "Stealth Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_09_stealth/Chassis_09_Stealth.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_stealth.tscn",
+   "bytes": 2007744,
+   "sha256": "44af48c363602ce358566db7a5cd99ad0875344ac6694c351569253db83917ec",
+   "triangles": 35392,
+   "bounds_m": [
+    4.135,
+    1.921,
+    5.04
+   ]
+  },
+  {
+   "index": 10,
+   "id": "support",
+   "name": "Support Chassis",
+   "res_glb": "res://assets/enemies/chassis/chassis_10_support/Chassis_10_Support.glb",
+   "res_scene": "res://scenes/enemies/chassis/enemy_support.tscn",
+   "bytes": 2202312,
+   "sha256": "b78685e0c3869286e49633b1855037646dbf679a799d0bd15c33d2fc013aadcf",
+   "triangles": 37360,
+   "bounds_m": [
+    4.16,
+    2.196,
+    5.49
+   ]
+  }
+ ],
+ "temporary_turret": {
+  "res_glb": "res://assets/enemies/turrets/temporary/temporary_enemy_turret.glb",
+  "res_scene": "res://assets/enemies/turrets/temporary/temporary_enemy_turret.tscn",
+  "bytes": 524208,
+  "sha256": "dc270eece2083ab119060c199293fd73a42f96b34a0395b176e81669a3401a1f"
+ },
+ "player_tank": {
+  "res_glb": "res://assets/player_tank/tank-arena-vanguard-mk2.glb",
+  "bytes": 1279976,
+  "sha256": "69de2aff723f8e7648303562a1330420723639868fe9c2001cf30ac1abd36e02"
+ },
+ "enemy_scenes": [
+  "res://scenes/enemies/chassis/enemy_light.tscn",
+  "res://scenes/enemies/chassis/enemy_medium.tscn",
+  "res://scenes/enemies/chassis/enemy_heavy.tscn",
+  "res://scenes/enemies/chassis/enemy_assault.tscn",
+  "res://scenes/enemies/chassis/enemy_defender.tscn",
+  "res://scenes/enemies/chassis/enemy_mobile.tscn",
+  "res://scenes/enemies/chassis/enemy_artillery_style.tscn",
+  "res://scenes/enemies/chassis/enemy_amphibious.tscn",
+  "res://scenes/enemies/chassis/enemy_stealth.tscn",
+  "res://scenes/enemies/chassis/enemy_support.tscn"
+ ],
+ "test_scene": "res://scenes/tests/Enemy_Chassis_Integration_Test.tscn"
+}

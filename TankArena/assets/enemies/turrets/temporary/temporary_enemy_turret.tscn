@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/enemies/turrets/temporary/temporary_enemy_turret.glb" id="1_glb"]
+
+[node name="Temporary_Enemy_Turret" type="Node3D"]
+
+[node name="Enemy_Turret_Pivot" type="Node3D" parent="."]
+
+[node name="Turret_Model" parent="Enemy_Turret_Pivot" instance=ExtResource("1_glb")]

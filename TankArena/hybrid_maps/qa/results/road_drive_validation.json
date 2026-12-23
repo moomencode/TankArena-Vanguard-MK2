@@ -1,0 +1,37 @@
+{
+ "T10_drive_northeast_entry_north": {
+  "samples": 197,
+  "samples_with_center_margin_below_r18": 4,
+  "min_road_halfwidth_px_under_tank_center": 16.8
+ },
+ "T11_drive_southwest_branch_south": {
+  "samples": 187,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 24.2
+ },
+ "T12_drive_west_exit_west": {
+  "samples": 62,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 21.0
+ },
+ "T6_drive_main_road_east": {
+  "samples": 623,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 19.6
+ },
+ "T7_drive_main_road_west": {
+  "samples": 625,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 23.2
+ },
+ "T8_drive_northwest_entry_north": {
+  "samples": 164,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 21.0
+ },
+ "T9_drive_northwest_entry_south": {
+  "samples": 164,
+  "samples_with_center_margin_below_r18": 0,
+  "min_road_halfwidth_px_under_tank_center": 21.0
+ }
+}

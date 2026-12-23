@@ -1,0 +1,149 @@
+{
+  "id": 9,
+  "name": "Stealth Chassis",
+  "node": "Chassis_09_Stealth",
+  "stations": [
+    {
+      "z": -2.45,
+      "yb": 0.84,
+      "yt": 1.2,
+      "xb": 0.86,
+      "xs": 0.98,
+      "xt": 0.8,
+      "ys2": 1
+    },
+    {
+      "z": -2.15,
+      "yb": 0.74,
+      "yt": 1.52,
+      "xb": 0.98,
+      "xs": 1.16,
+      "xt": 0.95,
+      "ys2": 1.2
+    },
+    {
+      "z": -1.15,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.15,
+      "ys2": 1.32
+    },
+    {
+      "z": 1.15,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.15,
+      "ys2": 1.32
+    },
+    {
+      "z": 1.75,
+      "yb": 0.68,
+      "yt": 1.56,
+      "xb": 1.02,
+      "xs": 1.2,
+      "xt": 0.9,
+      "ys2": 1.2
+    },
+    {
+      "z": 2.2,
+      "yb": 0.74,
+      "yt": 1.1,
+      "xb": 0.7,
+      "xs": 0.84,
+      "xt": 0.52,
+      "ys2": 0.9
+    },
+    {
+      "z": 2.45,
+      "yb": 0.84,
+      "yt": 0.95,
+      "xb": 0.34,
+      "xs": 0.4,
+      "xt": 0.28,
+      "ys2": 0.9
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#2b2d30",
+      "m": 0.08,
+      "r": 0.95
+    },
+    "armor": {
+      "c": "#34363a",
+      "m": 0.09,
+      "r": 0.8999999999999999
+    },
+    "armorLight": {
+      "c": "#3e4146",
+      "m": 0.06,
+      "r": 0.9299999999999999
+    },
+    "accent": {
+      "c": "#4a4d50",
+      "m": 0.04,
+      "r": 1
+    },
+    "mark": {
+      "c": "#5a5d60",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#17191b",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#2b2f30",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#0f1415",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Steep faceted upper hull sides (edge break at y 1.32 m)",
+    "Needle-nose plan taper to ±0.28 m",
+    "Flush facet plates, no bolts, tow rings or grilles",
+    "Hexagonal thin sponsons",
+    "Slit lamps"
+  ],
+  "colorScheme": "Matte charcoal and dark military gray",
+  "finish": "Ultra-matte charcoal (rough 0.95, metal 0.08), no bright trim",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

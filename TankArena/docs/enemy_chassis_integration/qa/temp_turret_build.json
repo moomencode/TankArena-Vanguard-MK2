@@ -1,0 +1,20 @@
+{
+ "source": "D:\\TANK_ARENA_\\TankArena\\assets\\player_tank\\tank-arena-vanguard-mk2.glb",
+ "source_sha256": "69de2aff723f8e7648303562a1330420723639868fe9c2001cf30ac1abd36e02",
+ "output": "D:\\TANK_ARENA_\\TankArena\\assets\\enemies\\turrets\\temporary\\temporary_enemy_turret.glb",
+ "output_sha256": "dc270eece2083ab119060c199293fd73a42f96b34a0395b176e81669a3401a1f",
+ "output_bytes": 524208,
+ "nodes": 75,
+ "meshes": 49,
+ "materials": 10,
+ "accessors": 159,
+ "bufferViews": 159,
+ "triangles": 6877,
+ "root_node": "Turret",
+ "cannon_pivot_node": "Enemy_Cannon_Pivot",
+ "cannon_pivot_renamed_from": "Cannon_Pivot",
+ "unnamed_nodes_renamed": {
+  "turret": 17,
+  "cannon": 2
+ }
+}

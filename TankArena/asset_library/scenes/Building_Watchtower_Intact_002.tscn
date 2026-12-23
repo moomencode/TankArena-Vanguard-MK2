@@ -1,0 +1,84 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Texture2D" path="res://asset_library/textures/02_BUILDINGS/Intact/Building_Watchtower_Intact_002.png" id="1_tex"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(52, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(208, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(208, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(260, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(260, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(260, 78)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(286, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(338, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(312, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(364, 78)
+
+[node name="Building_Watchtower_Intact_002" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_tex")
+centered = false
+position = Vector2(-205.5, -448)
+texture_filter = 1
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Shape_1" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -435)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Shape_2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -409)
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Shape_3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -214)
+shape = SubResource("RectangleShape2D_3")
+
+[node name="Shape_4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -370)
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Shape_5" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -266)
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Shape_6" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -149)
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Shape_7" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(15.5, -331)
+shape = SubResource("RectangleShape2D_7")
+
+[node name="Shape_8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(15.5, -305)
+shape = SubResource("RectangleShape2D_8")
+
+[node name="Shape_9" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -97)
+shape = SubResource("RectangleShape2D_9")
+
+[node name="Shape_10" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -45)
+shape = SubResource("RectangleShape2D_10")

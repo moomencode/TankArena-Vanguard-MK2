@@ -1,0 +1,60 @@
+{
+  "id": 99,
+  "name_ar": "خريطة اختبار سلسلة الأدوات",
+  "name_en": "Map Toolchain Test",
+  "biome": "forest",
+  "objective": "waves",
+  "reward": 100,
+  "enemy_hp_mult": 1.0,
+  "enemy_damage_mult": 1.0,
+  "tutorial": [
+    "hint_move",
+    "hint_aim",
+    "hint_fire",
+    "hint_crates",
+    "hint_clear"
+  ],
+  "grid": [
+    "########################",
+    "#................WW....#",
+    "#.....T..........WWSSC.#",
+    "#..CC.....T......WWSSB.#",
+    "#.........CC.R.B.WW.~..#",
+    "#T........R......WW.~T.#",
+    "#.........e......WW.~T.#",
+    "#~P~~~~~~~~~~~~~~KK~~~~#",
+    "#................WW....#",
+    "#............B...WW....#",
+    "#.......DDDD.....WW..SS#",
+    "#.R.....RDDB....TWW..SS#",
+    "#...B.......e.TT.WWC.R.#",
+    "#................WW....#",
+    "########################"
+  ],
+  "waves": [
+    {
+      "enemies": [
+        {
+          "type": "normal",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "enemies": [
+        {
+          "type": "fast",
+          "count": 1
+        },
+        {
+          "type": "heavy",
+          "count": 1
+        },
+        {
+          "type": "ranged",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

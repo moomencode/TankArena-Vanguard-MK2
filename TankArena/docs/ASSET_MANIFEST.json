@@ -1,0 +1,4148 @@
+{
+ "schema": 2,
+ "note": "quality_status: integrated_v2 = owner v2 pack (integrated 2026-12-18), placeholder = still provisional, approved = third-party licensed asset.",
+ "assets": [
+  {
+   "asset_id": "music_battle",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/music_battle.wav",
+   "category": "audio_music",
+   "native_size": [
+    7.272199546485261,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 7.272,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "music_boss",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/music_boss.wav",
+   "category": "audio_music",
+   "native_size": [
+    6.4,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 6.4,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "music_menu",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/music_menu.wav",
+   "category": "audio_music",
+   "native_size": [
+    9.6,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 9.6,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_click",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_click.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.049977324263038546,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.05,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_enemy_shoot",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_enemy_shoot.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.1,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.1,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_engine",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_engine.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.8,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.8,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_explosion",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_explosion.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.44997732426303855,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.45,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_hit",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_hit.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.06997732426303854,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.07,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_hurt",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_hurt.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.14,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.14,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_lose",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_lose.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.76,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.76,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_pickup",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_pickup.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.16997732426303855,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.17,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_shoot",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_shoot.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.08997732426303855,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.09,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_shoot_heavy",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_shoot_heavy.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.18,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.18,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_shoot_rapid",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_shoot_rapid.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.049977324263038546,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.05,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_small_explosion",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_small_explosion.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.22,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.22,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "sfx_win",
+   "source_file": "tools/make_audio.py (procedural synth)",
+   "source_region": "n/a",
+   "output_file": "assets/audio/sfx_win.wav",
+   "category": "audio_sfx",
+   "native_size": [
+    0.4899773242630385,
+    22050
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.49,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Original synthesized audio for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL audio. Replace with licensed files at the same path."
+  },
+  {
+   "asset_id": "Tajawal-Bold",
+   "source_file": "https://github.com/google/fonts/tree/main/ofl/tajawal",
+   "source_region": "n/a",
+   "output_file": "assets/fonts/Tajawal-Bold.ttf",
+   "category": "font",
+   "native_size": [
+    0,
+    0
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Tajawal font by Boutros Fonts - SIL Open Font License 1.1 (see assets/fonts/OFL.txt)",
+   "quality_status": "approved",
+   "notes": "Arabic + Latin UI font."
+  },
+  {
+   "asset_id": "Tajawal-Regular",
+   "source_file": "https://github.com/google/fonts/tree/main/ofl/tajawal",
+   "source_region": "n/a",
+   "output_file": "assets/fonts/Tajawal-Regular.ttf",
+   "category": "font",
+   "native_size": [
+    0,
+    0
+   ],
+   "pivot": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0,
+   "has_alpha": false,
+   "collision_type": "none",
+   "license_or_origin": "Tajawal font by Boutros Fonts - SIL Open Font License 1.1 (see assets/fonts/OFL.txt)",
+   "quality_status": "approved",
+   "notes": "Arabic + Latin UI font."
+  },
+  {
+   "asset_id": "building_barracks",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/buildings_256px/building_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/buildings/building_barracks.png",
+   "category": "building_obstacle",
+   "native_size": [
+    96,
+    96
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_92x84",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (92, 92) on 96x96 canvas, stray fragments removed: 5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "building_hq",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/buildings_256px/building_001.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/buildings/building_hq.png",
+   "category": "building_obstacle",
+   "native_size": [
+    96,
+    96
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_92x84",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (92, 92) on 96x96 canvas, stray fragments removed: 8. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "watchtower",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/buildings_256px/building_003.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/buildings/watchtower.png",
+   "category": "building_obstacle",
+   "native_size": [
+    80,
+    110
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_92x84",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (72, 104) on 80x110 canvas, stray fragments removed: 12. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "bush_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_01.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    32
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bush_02",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_02.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    32
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bush_03",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_03.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    32
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bush_a",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_a.png",
+   "category": "misc",
+   "native_size": [
+    30,
+    26
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bush_b",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_b.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bush_c",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/bush_c.png",
+   "category": "misc",
+   "native_size": [
+    26,
+    22
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "grass_tuft_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/grass_tuft_01.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    32
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "pebbles_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/pebbles_01.png",
+   "category": "misc",
+   "native_size": [
+    32,
+    32
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "pebbles_a",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/pebbles_a.png",
+   "category": "misc",
+   "native_size": [
+    24,
+    18
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "pebbles_b",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/pebbles_b.png",
+   "category": "misc",
+   "native_size": [
+    24,
+    18
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tuft_a",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/decor/tuft_a.png",
+   "category": "misc",
+   "native_size": [
+    22,
+    16
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "crater_0",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/crater_0.png",
+   "category": "misc",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "crater_1",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/crater_1.png",
+   "category": "misc",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "crater_2",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/crater_2.png",
+   "category": "misc",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "explosion_0",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_003.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_0.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 4, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_1",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_1.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 1, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_2",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_2.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 0, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_3",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_006.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_3.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 0, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_4",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_4.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 0, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_5",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/effects_128px/effect_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_5.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (62, 62) on 64x64 canvas, stray fragments removed: 0, explosion sequence assembled: burst 0-3 + smoke 4-5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "explosion_6",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_6.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "explosion_7",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_7.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "explosion_8",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_8.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "explosion_9",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/explosion_9.png",
+   "category": "effect_explosion",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.06,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "glow",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/glow.png",
+   "category": "misc",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "muzzle_0",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/muzzle_0.png",
+   "category": "effect_muzzle",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.03,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "muzzle_1",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/muzzle_1.png",
+   "category": "effect_muzzle",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.03,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "muzzle_2",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/muzzle_2.png",
+   "category": "effect_muzzle",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.03,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "muzzle_3",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/muzzle_3.png",
+   "category": "effect_muzzle",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.03,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "shadow_soft",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/effects/shadow_soft.png",
+   "category": "misc",
+   "native_size": [
+    72,
+    36
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "rock_big",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/nature_props_128px/nature_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/environment/rocks/rock_big.png",
+   "category": "rock_obstacle",
+   "native_size": [
+    54,
+    42
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r17",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (52, 40) on 54x42 canvas, stray fragments removed: 2. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "rock_small",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/nature_props_128px/nature_014.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/environment/rocks/rock_small.png",
+   "category": "rock_obstacle",
+   "native_size": [
+    34,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r17",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (32, 26) on 34x28 canvas, stray fragments removed: 4. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tree_forest",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/nature_props_128px/nature_003.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/environment/trees/tree_forest.png",
+   "category": "tree_obstacle",
+   "native_size": [
+    56,
+    70
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r15",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (54, 68) on 56x70 canvas, stray fragments removed: 4, kept detached canopy clump (103px). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tree_pine",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/nature_props_128px/nature_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/environment/trees/tree_pine.png",
+   "category": "tree_obstacle",
+   "native_size": [
+    48,
+    62
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r15",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (46, 60) on 48x62 canvas, stray fragments removed: 6. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_ammo",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_ammo.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_boost",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_013.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_boost.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_coin",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_coin.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_gem",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_010.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_gem.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 5. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_health",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_health.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "pickup_shield",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/pickups/pickup_shield.png",
+   "category": "pickup",
+   "native_size": [
+    30,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r20",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (28, 28) on 30x30 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "shell_boss",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/projectiles_128px/projectile_012.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/projectiles/shell_boss.png",
+   "category": "projectile",
+   "native_size": [
+    22,
+    22
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r5",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: stray fragments removed: 2, rotated 0.0 deg CCW to face UP (radial burst (orientation-neutral)), nearest fit on 22x22 canvas. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "shell_enemy",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/projectiles_128px/projectile_011.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/projectiles/shell_enemy.png",
+   "category": "projectile",
+   "native_size": [
+    14,
+    22
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r5",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: stray fragments removed: 0, rotated 16.7 deg CCW to face UP (blue rocket, diagonal -> PCA aligned), nearest fit on 14x22 canvas. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "shell_heavy",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/projectiles_128px/projectile_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/projectiles/shell_heavy.png",
+   "category": "projectile",
+   "native_size": [
+    18,
+    30
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r5",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: stray fragments removed: 2, rotated 90.0 deg CCW to face UP (large fireball, horizontal), nearest fit on 18x30 canvas. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "shell_player",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/projectiles_128px/projectile_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/projectiles/shell_player.png",
+   "category": "projectile",
+   "native_size": [
+    14,
+    24
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r5",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: stray fragments removed: 0, rotated 90.0 deg CCW to face UP (fireball, horizontal), nearest fit on 14x24 canvas. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "shell_rapid",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/projectiles_128px/projectile_013.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/projectiles/shell_rapid.png",
+   "category": "projectile",
+   "native_size": [
+    12,
+    22
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "area_circle_r5",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: stray fragments removed: 1, rotated 90.0 deg CCW to face UP (blue plasma, horizontal), nearest fit on 12x22 canvas. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "base_gate",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/base_gate.png",
+   "category": "misc",
+   "native_size": [
+    160,
+    120
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bridge_full",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/bridge_full.png",
+   "category": "misc",
+   "native_size": [
+    144,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bridge_post",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/bridge_post.png",
+   "category": "misc",
+   "native_size": [
+    24,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "bridge_tile",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/bridge_tile.png",
+   "category": "misc",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "flag_red",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/flag_red.png",
+   "category": "misc",
+   "native_size": [
+    48,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "hazard_stripe",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/hazard_stripe.png",
+   "category": "misc",
+   "native_size": [
+    96,
+    12
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "rock_cluster",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/rock_cluster.png",
+   "category": "misc",
+   "native_size": [
+    56,
+    44
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tree_big",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/tree_big.png",
+   "category": "misc",
+   "native_size": [
+    72,
+    84
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tree_big_shadow",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/tree_big_shadow.png",
+   "category": "misc",
+   "native_size": [
+    80,
+    36
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "barrel_blue",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/crates_barrels_128px/prop_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/barrels/barrel_blue.png",
+   "category": "destructible_barrel",
+   "native_size": [
+    36,
+    46
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_30x38",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (34, 44) on 36x46 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "barrel_red",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/crates_barrels_128px/prop_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/barrels/barrel_red.png",
+   "category": "destructible_barrel",
+   "native_size": [
+    36,
+    46
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_30x38",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (34, 44) on 36x46 canvas, stray fragments removed: 3. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "crate_metal",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/crates_barrels_128px/prop_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/crates/crate_metal.png",
+   "category": "destructible_crate",
+   "native_size": [
+    44,
+    44
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_40x40",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (42, 42) on 44x44 canvas, stray fragments removed: 3. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "crate_wood",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/crates_barrels_128px/prop_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/props/crates/crate_wood.png",
+   "category": "destructible_crate",
+   "native_size": [
+    44,
+    44
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "rect_40x40",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (42, 42) on 44x44 canvas, stray fragments removed: 1. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_016.png + turret tank_turret_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_boss_titan.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_013.png + turret tank_turret_017.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_boss_warlord.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_014.png + turret tank_turret_025.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_fast.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_017.png + turret tank_turret_033.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_heavy.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_016.png + turret tank_turret_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_normal.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_018.png + turret tank_turret_041.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/enemies/tank_ranged.png",
+   "category": "enemy_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r16_30",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_021.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_titan_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_016.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_titan_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_002.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_titan_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_titan_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_022.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_warlord_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_013.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_warlord_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_003.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_warlord_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_boss_warlord_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_023.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_fast_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_014.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_fast_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_fast_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_010.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_fast_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_019.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_heavy_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_017.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_heavy_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_heavy_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_011.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_heavy_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_021.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_normal_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_016.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_normal_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_002.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_normal_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_normal_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_020.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_player_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_015.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_player_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_001.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_player_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_player_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_024.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_ranged_E.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=E, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_018.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_ranged_N.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=N, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_006.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_ranged_S.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=S, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_hulls_192px/tank_hull_012.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/hulls/tank_ranged_W.png",
+   "category": "tank_hull_view",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: top-down hull, dir=W, 192->48 nearest (x0.25), canvas 48x48. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player",
+   "source_file": "Tank_Arena_Assets_v2.zip :: hull tank_hull_015.png + turret tank_turret_001.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/player/tank_player.png",
+   "category": "player_tank",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "top-down, faces UP (north) at rotation 0",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "circle_r18",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: composite facing UP, canvas 48x48 (legacy key / menu icon). Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_012.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 352.3 deg screen), pivot=(67.21,95.24)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 269.9 deg screen), pivot=(95.0,119.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_010.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 315.5 deg screen), pivot=(85.07,110.56)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_011.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 219.8 deg screen), pivot=(113.32,111.6)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_016.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 89.9 deg screen), pivot=(95.49,67.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_013.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 32.8 deg screen), pivot=(76.12,84.96)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_014.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 145.3 deg screen), pivot=(115.99,82.93)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_titan_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_015.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_titan_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 184.8 deg screen), pivot=(121.65,94.84)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_020.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 356.0 deg screen), pivot=(69.41,95.08)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_017.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 269.9 deg screen), pivot=(95.0,119.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_018.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 316.8 deg screen), pivot=(82.93,111.34)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_019.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 218.4 deg screen), pivot=(114.96,109.59)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_024.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 91.1 deg screen), pivot=(95.54,71.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_021.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 33.1 deg screen), pivot=(74.38,83.95)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_022.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 143.4 deg screen), pivot=(115.01,81.52)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_boss_warlord_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_023.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_boss_warlord_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 183.1 deg screen), pivot=(117.56,95.0)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_031.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 353.9 deg screen), pivot=(69.34,95.41)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_025.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 270.5 deg screen), pivot=(94.84,119.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_026.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 315.8 deg screen), pivot=(84.32,112.69)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_027.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 215.9 deg screen), pivot=(112.98,108.88)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_029.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 90.4 deg screen), pivot=(95.01,67.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_028.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 34.1 deg screen), pivot=(70.89,81.91)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_030.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 143.8 deg screen), pivot=(118.94,80.12)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_fast_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_032.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_fast_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 182.8 deg screen), pivot=(121.53,95.48)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_039.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 353.1 deg screen), pivot=(69.44,96.57)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_033.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 263.7 deg screen), pivot=(95.41,119.66)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_034.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 320.2 deg screen), pivot=(89.44,106.97)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_035.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 219.3 deg screen), pivot=(112.03,113.2)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_037.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 90.8 deg screen), pivot=(95.87,65.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_036.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 35.0 deg screen), pivot=(76.61,84.12)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_038.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 145.4 deg screen), pivot=(117.64,81.8)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_heavy_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_040.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_heavy_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 185.9 deg screen), pivot=(121.7,94.87)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_012.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 352.3 deg screen), pivot=(67.21,95.24)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_009.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 269.9 deg screen), pivot=(95.0,119.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_010.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 315.5 deg screen), pivot=(85.07,110.56)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_011.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 219.8 deg screen), pivot=(113.32,111.6)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_016.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 89.9 deg screen), pivot=(95.49,67.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_013.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 32.8 deg screen), pivot=(76.12,84.96)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_014.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 145.3 deg screen), pivot=(115.99,82.93)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_normal_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_015.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_normal_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 184.8 deg screen), pivot=(121.65,94.84)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 352.4 deg screen), pivot=(67.22,95.24)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_001.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 270.2 deg screen), pivot=(95.52,115.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_002.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 318.0 deg screen), pivot=(84.76,110.47)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_003.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 218.6 deg screen), pivot=(112.09,109.98)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 90.5 deg screen), pivot=(95.77,71.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 32.6 deg screen), pivot=(76.05,85.07)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_006.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 144.1 deg screen), pivot=(114.14,83.73)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_player_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_player_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 183.9 deg screen), pivot=(121.56,95.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_E",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_044.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_E.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=E (barrel 354.1 deg screen), pivot=(71.37,95.46)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_N",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_041.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_N.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=N (barrel 269.6 deg screen), pivot=(95.49,117.5)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_NE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_042.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_NE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NE (barrel 319.6 deg screen), pivot=(82.79,111.42)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_NW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_043.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_NW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=NW (barrel 218.6 deg screen), pivot=(104.43,106.75)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_S",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_046.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_S.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=S (barrel 85.8 deg screen), pivot=(95.5,73.44)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_SE",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_045.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_SE.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SE (barrel 29.6 deg screen), pivot=(73.28,86.02)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_SW",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_047.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_SW.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=SW (barrel 150.3 deg screen), pivot=(118.03,86.56)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "tank_ranged_W",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/tank_turrets_192px/tank_turret_048.png",
+   "source_region": "n/a",
+   "output_file": "assets/sprites/tanks/turrets/tank_ranged_W.png",
+   "category": "tank_turret_view",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: turret dir=W (barrel 184.4 deg screen), pivot=(117.62,94.82)/192 -> (40,40) in 80x80, x0.25 nearest. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "cliff_autotile_sheet",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/cliff_autotile_sheet.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    192,
+    192
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "cliff_rock",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/cliff_rock.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "dirt_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/dirt_01.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "dirt_02",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/dirt_02.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "dirt_03",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/dirt_03.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "dirt_04",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/dirt_04.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "dirt_over_grass_sheet",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/dirt_over_grass_sheet.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    192,
+    192
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "grass_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/grass_01.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "grass_02",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/grass_02.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "grass_03",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/grass_03.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "grass_04",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/grass_04.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "terrain_atlas",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/terrain_atlas.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    192,
+    384
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_01",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_01.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_02",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_02.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_E",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_E.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_N",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_N.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_NE",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_NE.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_NW",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_NW.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_S",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_S.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_SE",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_SE.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_SW",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_SW.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_W",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_W.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    48,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "water_bank_sheet",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/terrain/water_bank_sheet.png",
+   "category": "terrain_tileset",
+   "native_size": [
+    192,
+    192
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 12,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "walls_atlas",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/tilesets/walls/walls_atlas.png",
+   "category": "wall_tiles",
+   "native_size": [
+    96,
+    48
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 2,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "static_rect_48",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "btn_fire",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/btn_fire.png",
+   "category": "ui_icon",
+   "native_size": [
+    128,
+    128
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "btn_weapon",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/btn_weapon.png",
+   "category": "ui_icon",
+   "native_size": [
+    80,
+    80
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "crosshair",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/crosshair.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "icon_ammo",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_007.png",
+   "source_region": "n/a",
+   "output_file": "assets/ui/icon_ammo.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (20, 20) on 22x22 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "icon_coin",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_004.png",
+   "source_region": "n/a",
+   "output_file": "assets/ui/icon_coin.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (20, 20) on 22x22 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "icon_health",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_008.png",
+   "source_region": "n/a",
+   "output_file": "assets/ui/icon_health.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (20, 20) on 22x22 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "icon_pause",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/icon_pause.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "icon_shield",
+   "source_file": "Tank_Arena_Assets_v2.zip :: sprites/pickups_128px/pickup_005.png",
+   "source_region": "n/a",
+   "output_file": "assets/ui/icon_shield.png",
+   "category": "ui_icon",
+   "native_size": [
+    64,
+    64
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Owner-supplied pack Tank_Arena_Assets_v2 (AI-generated; confirm generation-service terms before commercial release)",
+   "quality_status": "integrated_v2",
+   "notes": "Integrated from v2 pack: crop bbox + nearest fit (20, 20) on 22x22 canvas, stray fragments removed: 0. Source of truth: source_assets/v2_original/."
+  },
+  {
+   "asset_id": "joystick_base",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/joystick_base.png",
+   "category": "ui_icon",
+   "native_size": [
+    160,
+    160
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "joystick_knob",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/joystick_knob.png",
+   "category": "ui_icon",
+   "native_size": [
+    72,
+    72
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tool_crate",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/tool_crate.png",
+   "category": "ui_icon",
+   "native_size": [
+    28,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tool_medkit",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/tool_medkit.png",
+   "category": "ui_icon",
+   "native_size": [
+    28,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tool_rocket",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/tool_rocket.png",
+   "category": "ui_icon",
+   "native_size": [
+    28,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  },
+  {
+   "asset_id": "tool_wrench",
+   "source_file": "tools/make_placeholders.py (procedural placeholder)",
+   "source_region": "n/a",
+   "output_file": "assets/ui/tool_wrench.png",
+   "category": "ui_icon",
+   "native_size": [
+    28,
+    28
+   ],
+   "pivot": "center",
+   "orientation": "n/a",
+   "frame_count": 1,
+   "frame_duration": 0.0,
+   "has_alpha": true,
+   "collision_type": "none",
+   "license_or_origin": "Original placeholder - generated for this project (CC0)",
+   "quality_status": "placeholder",
+   "notes": "PROVISIONAL art. Replace with the owner's final transparent PNG at the same path (or edit scripts/core/asset_registry.gd)."
+  }
+ ]
+}

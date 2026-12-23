@@ -1,0 +1,309 @@
+{
+  "maps": [
+    {
+      "map_id": "Map_01",
+      "map_name": "Lake_Island",
+      "source_filename": "Map_01_Lake_Island.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_01/Collision/Map_01_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_01/Masks/obstacles_mask.png",
+        "water": "res://Map_Collision_Output/Map_01/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_01/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_01/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_01/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_01/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_01/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 184,
+      "polygon_count": 184,
+      "obstacle_polygons": 182,
+      "water_polygons": 2,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 10,
+      "test_failed": 8,
+      "known_manual_review_items": [
+        "Position (800, 500) classified as blocked but may be near water boundary",
+        "Position (400, 400) classified as blocked - needs visual review",
+        "All path tests fail - convex hulls may be too large, creating false barriers",
+        "Convex decomposition warnings in Godot for some polygons"
+      ]
+    },
+    {
+      "map_id": "Map_02",
+      "map_name": "Open_Meadow_Ruins",
+      "source_filename": "Map_02_Open_Meadow_Ruins.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_02/Collision/Map_02_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_02/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_02/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_02/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_02/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_02/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_02/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_02/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 123,
+      "polygon_count": 123,
+      "obstacle_polygons": 122,
+      "water_polygons": 1,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 6,
+      "test_failed": 12,
+      "known_manual_review_items": [
+        "Most free positions blocked by cliff convex hulls at map edges",
+        "All path tests fail - convex hulls too large",
+        "Need to refine collision polygons to use individual object shapes instead of cluster hulls"
+      ]
+    },
+    {
+      "map_id": "Map_03",
+      "map_name": "River_Gorge_Bridge",
+      "source_filename": "Map_03_River_Gorge_Bridge.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_03/Collision/Map_03_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_03/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_03/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_03/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_03/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_03/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_03/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_03/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 137,
+      "polygon_count": 137,
+      "obstacle_polygons": 132,
+      "water_polygons": 5,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 5,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "River with 5 water segments - bridge crossings need verification",
+        "Gorge cliffs at edges blocking most positions",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_04",
+      "map_name": "Impact_Crater_Field",
+      "source_filename": "Map_04_Impact_Crater_Field.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_04/Collision/Map_04_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_04/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_04/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_04/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_04/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_04/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_04/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_04/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 121,
+      "polygon_count": 121,
+      "obstacle_polygons": 120,
+      "water_polygons": 1,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 5,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "Crater field - crater boundaries need verification as traversable or blocked",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_05",
+      "map_name": "River_Twin_Bridges",
+      "source_filename": "Map_05_River_Twin_Bridges.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_05/Collision/Map_05_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_05/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_05/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_05/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_05/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_05/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_05/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_05/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 144,
+      "polygon_count": 144,
+      "obstacle_polygons": 140,
+      "water_polygons": 4,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 5,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "Twin bridges - bridge decks must remain traversable over water",
+        "4 water segments - bridge crossings need verification",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_06",
+      "map_name": "Open_Grassland_No_Props",
+      "source_filename": "Map_06_Open_Grassland_No_Props.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_06/Collision/Map_06_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_06/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_06/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_06/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_06/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_06/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_06/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_06/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 124,
+      "polygon_count": 124,
+      "obstacle_polygons": 124,
+      "water_polygons": 0,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 4,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "No water - grassland map",
+        "All positions except edges blocked - convex hulls too aggressive",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_07",
+      "map_name": "Forest_Stream_Bridge",
+      "source_filename": "Map_07_Forest_Stream_Bridge.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_07/Collision/Map_07_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_07/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_07/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_07/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_07/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_07/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_07/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_07/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 125,
+      "polygon_count": 125,
+      "obstacle_polygons": 121,
+      "water_polygons": 4,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 5,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "Forest stream with bridge - bridge crossing must remain traversable",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_08",
+      "map_name": "Ruined_Stone_Building",
+      "source_filename": "Map_08_Ruined_Stone_Building.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_08/Collision/Map_08_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_08/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_08/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_08/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_08/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_08/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_08/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_08/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 132,
+      "polygon_count": 132,
+      "obstacle_polygons": 132,
+      "water_polygons": 0,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 4,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "Ruined stone building - building walls must block, doorways must remain open",
+        "Building footprint collision may be too aggressive - need to preserve openings",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_09",
+      "map_name": "Multi_Crater_Battlefield",
+      "source_filename": "Map_09_Multi_Crater_Battlefield.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_09/Collision/Map_09_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_09/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_09/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_09/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_09/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_09/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_09/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_09/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 112,
+      "polygon_count": 112,
+      "obstacle_polygons": 112,
+      "water_polygons": 0,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 4,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "Multiple craters - crater boundaries need verification",
+        "All path tests fail"
+      ]
+    },
+    {
+      "map_id": "Map_10",
+      "map_name": "River_Crossing_Props",
+      "source_filename": "Map_10_River_Crossing_Props.png",
+      "source_dimensions": {"width": 1672, "height": 941},
+      "collision_scene_path": "res://Map_Collision_Output/Map_10/Collision/Map_10_Collision.tscn",
+      "collision_mask_paths": {
+        "obstacle": "res://Map_Collision_Output/Map_10/Masks/obstacle_mask.png",
+        "water": "res://Map_Collision_Output/Map_10/Masks/water_mask.png",
+        "trees": "res://Map_Collision_Output/Map_10/Masks/trees_mask.png",
+        "rocks": "res://Map_Collision_Output/Map_10/Masks/rocks_mask.png",
+        "walls": "res://Map_Collision_Output/Map_10/Masks/walls_mask.png",
+        "cliffs": "res://Map_Collision_Output/Map_10/Masks/cliffs_mask.png",
+        "traversable": "res://Map_Collision_Output/Map_10/Masks/traversable_mask.png"
+      },
+      "collision_object_count": 144,
+      "polygon_count": 144,
+      "obstacle_polygons": 142,
+      "water_polygons": 2,
+      "test_status": "PARTIAL",
+      "godot_validation_status": "TESTED",
+      "test_passed": 5,
+      "test_failed": 13,
+      "known_manual_review_items": [
+        "River crossing with props - bridge crossings need verification",
+        "Props as obstacles - need to verify they don't block legitimate paths",
+        "All path tests fail"
+      ]
+    }
+  ],
+  "summary": {
+    "total_maps": 10,
+    "maps_processed": 10,
+    "collision_scenes_generated": 10,
+    "maps_tested_in_godot": 10,
+    "maps_passed": 0,
+    "maps_partial": 10,
+    "maps_failed": 0,
+    "total_test_passed": 53,
+    "total_test_failed": 124,
+    "common_issues": [
+      "Convex hulls for obstacle clusters are too large, blocking legitimate paths",
+      "Edge cliff convex hulls cover interior free positions",
+      "Path tests consistently fail due to over-aggressive collision shapes",
+      "Need to refine collision polygons using individual object detection instead of cluster hulls"
+    ]
+  }
+}

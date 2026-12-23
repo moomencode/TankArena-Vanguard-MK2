@@ -1,0 +1,158 @@
+{
+  "id": 6,
+  "name": "Mobile Chassis",
+  "node": "Chassis_06_Mobile",
+  "stations": [
+    {
+      "z": -2.4,
+      "yb": 0.82,
+      "yt": 1.22,
+      "xb": 0.92,
+      "xs": 1.04,
+      "xt": 0.92
+    },
+    {
+      "z": -2.05,
+      "yb": 0.74,
+      "yt": 1.46,
+      "xb": 1,
+      "xs": 1.16,
+      "xt": 1.04
+    },
+    {
+      "z": -1.55,
+      "yb": 0.68,
+      "yt": 1.72,
+      "xb": 1.06,
+      "xs": 1.22,
+      "xt": 1.12
+    },
+    {
+      "z": -1.15,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.15
+    },
+    {
+      "z": 1.15,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.15
+    },
+    {
+      "z": 1.55,
+      "yb": 0.68,
+      "yt": 1.7,
+      "xb": 1.06,
+      "xs": 1.22,
+      "xt": 1.08
+    },
+    {
+      "z": 1.95,
+      "yb": 0.7,
+      "yt": 1.42,
+      "xb": 1,
+      "xs": 1.2,
+      "xt": 0.96
+    },
+    {
+      "z": 2.25,
+      "yb": 0.74,
+      "yt": 1.14,
+      "xb": 0.88,
+      "xs": 0.98,
+      "xt": 0.8
+    },
+    {
+      "z": 2.44,
+      "yb": 0.8,
+      "yt": 0.98,
+      "xb": 0.78,
+      "xs": 0.86,
+      "xt": 0.7
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#2f4a38",
+      "m": 0.2,
+      "r": 0.62
+    },
+    "armor": {
+      "c": "#3a3d40",
+      "m": 0.21000000000000002,
+      "r": 0.57
+    },
+    "armorLight": {
+      "c": "#4a4e52",
+      "m": 0.18000000000000002,
+      "r": 0.6
+    },
+    "accent": {
+      "c": "#2a2c2f",
+      "m": 0.16,
+      "r": 0.67
+    },
+    "mark": {
+      "c": "#8da07a",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#1b1f21",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Seven-station curved top line with the lowest front/rear in the family (0.98–1.22 m)",
+    "Narrow fender strakes (±1.5 m)",
+    "Graphite spine and side blades",
+    "Front splitter and rear lip",
+    "No bulky stowage"
+  ],
+  "colorScheme": "Dark green and graphite",
+  "finish": "Satin dark-green paint (rough 0.62), graphite panels",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

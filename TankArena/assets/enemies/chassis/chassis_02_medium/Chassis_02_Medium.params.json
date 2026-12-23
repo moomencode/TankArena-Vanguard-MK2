@@ -1,0 +1,134 @@
+{
+  "id": 2,
+  "name": "Medium Chassis",
+  "node": "Chassis_02_Medium",
+  "stations": [
+    {
+      "z": -2.52,
+      "yb": 0.76,
+      "yt": 1.34,
+      "xb": 0.98,
+      "xs": 1.12,
+      "xt": 1.04
+    },
+    {
+      "z": -2.24,
+      "yb": 0.7,
+      "yt": 1.76,
+      "xb": 1.05,
+      "xs": 1.22,
+      "xt": 1.16
+    },
+    {
+      "z": -1.92,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 1.56,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.18
+    },
+    {
+      "z": 2.12,
+      "yb": 0.7,
+      "yt": 1.45,
+      "xb": 1.02,
+      "xs": 1.16,
+      "xt": 1.04
+    },
+    {
+      "z": 2.46,
+      "yb": 0.76,
+      "yt": 0.98,
+      "xb": 0.92,
+      "xs": 1,
+      "xt": 0.88
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#4f5636",
+      "m": 0.12,
+      "r": 0.78
+    },
+    "armor": {
+      "c": "#5c6340",
+      "m": 0.13,
+      "r": 0.73
+    },
+    "armorLight": {
+      "c": "#6b7048",
+      "m": 0.09999999999999999,
+      "r": 0.76
+    },
+    "accent": {
+      "c": "#7a7452",
+      "m": 0.07999999999999999,
+      "r": 0.8300000000000001
+    },
+    "mark": {
+      "c": "#8a5a3a",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#252c27",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Rev02-like side profile (glacis 1.56→2.12 m)",
+    "Two-layer glacis appliqué",
+    "Five-panel belted side armor per side",
+    "Fender armor tiles and rear stowage boxes",
+    "Six-louvre engine deck"
+  ],
+  "colorScheme": "Classic olive-drab military finish",
+  "finish": "Matte olive-drab paint (rough 0.78)",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}

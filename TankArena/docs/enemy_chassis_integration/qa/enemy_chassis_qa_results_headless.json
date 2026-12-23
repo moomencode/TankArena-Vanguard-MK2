@@ -1,0 +1,1424 @@
+{
+  "color_signatures_unique": 10,
+  "display_driver": "headless",
+  "failed": 0,
+  "godot_version": "4.7.2-stable (official)",
+  "map": {
+    "biome": "forest",
+    "cell_m": 4.8,
+    "colliders": {
+      "barrel": 5,
+      "building": 2,
+      "crate": 6,
+      "ground": 1,
+      "rock": 5,
+      "tree": 7,
+      "wall_water_runs": 40
+    },
+    "cols": 24,
+    "level_id": 1,
+    "level_json": "res://resources/levels/level_01.json",
+    "map_size_m": [
+      115.199996948242,
+      72.0
+    ],
+    "props": {
+      "base_gate": 1,
+      "billboards": 26,
+      "wall_boxes": 74
+    },
+    "rows": 15,
+    "total_obstacle_shapes": 65,
+    "walkable_cells": 231
+  },
+  "map_level_json": "res://resources/levels/level_01.json",
+  "passed": 212,
+  "performance": {
+    "avg_physics_ms": 16.16,
+    "avg_process_ms": 0.19,
+    "display": "headless",
+    "draw_calls": 0,
+    "fps_avg": 352.9,
+    "nodes": 3805,
+    "primitives": 0,
+    "tanks_present": 11,
+    "video_mem_mb": 0.0,
+    "window": [
+      960,
+      960
+    ]
+  },
+  "results": [
+    {
+      "detail": "variants=10 enemies_in_scene=10 missing=[]",
+      "ok": true,
+      "test": "G01_ten_variants_files"
+    },
+    {
+      "detail": "light:ok medium:ok heavy:ok assault:ok defender:ok mobile:ok artillery_style:ok amphibious:ok stealth:ok support:ok",
+      "ok": true,
+      "test": "G02_chassis_glb_sha256_match_source"
+    },
+    {
+      "detail": "player=69de2aff723f8e76 temp_turret=dc270eece2083ab1",
+      "ok": true,
+      "test": "G03_player_and_temp_turret_sha256"
+    },
+    {
+      "detail": "meshes=63 tris=8026 hull=false tracks=false cannon_pivot=true turret_pivot_from_player=false",
+      "ok": true,
+      "test": "G04_temp_turret_is_independent_copy"
+    },
+    {
+      "detail": "main_scene=true legacy_player_2d=true legacy_enemy_2d=true",
+      "ok": true,
+      "test": "G05_production_scenes_untouched"
+    },
+    {
+      "detail": "level_id=1 grid=24x15 cell_m=4.80 size_m=(115.2, 72.0) props={ \"wall_boxes\": 74, \"billboards\": 26, \"base_gate\": 1 } colliders={ \"ground\": 1, \"tree\": 7, \"building\": 2, \"crate\": 6, \"barrel\": 5, \"rock\": 5, \"wall_water_runs\": 40 } astar=true",
+      "ok": true,
+      "test": "G06_existing_map_level01_in_3d"
+    },
+    {
+      "detail": "mesh_nodes=793 Tank_Root=true Turret_Pivot=true Cannon_Pivot=true pos=(7.2, 0.0, 36.0) on_floor=true",
+      "ok": true,
+      "test": "G07_original_player_tank_in_test_scene"
+    },
+    {
+      "detail": "node=Enemy_Light class=CharacterBody3D variant=light",
+      "ok": true,
+      "test": "V01_light_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_light.tscn",
+      "ok": true,
+      "test": "V01_light_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_01_Light mesh_nodes=148 triangles=36324 expected=36324",
+      "ok": true,
+      "test": "V01_light_03_chassis_glb"
+    },
+    {
+      "detail": "materials=11 names=[\"C01_Armor_Light_Paint\", \"C01_Armor_Paint\", \"C01_Dark_Metal\", \"C01_Edge_Wear\", \"C01_Hull_Paint\", \"C01_Identification_Paint\", \"C01_Lamp_Lens\", \"C01_Machined_Steel\", \"C01_Roadwheel_Rubber\", \"C01_Seal_Black\", \"C01_Track_Steel\"]",
+      "ok": true,
+      "test": "V01_light_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,1.921,5.040) expected=(4.135,1.921,5.040)",
+      "ok": true,
+      "test": "V01_light_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V01_light_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.040) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V01_light_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V01_light_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V01_light_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V01_light_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V01_light_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V01_light_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 33.83 (target 75) cannon_elev=11.60 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V01_light_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=7.5 m/s reverse=2.6 accel=11.0 turn=78 deg/s traverse=70 deg/s elev_rate=24 deg/s",
+      "ok": true,
+      "test": "V01_light_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Medium class=CharacterBody3D variant=medium",
+      "ok": true,
+      "test": "V02_medium_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_medium.tscn",
+      "ok": true,
+      "test": "V02_medium_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_02_Medium mesh_nodes=154 triangles=36596 expected=36596",
+      "ok": true,
+      "test": "V02_medium_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C02_Accent_Paint\", \"C02_Armor_Light_Paint\", \"C02_Armor_Paint\", \"C02_Dark_Metal\", \"C02_Edge_Wear\", \"C02_Hull_Paint\", \"C02_Identification_Paint\", \"C02_Lamp_Lens\", \"C02_Machined_Steel\", \"C02_Roadwheel_Rubber\", \"C02_Seal_Black\", \"C02_Track_Steel\"]",
+      "ok": true,
+      "test": "V02_medium_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,2.071,5.216) expected=(4.135,2.071,5.216)",
+      "ok": true,
+      "test": "V02_medium_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V02_medium_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.216) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V02_medium_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V02_medium_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V02_medium_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V02_medium_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V02_medium_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V02_medium_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 29.97 (target 75) cannon_elev=10.63 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V02_medium_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=6.2 m/s reverse=2.2 accel=10.0 turn=68 deg/s traverse=62 deg/s elev_rate=22 deg/s",
+      "ok": true,
+      "test": "V02_medium_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Heavy class=CharacterBody3D variant=heavy",
+      "ok": true,
+      "test": "V03_heavy_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_heavy.tscn",
+      "ok": true,
+      "test": "V03_heavy_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_03_Heavy mesh_nodes=151 triangles=36996 expected=36996",
+      "ok": true,
+      "test": "V03_heavy_03_chassis_glb"
+    },
+    {
+      "detail": "materials=11 names=[\"C03_Armor_Light_Paint\", \"C03_Armor_Paint\", \"C03_Dark_Metal\", \"C03_Edge_Wear\", \"C03_Hull_Paint\", \"C03_Identification_Paint\", \"C03_Lamp_Lens\", \"C03_Machined_Steel\", \"C03_Roadwheel_Rubber\", \"C03_Seal_Black\", \"C03_Track_Steel\"]",
+      "ok": true,
+      "test": "V03_heavy_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.300,1.926,5.563) expected=(4.300,1.926,5.563)",
+      "ok": true,
+      "test": "V03_heavy_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V03_heavy_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.300,1.880,5.563) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V03_heavy_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V03_heavy_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V03_heavy_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V03_heavy_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V03_heavy_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V03_heavy_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 23.20 (target 75) cannon_elev=8.70 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V03_heavy_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=4.6 m/s reverse=1.8 accel=8.0 turn=48 deg/s traverse=48 deg/s elev_rate=18 deg/s",
+      "ok": true,
+      "test": "V03_heavy_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Assault class=CharacterBody3D variant=assault",
+      "ok": true,
+      "test": "V04_assault_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_assault.tscn",
+      "ok": true,
+      "test": "V04_assault_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_04_Assault mesh_nodes=154 triangles=36208 expected=36208",
+      "ok": true,
+      "test": "V04_assault_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C04_Accent_Paint\", \"C04_Armor_Light_Paint\", \"C04_Armor_Paint\", \"C04_Dark_Metal\", \"C04_Edge_Wear\", \"C04_Hull_Paint\", \"C04_Identification_Paint\", \"C04_Lamp_Lens\", \"C04_Machined_Steel\", \"C04_Roadwheel_Rubber\", \"C04_Seal_Black\", \"C04_Track_Steel\"]",
+      "ok": true,
+      "test": "V04_assault_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,1.921,5.231) expected=(4.135,1.921,5.231)",
+      "ok": true,
+      "test": "V04_assault_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V04_assault_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.231) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V04_assault_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V04_assault_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V04_assault_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V04_assault_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V04_assault_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V04_assault_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 30.93 (target 75) cannon_elev=10.63 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V04_assault_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=6.8 m/s reverse=2.4 accel=11.0 turn=70 deg/s traverse=64 deg/s elev_rate=22 deg/s",
+      "ok": true,
+      "test": "V04_assault_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Defender class=CharacterBody3D variant=defender",
+      "ok": true,
+      "test": "V05_defender_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_defender.tscn",
+      "ok": true,
+      "test": "V05_defender_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_05_Defender mesh_nodes=151 triangles=37492 expected=37492",
+      "ok": true,
+      "test": "V05_defender_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C05_Accent_Paint\", \"C05_Armor_Light_Paint\", \"C05_Armor_Paint\", \"C05_Dark_Metal\", \"C05_Edge_Wear\", \"C05_Hull_Paint\", \"C05_Identification_Paint\", \"C05_Lamp_Lens\", \"C05_Machined_Steel\", \"C05_Roadwheel_Rubber\", \"C05_Seal_Black\", \"C05_Track_Steel\"]",
+      "ok": true,
+      "test": "V05_defender_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.320,2.001,5.266) expected=(4.320,2.001,5.266)",
+      "ok": true,
+      "test": "V05_defender_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V05_defender_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.320,1.880,5.266) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V05_defender_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V05_defender_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V05_defender_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V05_defender_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V05_defender_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V05_defender_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 25.13 (target 75) cannon_elev=9.18 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V05_defender_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=5.2 m/s reverse=2.0 accel=9.0 turn=46 deg/s traverse=52 deg/s elev_rate=19 deg/s",
+      "ok": true,
+      "test": "V05_defender_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Mobile class=CharacterBody3D variant=mobile",
+      "ok": true,
+      "test": "V06_mobile_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_mobile.tscn",
+      "ok": true,
+      "test": "V06_mobile_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_06_Mobile mesh_nodes=149 triangles=35900 expected=35900",
+      "ok": true,
+      "test": "V06_mobile_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C06_Accent_Paint\", \"C06_Armor_Light_Paint\", \"C06_Armor_Paint\", \"C06_Dark_Metal\", \"C06_Edge_Wear\", \"C06_Hull_Paint\", \"C06_Identification_Paint\", \"C06_Lamp_Lens\", \"C06_Machined_Steel\", \"C06_Roadwheel_Rubber\", \"C06_Seal_Black\", \"C06_Track_Steel\"]",
+      "ok": true,
+      "test": "V06_mobile_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,1.921,5.160) expected=(4.135,1.921,5.160)",
+      "ok": true,
+      "test": "V06_mobile_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V06_mobile_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.160) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V06_mobile_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V06_mobile_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V06_mobile_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V06_mobile_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V06_mobile_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V06_mobile_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 34.80 (target 75) cannon_elev=12.00 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V06_mobile_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=8.6 m/s reverse=2.8 accel=13.0 turn=86 deg/s traverse=72 deg/s elev_rate=25 deg/s",
+      "ok": true,
+      "test": "V06_mobile_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Artillery_Style class=CharacterBody3D variant=artillery_style",
+      "ok": true,
+      "test": "V07_artillery_style_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_artillery_style.tscn",
+      "ok": true,
+      "test": "V07_artillery_style_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_07_Artillery_Style mesh_nodes=156 triangles=36796 expected=36796",
+      "ok": true,
+      "test": "V07_artillery_style_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C07_Accent_Paint\", \"C07_Armor_Light_Paint\", \"C07_Armor_Paint\", \"C07_Dark_Metal\", \"C07_Edge_Wear\", \"C07_Hull_Paint\", \"C07_Identification_Paint\", \"C07_Lamp_Lens\", \"C07_Machined_Steel\", \"C07_Roadwheel_Rubber\", \"C07_Seal_Black\", \"C07_Track_Steel\"]",
+      "ok": true,
+      "test": "V07_artillery_style_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,2.181,5.186) expected=(4.135,2.181,5.186)",
+      "ok": true,
+      "test": "V07_artillery_style_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V07_artillery_style_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.186) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V07_artillery_style_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V07_artillery_style_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V07_artillery_style_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V07_artillery_style_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V07_artillery_style_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V07_artillery_style_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 21.27 (target 75) cannon_elev=7.73 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V07_artillery_style_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=4.2 m/s reverse=1.6 accel=9.0 turn=42 deg/s traverse=44 deg/s elev_rate=16 deg/s",
+      "ok": true,
+      "test": "V07_artillery_style_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Amphibious class=CharacterBody3D variant=amphibious",
+      "ok": true,
+      "test": "V08_amphibious_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_amphibious.tscn",
+      "ok": true,
+      "test": "V08_amphibious_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_08_Amphibious mesh_nodes=146 triangles=35492 expected=35492",
+      "ok": true,
+      "test": "V08_amphibious_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C08_Accent_Paint\", \"C08_Armor_Light_Paint\", \"C08_Armor_Paint\", \"C08_Dark_Metal\", \"C08_Edge_Wear\", \"C08_Hull_Paint\", \"C08_Identification_Paint\", \"C08_Lamp_Lens\", \"C08_Machined_Steel\", \"C08_Roadwheel_Rubber\", \"C08_Seal_Black\", \"C08_Track_Steel\"]",
+      "ok": true,
+      "test": "V08_amphibious_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,1.921,5.148) expected=(4.135,1.921,5.148)",
+      "ok": true,
+      "test": "V08_amphibious_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V08_amphibious_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.148) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V08_amphibious_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V08_amphibious_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V08_amphibious_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V08_amphibious_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V08_amphibious_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V08_amphibious_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 28.03 (target 75) cannon_elev=9.67 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V08_amphibious_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=5.8 m/s reverse=2.2 accel=10.0 turn=62 deg/s traverse=58 deg/s elev_rate=20 deg/s",
+      "ok": true,
+      "test": "V08_amphibious_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Stealth class=CharacterBody3D variant=stealth",
+      "ok": true,
+      "test": "V09_stealth_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_stealth.tscn",
+      "ok": true,
+      "test": "V09_stealth_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_09_Stealth mesh_nodes=148 triangles=35392 expected=35392",
+      "ok": true,
+      "test": "V09_stealth_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C09_Accent_Paint\", \"C09_Armor_Light_Paint\", \"C09_Armor_Paint\", \"C09_Dark_Metal\", \"C09_Edge_Wear\", \"C09_Hull_Paint\", \"C09_Identification_Paint\", \"C09_Lamp_Lens\", \"C09_Machined_Steel\", \"C09_Roadwheel_Rubber\", \"C09_Seal_Black\", \"C09_Track_Steel\"]",
+      "ok": true,
+      "test": "V09_stealth_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.135,1.921,5.040) expected=(4.135,1.921,5.040)",
+      "ok": true,
+      "test": "V09_stealth_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V09_stealth_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.135,1.880,5.040) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V09_stealth_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V09_stealth_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V09_stealth_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V09_stealth_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V09_stealth_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V09_stealth_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 32.87 (target 75) cannon_elev=11.12 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V09_stealth_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=7.0 m/s reverse=2.5 accel=12.0 turn=84 deg/s traverse=68 deg/s elev_rate=23 deg/s",
+      "ok": true,
+      "test": "V09_stealth_14_variant_params"
+    },
+    {
+      "detail": "node=Enemy_Support class=CharacterBody3D variant=support",
+      "ok": true,
+      "test": "V10_support_01_scene_controller"
+    },
+    {
+      "detail": "scene=res://scenes/enemies/chassis/enemy_support.tscn",
+      "ok": true,
+      "test": "V10_support_02_scene_refs"
+    },
+    {
+      "detail": "glb_root=Chassis_10_Support mesh_nodes=155 triangles=37360 expected=37360",
+      "ok": true,
+      "test": "V10_support_03_chassis_glb"
+    },
+    {
+      "detail": "materials=12 names=[\"C10_Accent_Paint\", \"C10_Armor_Light_Paint\", \"C10_Armor_Paint\", \"C10_Dark_Metal\", \"C10_Edge_Wear\", \"C10_Hull_Paint\", \"C10_Identification_Paint\", \"C10_Lamp_Lens\", \"C10_Machined_Steel\", \"C10_Roadwheel_Rubber\", \"C10_Seal_Black\", \"C10_Track_Steel\"]",
+      "ok": true,
+      "test": "V10_support_04_materials_colors"
+    },
+    {
+      "detail": "forward_dot=1.0000 aabb_size=(4.160,2.196,5.490) expected=(4.160,2.196,5.490)",
+      "ok": true,
+      "test": "V10_support_05_orientation_scale"
+    },
+    {
+      "detail": "root_y=0.0000 on_floor=true track_bottom_y=0.0191",
+      "ok": true,
+      "test": "V10_support_06_ground_alignment"
+    },
+    {
+      "detail": "shapes=1 box=(4.160,1.880,5.490) layer=4 mask=7 shapes_in_model=0",
+      "ok": true,
+      "test": "V10_support_07_collision"
+    },
+    {
+      "detail": "mount=true pivot=true model=true cannon_pivot=true mesh_nodes=63 triangles=8026 materials=10",
+      "ok": true,
+      "test": "V10_support_08_temp_turret_assembly"
+    },
+    {
+      "detail": "mount_offset=(0.0, 0.0, 0.0) err_vs_anchor=0.00000 err_vs_(0,1.94,0)=0.00000 anchor_local=(0.0, 1.94, 0.0)",
+      "ok": true,
+      "test": "V10_support_09_turret_mount_alignment"
+    },
+    {
+      "detail": "local_pos=(0.0, 0.64, 1.28) rest_rot_deg=(-4.0, 0.0, 0.0) cannon_child=true",
+      "ok": true,
+      "test": "V10_support_10_cannon_pivot_preserved"
+    },
+    {
+      "detail": "pivot_local_yaw=60.00 hull_change=0.00000 chassis_change=0.00000 cannon_arc_move=1.280",
+      "ok": true,
+      "test": "V10_support_11_turret_independent_rotation"
+    },
+    {
+      "detail": "elev@15=15.00 clamp_hi=20.00 clamp_lo=-8.00 limits=[-8.0, 20.0]",
+      "ok": true,
+      "test": "V10_support_12_cannon_elevation_limits"
+    },
+    {
+      "detail": "turret_yaw 0.00 -> 24.17 (target 75) cannon_elev=8.70 (target 12) hull_delta=0.0000",
+      "ok": true,
+      "test": "V10_support_13_turret_rate_motion"
+    },
+    {
+      "detail": "forward=5.0 m/s reverse=2.0 accel=9.0 turn=52 deg/s traverse=50 deg/s elev_rate=18 deg/s",
+      "ok": true,
+      "test": "V10_support_14_variant_params"
+    },
+    {
+      "detail": "ten_tanks_min_pair=7.00 m nearest_to_player=7.53 m on_floor=true",
+      "ok": true,
+      "test": "G08_lineup_spawn_separation"
+    },
+    {
+      "detail": "forward1=4.26 m dir_dot=1.000 | forward2=2.04 m dir_dot=1.000",
+      "ok": true,
+      "test": "V01_light_15_drive_forward"
+    },
+    {
+      "detail": "left=62.4 deg right=-62.4 deg expected=+-62.4 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V01_light_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V01_light_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V01_light_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V01_light_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(35.5, 0.0, 41.4) distance_travelled=9.29 m",
+      "ok": true,
+      "test": "V01_light_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=3.71 m dir_dot=1.000 | forward2=1.85 m dir_dot=1.000",
+      "ok": true,
+      "test": "V02_medium_15_drive_forward"
+    },
+    {
+      "detail": "left=54.4 deg right=-54.4 deg expected=+-54.4 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V02_medium_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V02_medium_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V02_medium_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V02_medium_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(34.7, 0.0, 42.0) distance_travelled=7.94 m",
+      "ok": true,
+      "test": "V02_medium_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=2.86 m dir_dot=1.000 | forward2=1.48 m dir_dot=1.000",
+      "ok": true,
+      "test": "V03_heavy_15_drive_forward"
+    },
+    {
+      "detail": "left=38.4 deg right=-38.4 deg expected=+-38.4 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V03_heavy_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V03_heavy_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V03_heavy_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V03_heavy_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(33.5, 0.0, 43.0) distance_travelled=6.02 m",
+      "ok": true,
+      "test": "V03_heavy_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=4.07 m dir_dot=1.000 | forward2=2.03 m dir_dot=1.000",
+      "ok": true,
+      "test": "V04_assault_15_drive_forward"
+    },
+    {
+      "detail": "left=56.0 deg right=-56.0 deg expected=+-56.0 net_end=-0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V04_assault_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V04_assault_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V04_assault_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V04_assault_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.48 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(35.5, 0.0, 41.6) distance_travelled=8.99 m",
+      "ok": true,
+      "test": "V04_assault_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=3.22 m dir_dot=1.000 | forward2=1.66 m dir_dot=1.000",
+      "ok": true,
+      "test": "V05_defender_15_drive_forward"
+    },
+    {
+      "detail": "left=36.8 deg right=-36.8 deg expected=+-36.8 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V05_defender_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V05_defender_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V05_defender_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V05_defender_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(34.2, 0.0, 42.9) distance_travelled=6.73 m",
+      "ok": true,
+      "test": "V05_defender_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=4.97 m dir_dot=1.000 | forward2=2.41 m dir_dot=1.000",
+      "ok": true,
+      "test": "V06_mobile_15_drive_forward"
+    },
+    {
+      "detail": "left=68.8 deg right=-68.8 deg expected=+-68.8 net_end=-0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V06_mobile_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V06_mobile_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V06_mobile_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V06_mobile_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(36.6, 0.0, 40.5) distance_travelled=11.20 m",
+      "ok": true,
+      "test": "V06_mobile_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=2.83 m dir_dot=1.000 | forward2=1.57 m dir_dot=1.000",
+      "ok": true,
+      "test": "V07_artillery_style_15_drive_forward"
+    },
+    {
+      "detail": "left=33.6 deg right=-33.6 deg expected=+-33.6 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V07_artillery_style_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V07_artillery_style_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V07_artillery_style_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V07_artillery_style_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(33.4, 0.0, 43.1) distance_travelled=5.81 m",
+      "ok": true,
+      "test": "V07_artillery_style_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=3.59 m dir_dot=1.000 | forward2=1.85 m dir_dot=1.000",
+      "ok": true,
+      "test": "V08_amphibious_15_drive_forward"
+    },
+    {
+      "detail": "left=49.6 deg right=-49.6 deg expected=+-49.6 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V08_amphibious_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V08_amphibious_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V08_amphibious_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V08_amphibious_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(34.7, 0.0, 42.1) distance_travelled=7.74 m",
+      "ok": true,
+      "test": "V08_amphibious_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=4.32 m dir_dot=1.000 | forward2=2.22 m dir_dot=1.000",
+      "ok": true,
+      "test": "V09_stealth_15_drive_forward"
+    },
+    {
+      "detail": "left=67.2 deg right=-67.2 deg expected=+-67.2 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V09_stealth_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V09_stealth_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V09_stealth_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V09_stealth_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(35.2, 0.0, 41.0) distance_travelled=9.48 m",
+      "ok": true,
+      "test": "V09_stealth_20_no_tank_collision"
+    },
+    {
+      "detail": "forward1=3.15 m dir_dot=1.000 | forward2=1.65 m dir_dot=1.000",
+      "ok": true,
+      "test": "V10_support_15_drive_forward"
+    },
+    {
+      "detail": "left=41.6 deg right=-41.6 deg expected=+-41.6 net_end=0.0 deg (start 90.0)",
+      "ok": true,
+      "test": "V10_support_16_turn_left_right"
+    },
+    {
+      "detail": "speed1=0.0000 drift1=0.0000 m | speed2=0.0000 | speed3=0.0000 drift3=0.0000 m",
+      "ok": true,
+      "test": "V10_support_17_stop_and_hold"
+    },
+    {
+      "detail": "turret_yaw=75.00 (target 75) cannon_elev=12.00 (target 12)",
+      "ok": true,
+      "test": "V10_support_18_turret_during_drive"
+    },
+    {
+      "detail": "on_floor_ratio=1.000 max_abs_y=0.0000 min_up_dot=1.00000 nan=false samples=354",
+      "ok": true,
+      "test": "V10_support_19_ground_and_physics_stability"
+    },
+    {
+      "detail": "min_distance_to_other_tank=6.00 m tank_hits=0  start=(28.0, 0.0, 44.4) end=(34.0, 0.0, 42.7) distance_travelled=6.65 m",
+      "ok": true,
+      "test": "V10_support_20_no_tank_collision"
+    },
+    {
+      "detail": "reached_fail=[] disp_fail=[] floor_fail=[] bounds_fail=[] tank_hits=0 floor_bad=0 min_pair=8.07 m frames=660",
+      "ok": true,
+      "test": "G09_waypoint_patrol_all_ten"
+    },
+    {
+      "detail": "distance 31.26 -> 8.96 m (stop=9.0) final_speed=0.0000 m/s tank_hits=0 floor_bad=0 turret_err=0.00 deg cannon_elev=-4.72 (target -4.72)",
+      "ok": true,
+      "test": "G10_follow_player_and_auto_aim"
+    },
+    {
+      "detail": "display=headless physics=16.161 ms process=0.189 ms fps=352.9 draw_calls=0 primitives=0 nodes=3805 video_mem=0.0 MB (ten enemies + player + 3D level_01)",
+      "ok": true,
+      "test": "G11_performance_physics_time"
+    },
+    {
+      "detail": "unique_material_color_signatures=10",
+      "ok": true,
+      "test": "G12_ten_unique_chassis_color_sets"
+    }
+  ],
+  "scene": "res://scenes/tests/Enemy_Chassis_Integration_Test.tscn",
+  "screenshots": [],
+  "total": 212,
+  "variant_clips": [
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 9.29,
+      "forward1_m": 4.26,
+      "forward2_m": 2.04,
+      "id": "light",
+      "index": 1,
+      "max_abs_y": 0.0,
+      "name": "Light Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 62.4,
+      "turn_right_deg": -62.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 7.94,
+      "forward1_m": 3.71,
+      "forward2_m": 1.85,
+      "id": "medium",
+      "index": 2,
+      "max_abs_y": 0.0,
+      "name": "Medium Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 54.4,
+      "turn_right_deg": -54.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.02,
+      "forward1_m": 2.86,
+      "forward2_m": 1.48,
+      "id": "heavy",
+      "index": 3,
+      "max_abs_y": 0.0,
+      "name": "Heavy Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 38.4,
+      "turn_right_deg": -38.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 8.99,
+      "forward1_m": 4.07,
+      "forward2_m": 2.03,
+      "id": "assault",
+      "index": 4,
+      "max_abs_y": 0.0,
+      "name": "Assault Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 56.0,
+      "turn_right_deg": -56.0,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.73,
+      "forward1_m": 3.22,
+      "forward2_m": 1.66,
+      "id": "defender",
+      "index": 5,
+      "max_abs_y": 0.0,
+      "name": "Defender Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 36.8,
+      "turn_right_deg": -36.8,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 11.2,
+      "forward1_m": 4.97,
+      "forward2_m": 2.41,
+      "id": "mobile",
+      "index": 6,
+      "max_abs_y": 0.0,
+      "name": "Mobile Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 68.8,
+      "turn_right_deg": -68.8,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 5.81,
+      "forward1_m": 2.83,
+      "forward2_m": 1.57,
+      "id": "artillery_style",
+      "index": 7,
+      "max_abs_y": 0.0,
+      "name": "Artillery-Style Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 33.6,
+      "turn_right_deg": -33.6,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 7.74,
+      "forward1_m": 3.59,
+      "forward2_m": 1.85,
+      "id": "amphibious",
+      "index": 8,
+      "max_abs_y": 0.0,
+      "name": "Amphibious-Inspired Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 49.6,
+      "turn_right_deg": -49.6,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 9.48,
+      "forward1_m": 4.32,
+      "forward2_m": 2.22,
+      "id": "stealth",
+      "index": 9,
+      "max_abs_y": 0.0,
+      "name": "Stealth Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 67.2,
+      "turn_right_deg": -67.2,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.65,
+      "forward1_m": 3.15,
+      "forward2_m": 1.65,
+      "id": "support",
+      "index": 10,
+      "max_abs_y": 0.0,
+      "name": "Support Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 41.6,
+      "turn_right_deg": -41.6,
+      "turret_yaw_deg": 75.0
+    }
+  ],
+  "variants": [
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 9.29,
+      "forward1_m": 4.26,
+      "forward2_m": 2.04,
+      "id": "light",
+      "index": 1,
+      "max_abs_y": 0.0,
+      "name": "Light Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 62.4,
+      "turn_right_deg": -62.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 7.94,
+      "forward1_m": 3.71,
+      "forward2_m": 1.85,
+      "id": "medium",
+      "index": 2,
+      "max_abs_y": 0.0,
+      "name": "Medium Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 54.4,
+      "turn_right_deg": -54.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.02,
+      "forward1_m": 2.86,
+      "forward2_m": 1.48,
+      "id": "heavy",
+      "index": 3,
+      "max_abs_y": 0.0,
+      "name": "Heavy Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 38.4,
+      "turn_right_deg": -38.4,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 8.99,
+      "forward1_m": 4.07,
+      "forward2_m": 2.03,
+      "id": "assault",
+      "index": 4,
+      "max_abs_y": 0.0,
+      "name": "Assault Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 56.0,
+      "turn_right_deg": -56.0,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.73,
+      "forward1_m": 3.22,
+      "forward2_m": 1.66,
+      "id": "defender",
+      "index": 5,
+      "max_abs_y": 0.0,
+      "name": "Defender Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 36.8,
+      "turn_right_deg": -36.8,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 11.2,
+      "forward1_m": 4.97,
+      "forward2_m": 2.41,
+      "id": "mobile",
+      "index": 6,
+      "max_abs_y": 0.0,
+      "name": "Mobile Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 68.8,
+      "turn_right_deg": -68.8,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 5.81,
+      "forward1_m": 2.83,
+      "forward2_m": 1.57,
+      "id": "artillery_style",
+      "index": 7,
+      "max_abs_y": 0.0,
+      "name": "Artillery-Style Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 33.6,
+      "turn_right_deg": -33.6,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 7.74,
+      "forward1_m": 3.59,
+      "forward2_m": 1.85,
+      "id": "amphibious",
+      "index": 8,
+      "max_abs_y": 0.0,
+      "name": "Amphibious-Inspired Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 49.6,
+      "turn_right_deg": -49.6,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 9.48,
+      "forward1_m": 4.32,
+      "forward2_m": 2.22,
+      "id": "stealth",
+      "index": 9,
+      "max_abs_y": 0.0,
+      "name": "Stealth Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 67.2,
+      "turn_right_deg": -67.2,
+      "turret_yaw_deg": 75.0
+    },
+    {
+      "cannon_elev_deg": 12.0,
+      "distance_travelled_m": 6.65,
+      "forward1_m": 3.15,
+      "forward2_m": 1.65,
+      "id": "support",
+      "index": 10,
+      "max_abs_y": 0.0,
+      "name": "Support Chassis",
+      "on_floor_ratio": 1.0,
+      "stop_speed_max": 0.0,
+      "turn_left_deg": 41.6,
+      "turn_right_deg": -41.6,
+      "turret_yaw_deg": 75.0
+    }
+  ],
+  "window_size": [
+    960,
+    960
+  ]
+}

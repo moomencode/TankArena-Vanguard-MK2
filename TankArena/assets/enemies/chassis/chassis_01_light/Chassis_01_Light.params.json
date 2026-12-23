@@ -1,0 +1,134 @@
+{
+  "id": 1,
+  "name": "Light Chassis",
+  "node": "Chassis_01_Light",
+  "stations": [
+    {
+      "z": -2.38,
+      "yb": 0.8,
+      "yt": 1.34,
+      "xb": 0.95,
+      "xs": 1.1,
+      "xt": 0.98
+    },
+    {
+      "z": -2,
+      "yb": 0.72,
+      "yt": 1.6,
+      "xb": 1.04,
+      "xs": 1.22,
+      "xt": 1.12
+    },
+    {
+      "z": -1.25,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.16
+    },
+    {
+      "z": 1.25,
+      "yb": 0.68,
+      "yt": 1.86,
+      "xb": 1.08,
+      "xs": 1.22,
+      "xt": 1.16
+    },
+    {
+      "z": 1.92,
+      "yb": 0.7,
+      "yt": 1.5,
+      "xb": 1.04,
+      "xs": 1.22,
+      "xt": 1.06
+    },
+    {
+      "z": 2.32,
+      "yb": 0.78,
+      "yt": 1.1,
+      "xb": 0.92,
+      "xs": 1.02,
+      "xt": 0.86
+    }
+  ],
+  "palette": {
+    "hull": {
+      "c": "#6f8452",
+      "m": 0.12,
+      "r": 0.72
+    },
+    "armor": {
+      "c": "#7f9660",
+      "m": 0.13,
+      "r": 0.6699999999999999
+    },
+    "armorLight": {
+      "c": "#8fa56f",
+      "m": 0.09999999999999999,
+      "r": 0.7
+    },
+    "accent": {
+      "c": "#4a5a3a",
+      "m": 0.07999999999999999,
+      "r": 0.77
+    },
+    "mark": {
+      "c": "#c9c7b0",
+      "m": 0.08,
+      "r": 0.7
+    },
+    "dark": {
+      "c": "#22282a",
+      "m": 0.68,
+      "r": 0.7
+    },
+    "track": {
+      "c": "#343a39",
+      "m": 0.74,
+      "r": 0.77
+    },
+    "rubber": {
+      "c": "#1f2522",
+      "m": 0.025,
+      "r": 0.92
+    },
+    "steel": {
+      "c": "#858980",
+      "m": 0.76,
+      "r": 0.53
+    },
+    "worn": {
+      "c": "#929487",
+      "m": 0.42,
+      "r": 0.68
+    },
+    "glass": {
+      "c": "#172320",
+      "m": 0.24,
+      "r": 0.2
+    },
+    "lamp": {
+      "c": "#c6b58a",
+      "m": 0.04,
+      "r": 0.36,
+      "e": "#5d5748",
+      "ei": 0.16
+    },
+    "black": {
+      "c": "#111715",
+      "m": 0.35,
+      "r": 0.72
+    }
+  },
+  "features": [
+    "Lowest deck line in the family (front/rear decks drop to 1.1–1.34 m)",
+    "Slim 0.05 m fenders, no skirts",
+    "Single bolt-on glacis appliqué",
+    "Minimal armor bulk, small rear louvre pack",
+    "Dark metallic fender guard rails"
+  ],
+  "colorScheme": "Light military green with dark metallic details",
+  "finish": "Satin paint (rough 0.72), dark-metal trim",
+  "note": "Parameter dump of the editable procedural definition in _Generator_Source/variants.ts"
+}
