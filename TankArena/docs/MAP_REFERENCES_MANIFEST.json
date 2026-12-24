@@ -1,0 +1,258 @@
+{
+  "manifest_version": "1.0",
+  "generated_at": "2026-12-24",
+  "repository": "https://github.com/moomencode/TankArena-Vanguard-MK2",
+  "branch": "assets/upload-original-10-map-references",
+  "source_folder_local": "D:\\TANK_ARENA_\\Map\\extracted\\TankArena_Maps_10",
+  "source_archive_local": "D:\\TANK_ARENA_\\Map\\TankArena_Maps_10.zip",
+  "github_folder": "TankArena/assets/map_references/original_maps/",
+  "purpose": "Original top-down visual reference images of the 10 Tank Arena maps. Reference art only; not ready-to-import Godot scenes and contains no collision data.",
+  "notes": [
+    "All 10 images are original PNG files copied byte-for-byte. No resize, recompression, or rename.",
+    "All 10 images are 1672 x 941 pixels, PNG format.",
+    "The copies under TankArena/Map_Collision_Output/Map_XX/Source/ are NOT byte-identical to these originals (different SHA-256, smaller size) and were excluded.",
+    "Preview, overlay, mask, and collision Q&A files were excluded.",
+    "No Git LFS was used: the largest file is 3,548,776 bytes (about 3.4 MiB)."
+  ],
+  "summary": {
+    "total_maps": 10,
+    "total_images": 10,
+    "total_images_bytes": 33659548,
+    "missing_maps": [],
+    "supporting_files": [
+      {
+        "file_name": "README_AR.txt",
+        "github_path": "TankArena/assets/map_references/original_maps/README_AR.txt",
+        "size_bytes": 805,
+        "sha256": "00a35f444d1247406a2416338d70bf4f3bfefab230051817cf7cc27fb735ab28",
+        "file_role": "original_documentation",
+        "description": "Original Arabic README from the 10-map pack: number of maps, size, format, style, and note that no collision was created."
+      }
+    ]
+  },
+  "maps": [
+    {
+      "map_id": "Map_01",
+      "map_name": "Lake_Island",
+      "description": "Map with a lake and an island; grass banks around water.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_01_Lake_Island.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_01_Lake_Island.png",
+        "size_bytes": 3352264,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "2b1d1617029a8dbd5308cc885fbd92ac1d30bb13dfc64398b12027dd58b75f97"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_01_Lake_Island.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_01_Lake_Island.png",
+        "TankArena_Collision_QA/02_Validated_Collision_Output/Map_Collision_Output/Map_01/Source/Map_01.png"
+      ]
+    },
+    {
+      "map_id": "Map_02",
+      "map_name": "Open_Meadow_Ruins",
+      "description": "Open green meadow with stone ruins.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_02_Open_Meadow_Ruins.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_02_Open_Meadow_Ruins.png",
+        "size_bytes": 3094884,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "fc7e79f976673dd18abbf62633ab1515891bb87de0eb384778519d86c9715087"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_02_Open_Meadow_Ruins.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_02_Open_Meadow_Ruins.png",
+        "map_source/a_top_down_stylized_cartoon_hand_painted_game_map.png",
+        "Tank_Arena_Map_Concept_01.zip:a_top_down_stylized_cartoon_hand_painted_game_map.png"
+      ]
+    },
+    {
+      "map_id": "Map_03",
+      "map_name": "River_Gorge_Bridge",
+      "description": "River crossing a rocky gorge with a bridge.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_03_River_Gorge_Bridge.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_03_River_Gorge_Bridge.png",
+        "size_bytes": 3393799,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "8c8bb7517ae556ec41e33ec5cc6241b1c6a184f39d618ffbda09c55d8ef523a8"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_03_River_Gorge_Bridge.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_03_River_Gorge_Bridge.png"
+      ]
+    },
+    {
+      "map_id": "Map_04",
+      "map_name": "Impact_Crater_Field",
+      "description": "Open field with impact craters.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_04_Impact_Crater_Field.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_04_Impact_Crater_Field.png",
+        "size_bytes": 3374997,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "f8f81848568c05172ee1afab8793f1030540ce59622d8bb0dfa6408782056a35"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_04_Impact_Crater_Field.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_04_Impact_Crater_Field.png"
+      ]
+    },
+    {
+      "map_id": "Map_05",
+      "map_name": "River_Twin_Bridges",
+      "description": "River crossed by two bridges.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_05_River_Twin_Bridges.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_05_River_Twin_Bridges.png",
+        "size_bytes": 3281692,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "de5e47b407647b44bee3e0cb8cb5b021b7d67471fc9a6d2c9a04b1646ba2b397"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_05_River_Twin_Bridges.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_05_River_Twin_Bridges.png"
+      ]
+    },
+    {
+      "map_id": "Map_06",
+      "map_name": "Open_Grassland_No_Props",
+      "description": "Open grassland with no barrels or crates.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_06_Open_Grassland_No_Props.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_06_Open_Grassland_No_Props.png",
+        "size_bytes": 3263828,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "6cd0cb2b4375624201ab7ddd2f58c953aba9f0232d1f002f34bdd1895fefe144"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_06_Open_Grassland_No_Props.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_06_Open_Grassland_No_Props.png"
+      ]
+    },
+    {
+      "map_id": "Map_07",
+      "map_name": "Forest_Stream_Bridge",
+      "description": "Forest with a stream and a bridge.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_07_Forest_Stream_Bridge.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_07_Forest_Stream_Bridge.png",
+        "size_bytes": 3405040,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "1846ce4da4ca3351895e9f3d5143d5835ca517396fdc5ffe06818d13a7e242f3"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_07_Forest_Stream_Bridge.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_07_Forest_Stream_Bridge.png"
+      ]
+    },
+    {
+      "map_id": "Map_08",
+      "map_name": "Ruined_Stone_Building",
+      "description": "Ruined stone building with walls and openings.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_08_Ruined_Stone_Building.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_08_Ruined_Stone_Building.png",
+        "size_bytes": 3488776,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "3f1dd4cb08d181f9dc8427ed82d5d3dcfad1d5598404801a939642656bd47e2a"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_08_Ruined_Stone_Building.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_08_Ruined_Stone_Building.png"
+      ]
+    },
+    {
+      "map_id": "Map_09",
+      "map_name": "Multi_Crater_Battlefield",
+      "description": "Battlefield with many craters.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_09_Multi_Crater_Battlefield.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_09_Multi_Crater_Battlefield.png",
+        "size_bytes": 3553425,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "f73bdd34d1b9703189d46a05a10b8cc74bd6dccd40ad2f8eb18987cfca8103a1"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_09_Multi_Crater_Battlefield.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_09_Multi_Crater_Battlefield.png"
+      ]
+    },
+    {
+      "map_id": "Map_10",
+      "map_name": "River_Crossing_Props",
+      "description": "River crossing with environment props such as barrels and crates.",
+      "file_role": "original",
+      "image": {
+        "file_name": "Map_10_River_Crossing_Props.png",
+        "github_path": "TankArena/assets/map_references/original_maps/Map_10_River_Crossing_Props.png",
+        "size_bytes": 3450843,
+        "dimensions": {
+          "width": 1672,
+          "height": 941
+        },
+        "format": "PNG",
+        "color_mode": "RGB",
+        "sha256": "82e9db36fb5ce65086d60fa1b466a842fb97ac9ba12a7831ba3c6ccdd544cfa6"
+      },
+      "identical_duplicates_in_source": [
+        "Map/TankArena_Maps_10.zip:TankArena_Maps_10/Map_10_River_Crossing_Props.png",
+        "ChatGPT_Collision_Review/02_Original_Map_Images/Map_10_River_Crossing_Props.png"
+      ]
+    }
+  ]
+}
